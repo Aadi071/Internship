@@ -24,6 +24,1645 @@ each fragment — so only the *recording* was late, not the numbering. The app
 had been serving these versions correctly all along, deriving them from
 base+fragments at build time.
 
+## [0.860.0-beta] - 2026-12-30
+
+_Shipped 2026-12-30 16:32 UTC · commit [694f84e](https://github.com/21072026/Internship/commit/694f84e42990c5093d115676e99d838c8eeccd62)_
+
+- **Addresses people type by habit open the page they mean**: `/login`, `/register`, `/dashboard`, `/contact`, `/impressum`, `/preise`, `/fiyatlar` and others redirect instead of answering 404, on both products; `/.well-known/change-password` leads password managers to the password form. New `/solutions` lists the solution pages.
+
+## [0.859.0-beta] - 2026-12-30
+
+_Shipped 2026-12-30 16:22 UTC · commit [88cad2b](https://github.com/21072026/Internship/commit/88cad2b4f252aea7ea403afdd178fc7fb00d5de7)_
+
+- **The activity log and the audit trail name what happened** (#4685): both screens and the activity panel on a person's page show "Sign-in failed" instead of `auth.login_failed`, in the reader's language. About 440 `ActivityLog` / `AuditLog` codes have a name in `src/i18n/messages/<locale>/activityLog.ts`; the server resolves it (`src/lib/activityLabels.ts`) and answers it as `label` next to the unchanged `action`, so the browser dictionary does not grow. The action filter of `GET /api/admin/activity`, `GET /api/admin/audit` and its CSV export matches the name as well as a piece of the code. An unnamed code is shown as it is. Levels, e-mail statuses, e-mail kinds and roles in the settings, safeguarding and bulk-invite screens are translated too.
+
+## [0.858.0-beta] - 2026-12-30
+
+_Shipped 2026-12-30 16:18 UTC · commit [8acb6c0](https://github.com/21072026/Internship/commit/8acb6c0681f16ee74a7d72a75cbb04ee1159c2b1)_
+
+- **A public list of employers and open roles** at `/employers`: the companies of the host's tenant that opened their page and their roles to readers without an account, with those roles. A filled role or a withdrawn page still answers 404 and now leads to the list.
+
+## [0.857.4-beta] - 2026-12-30
+
+_Shipped 2026-12-30 16:02 UTC · commit [3e35bc4](https://github.com/21072026/Internship/commit/3e35bc4de2a4a238a8fe5830f01fdea886ecb132)_
+
+- **A record link that this account cannot open leads on** — a mentee, conversation, interview panel, role, candidate, lead or company that is gone or belongs to the reader's other account used to end in a bare "not found", an endless "try again" (a mentee handed over to another mentor) or a blank page (interview panels). All of them now say so, name the account in use, and offer the way back and signing in with another account, which returns to the same address.
+
+## [0.857.3-beta] - 2026-12-30
+
+_Shipped 2026-12-30 15:38 UTC · commit [4f97d40](https://github.com/21072026/Internship/commit/4f97d4080a357f5765936a139a43e4bb0ace9fe8)_
+
+- **Admin texts say what the reader can do, not which server variable is missing** (#4681): the Google Calendar, CRM-BCC and post-campaign notices no longer name environment variables or files of this repository, SSO, branding and stage settings speak of the organization instead of the "tenant", and `scripts/test/dictionary-plain-words.test.mjs` keeps it that way (three operator-only texts are listed). `GET /api/admin/integrations/google/status` counted the calendar connections of every organization and counts the caller's own now; `GET /api/admin/integrations/jaas-usage`, one figure for the whole deployment, answers `null` to anyone but a super admin, who alone sees the card. The GitHub card of a bug report is gone where no repository is connected.
+
+## [0.857.2-beta] - 2026-12-30
+
+_Shipped 2026-12-30 15:25 UTC · commit [1ffa2e0](https://github.com/21072026/Internship/commit/1ffa2e0abbf00313f598348c1e7b0cdcb2e6d638)_
+
+- **Single sign-on says why it did not work** — an unknown organization code, a broken-off sign-on or an address no account could be opened for used to end on the sign-in page without a word. Each has its sentence now, with the way back to the code; the page that asks for the code looks like the other sign-in pages. Connecting a Google, Microsoft or LinkedIn account from the account page reports its outcome there; a refusal used to be lost on the way home. A mentor's application link that is wrong or closed shows how to find another mentor.
+
+## [0.857.1-beta] - 2026-12-30
+
+_Shipped 2026-12-30 15:18 UTC · commit [f3fe267](https://github.com/21072026/Internship/commit/f3fe267cdc8065e37b93b499836dbff9b2eefcc6)_
+
+- **No mentorship boxes left in the marketing admin** (#4676): the role filter of `/admin/invitations` showed the raw `MENTOR` / `MENTEE` in every product and reads `roleNames` now; the AI task `profile_digest` belongs to the `mentorship` module, so its switch is gone where it can never run; `/admin/retention` draws the orphan-applicant panel only where `/apply` exists or such accounts are left (`applies`). The stage editor and the bulk invitation example speak of leads. A note with an impossible date is refused with "Enter a valid date" instead of the general sentence. Read as a brand-new organization sees them: invitations, offers, placements, relationship health, support tickets, bug reports and contributor terms said "nothing matches these filters" with no filter set; they say "nothing yet" now and offer `NoMatches` only when a filter is on. The filters of `/admin/support` and `/admin/support/reports` live in the address. On a dashboard without a pairing the three first steps come before the setup checklist. Billing names a month without a day ("December 2026", not "01 December 2026").
+
+## [0.857.0-beta] - 2026-12-30
+
+_Shipped 2026-12-30 15:17 UTC · commit [dcd1eaa](https://github.com/21072026/Internship/commit/dcd1eaa986af28620aed17b0e28031990cfd2eb7)_
+
+Affiliate: the public programme page can live on the organisation's own website (#4422). `Landing.externalUrl` (https, validated by `parseLanding`); when set, `/partner` redirects there carrying `ref` and campaign tags (`externalPageRedirect`), while `/partner/apply`, the terms and the partner sign-in stay in the app. Settings screen gets an "On this system | On our own website" switch; the theme and copy are kept, not shown.
+
+## [0.856.5-beta] - 2026-12-30
+
+_Shipped 2026-12-30 15:07 UTC · commit [4c68f29](https://github.com/21072026/Internship/commit/4c68f299489e6f4b8df0326581a78676d11842ff)_
+
+- **The first password opens the product** — the page behind a "set your password" mail signs its owner in instead of asking for the address and the password again (2FA, enforced SSO and somebody else's open session still end on the sign-in page). After a password reset the sign-in page confirms it and has the address filled in. A good link of an organization with enforced SSO points to single sign-on rather than to another link, and an e-mail confirmation that got no answer can be tried again instead of being called invalid. "Forgot password" and "Email me a sign-in link" take the address already typed on the sign-in page, and say so when no mail was requested (no connection, rate limit).
+
+## [0.856.4-beta] - 2026-12-30
+
+_Shipped 2026-12-30 14:40 UTC · commit [7de690a](https://github.com/21072026/Internship/commit/7de690a770ab3e89957a8a327e113f9cffd25b33)_
+
+- **The invitation mail says who sent it** (#4670), and for a company login which company it opens. Both come from the invitation row (`invitationSender()`), so first send, bulk and resend agree; `mailableName()` leaves out a name that holds a link or an address. An organisation's own template is unchanged.
+
+## [0.856.3-beta] - 2026-12-30
+
+_Shipped 2026-12-30 14:37 UTC · commit [db88d6b](https://github.com/21072026/Internship/commit/db88d6b6908c1c754ae94d2214f5ef79e6dc8679)_
+
+- **Forms that answer, in the reader's language** (#4671): the sign-in, registration, invitation, company and mentor onboarding forms showed zod's or their own English sentence under a field ("Invalid email address"); a schema now carries a code and `fieldErrorText()` words it from `common.fieldErrors`, guarded by `scripts/test/field-errors.test.mjs`. An empty announcement, goal template or canned reply says what is missing instead of doing nothing. Publishing an unchanged mentoring agreement is refused (`409 unchanged`) unless a date is entered, and a new version asks first when pairings have accepted the current one. Five thresholds nobody could change without the database are on the settings form and in `PUT /api/admin/settings`, from one list (`src/lib/settingNumbers.ts`): `usageDropThresholdPct`, `trialActivationDays`, `freePlanTransactionQuota` (only once a usage feed has written rows), `hiringStallDays`, `outreachMonthlyQuota`. A refusal that names only an e-mail field says so (`apiFailure()` reads `details.fieldErrors`), account contacts included. A marketing lead that never signed in gets no activation panel, with a real address either, and `PATCH /api/mentor/mentees/[id]` is gated by `mentorship`.
+
+## [0.856.2-beta] - 2026-12-30
+
+_Shipped 2026-12-30 14:27 UTC · commit [7eca016](https://github.com/21072026/Internship/commit/7eca0169699449a33b739f94797567f6b7c0cab3)_
+
+- **Form errors stand next to the button that was pressed** (#4666): request form, `/signup`, `/auth/register`, `/apply-as-mentor` and the product-news box. In the request form a missing privacy box is named at the box and focused, a dropped connection is called that, "email us" links to the contact details, and the receipt shows the address or number we will use. `/signup` names an empty field instead of answering with a general error, and on a phone the field a refused form jumps to is shown with its label, below the header.
+
+## [0.856.1-beta] - 2026-12-30
+
+_Shipped 2026-12-30 14:16 UTC · commit [d22e877](https://github.com/21072026/Internship/commit/d22e877799bfc530d0a3d3ed0d35dd40ff2b3d82)_
+
+- **A message search result opens at the message** — the thread scrolled one animation frame after the state update, which on a busy device came before React had drawn the page that holds the message, so the thread stayed at its newest line. `MessageThreadView` now scrolls in an effect, and at once: a smooth scroll passed the top on its way and loaded another page.
+
+## [0.856.0-beta] - 2026-12-30
+
+_Shipped 2026-12-30 14:04 UTC · commit [505640b](https://github.com/21072026/Internship/commit/505640b0215686b43e8839ef6f99ba3a3ae661b1)_
+
+**Two more solution pages.** `/solutions/job-placement` (internship host) for course providers that place their graduates, and `/solutions/partner-programme` (marketing hosts) for the affiliate module, with its own captured screen. Both in EN/TR/DE, with structured data, sitemap, `llms.txt` and footer links. The request form opened from any solution page starts its message with that page's subject.
+
+## [0.855.7-beta] - 2026-12-30
+
+_Shipped 2026-12-30 14:04 UTC · commit [505640b](https://github.com/21072026/Internship/commit/505640b0215686b43e8839ef6f99ba3a3ae661b1)_
+
+- **First visit to the project pages** (#4663). `/portal/projects` keeps its title, subtitle and a link to the public showcase while the contributor terms are still open, and the gate says what lies behind it. The public `/projects` list tells a signed-out visitor how to join (`JoinHint`), no longer sends somebody without an account to "your mentor", and tells a mentee or mentor to open a project to ask. `/llms.txt` labels nested pages `Solutions: job placement` instead of `Solutions/job placement`.
+
+## [0.855.6-beta] - 2026-12-30
+
+_Shipped 2026-12-30 14:04 UTC · commit [505640b](https://github.com/21072026/Internship/commit/505640b0215686b43e8839ef6f99ba3a3ae661b1)_
+
+- **Dead mailed links say what to do next** (#4664). `DeadLinkHelp` under the invalid state of `/rsvp`, `/s`, `/meeting-feedback` and `/document-review`; the first two get a heading. `/m/<token>` no longer answers an unreadable link with the wording for form fields, and `/consent/renew` without a token gives the reason next to its disabled button.
+
+## [0.855.5-beta] - 2026-12-30
+
+_Shipped 2026-12-30 13:45 UTC · commit [bc024c9](https://github.com/21072026/Internship/commit/bc024c93d410732ec282a863aa560cc4f776f2f0)_
+
+**A new admin's dashboard knows about sent invitations.** The "invite" steps of the first-run checklist are done once an invitation is out, and the first-run panel says per step how many people joined, how many invitations wait for an answer and how many expired, with the way to the list. The empty candidate list, pairing list and board name the invitations still out.
+
+## [0.855.4-beta] - 2026-12-30
+
+_Shipped 2026-12-30 12:39 UTC · commit [1f6316c](https://github.com/21072026/Internship/commit/1f6316cdcef72e208e5254e1ddf14f5d33eee6a8)_
+
+**A dead invitation link says so at once, and a late first password works.** `/auth/register?token=` with a token that registers nobody shows one explanation (same for every reason) instead of the open mentee form. `POST /api/auth/reset` marks the address of an active account verified for a requested link too: whoever set the first password after the 7-day link expired was refused at sign-in as unverified. The first-password page greets a new account instead of speaking of a reset.
+
+## [0.855.3-beta] - 2026-12-30
+
+_Shipped 2026-12-30 11:53 UTC · commit [87074de](https://github.com/21072026/Internship/commit/87074de1b7b3849ce8e31f9690995301cdb7fe31)_
+
+**A company invitation names the company; notifications and the newsletter archive keep their place.** `/auth/register?token=` names the company a COMPANY invitation opens. `/notifications` and `/newsletters` keep filters, search and page in the address (`useListState`). A newsletter archive that could not load says so instead of "nothing yet".
+
+## [0.855.2-beta] - 2026-12-30
+
+_Shipped 2026-12-30 11:39 UTC · commit [9be5079](https://github.com/21072026/Internship/commit/9be5079b976219b17b562b0b39c36280301ed61c)_
+
+**Admins hear about a referral partner's submission.** `POST /api/source/mentees` puts a `source.menteeSubmitted` notice in the bell of the org's admins (in-app only, linked to the record). `/source` says what happens next and when each person was submitted, and the lead count on `/admin/sources` opens the filtered candidate list.
+
+## [0.855.1-beta] - 2026-12-30
+
+_Shipped 2026-12-30 11:17 UTC · commit [7a77738](https://github.com/21072026/Internship/commit/7a77738d70217343e711b10a492c910bbfb9ba40)_
+
+**A mentee with a mentor starts by saying hello.** The first-run checklist of a mentee with an active mentorship begins with a message to the mentor, ticked off by the mentee's first message. On `/portal/journey` the mentor's open steps are a list of their own instead of "Now".
+
+## [0.855.0-beta] - 2026-12-30
+
+_Shipped 2026-12-30 10:53 UTC · commit [1e84d84](https://github.com/21072026/Internship/commit/1e84d8453b046d99bbeeeb64e001476cc7a3c969)_
+
+**An employer asks for a plan where it meets the wall.** The upgrade prompt of a COMPANY account sends a request (`POST /api/company/plan-request`) that waits in `/admin/company-inquiries`, tied to the company, instead of pointing at the public pricing form. One open request per company, in-app notice to the org's admins, nothing is switched on by it. The recruiting benchmark uses the same prompt, the empty company overview links to the talent pool, and the talent pool tells a refused seat apart from a missing plan.
+
+## [0.854.0-beta] - 2026-12-30
+
+_Shipped 2026-12-30 10:25 UTC · commit [f588008](https://github.com/21072026/Internship/commit/f58800817997c2b5762e24454ac146fb8765a2f0)_
+
+**A demo request goes to the right rep from the list, and stays readable afterwards.** `/admin/company-inquiries` (MARKETING) has an owner picker next to "Add to pipeline", the placed row names the lead's owner and opens the lead, and a refusal because the account exists links to it. The "no default owner" hint shows only when none is set and links to the setting. `/admin/companies/[id]` shows what the company wrote on the public form, in both verticals.
+
+## [0.853.5-beta] - 2026-12-30
+
+_Shipped 2026-12-30 10:01 UTC · commit [6cbf264](https://github.com/21072026/Internship/commit/6cbf264d16bf4858c757b1e5d908e7a8b6684911)_
+
+**Resetting the stages of a sales organization keeps its sales funnel.** "Reset to defaults" deleted every stage row, so a MARKETING org fell back to the internship stages and its leads matched no column. The reset now writes the vertical's preset again, and an untouched preset is no longer reported as custom. The new-lead dialog says "Close" once the lead is saved, and the empty to-do list describes a rep's work.
+
+## [0.853.4-beta] - 2026-12-30
+
+_Shipped 2026-12-30 09:34 UTC · commit [338a8d3](https://github.com/21072026/Internship/commit/338a8d3f205f7360a468924e352ab12627b4248f)_
+
+**A sales rep's first day leads somewhere** (#4639): the empty `/sales/board` offers "New lead" instead of a mentor page that redirected back; `CapabilitiesProvider` is mounted on `/sales` and in `RoleShell`, so client components there know the vertical's modules, and a lead's hover card opens `/sales/leads/<id>`. `/sales/leads` and `/sales/accounts` tell "nothing yet" from "no match" and offer the next step for each; `?new=lead` opens the form on every sales page. `/api/onboarding` answers a rep with three steps of their own, shown on `/sales` until done or dismissed.
+
+## [0.853.3-beta] - 2026-12-30
+
+_Shipped 2026-12-30 09:25 UTC · commit [b1c5c30](https://github.com/21072026/Internship/commit/b1c5c30ac3e4b69602f4f44d855e650129974328)_
+
+- **Two settings that did nothing now work** (#4637) — “Send the weekly mentor digest” was stored and never read, so the digest went out anyway; “Support e-mail” was stored and never shown. The digest sweep now honours the switch, the support page shows the address, and the SSO and roster warnings use it (`orgSupportEmail()`; the branding address wins). In the sales product the two mentorship reminder settings, which never applied there, are hidden. `scripts/test/settings-have-readers.test.mjs` fails when a setting has no reader.
+
+## [0.853.2-beta] - 2026-12-30
+
+_Shipped 2026-12-30 08:59 UTC · commit [368b7ee](https://github.com/21072026/Internship/commit/368b7ee7ed66e991edcae4eba74c317531038f73)_
+
+**The mentor directory keeps its filters and says when it could not load** (#4630): `/mentors` uses `useListState()`, so Back from a profile returns to the same mentors; a failed load, no match and nobody listed are three answers. `/stories` leads a signed-out reader on to an account or to the page for companies.
+
+## [0.853.1-beta] - 2026-12-30
+
+_Shipped 2026-12-30 08:56 UTC · commit [931ada1](https://github.com/21072026/Internship/commit/931ada187ccbef2139631aa3f9cfd9657f6ad953)_
+
+- **The e-mail template editor lists only the e-mails it can really change** (#4634) — it offered about 90 events, but for most of them a saved text was never used, because the mail is built from its content by the code that sends it. The list is now 21 events (`templateEvents.ts`), and 13 plain mails (assignment, request decision, role change, offer answer, weekly report reminder, trial reminder) start to use the organization's template. A text stored for any other event has no effect, is shown read-only and can be removed. The programme selector is gone, since no sender used it. `/admin/invitations` filters by status in one place, and its filters are in the address. A checkbox ticked right after a filter change on any list is no longer lost.
+
+## [0.853.0-beta] - 2026-12-30
+
+_Shipped 2026-12-30 08:42 UTC · commit [17b2dd7](https://github.com/21072026/Internship/commit/17b2dd74534c280cd9a8842e710f930f8196c8f4)_
+
+- **Several leads at one account** — org setting `leadsPerAccount` (`one` by default, `many`): after `account_exists` the new-lead form (rep and admin) can add a lead for another contact of that account; the routes take `companyId` and write through `createLeadAtAccount()` (`src/lib/secondLead.ts`), a rep only at an account of their own. An account event moves the single trial or customer among several open leads, and nothing when that is unclear (`accountEventRecord()`) (#4273).
+
+## [0.852.3-beta] - 2026-12-30
+
+_Shipped 2026-12-30 08:27 UTC · commit [de51ee1](https://github.com/21072026/Internship/commit/de51ee16e793264205e31c5750a13321ffbf95cb)_
+
+**The product-update signup on the landing page looks and answers like the other public forms** (#4629): shared fields, a named error for a mistyped address, too many requests and a closed form, a receipt that says what to do next, and the campaign the visit started with. The sales product no longer asks for students and mentors, and addresses its buyers formally in Turkish and German. The confirmation page says what happened and leads on.
+
+## [0.852.2-beta] - 2026-12-30
+
+_Shipped 2026-12-30 08:27 UTC · commit [de51ee1](https://github.com/21072026/Internship/commit/de51ee16e793264205e31c5750a13321ffbf95cb)_
+
+**A public enquiry is answered faster** (#4619): the reply draft on `/admin/company-inquiries` is in the language the sender filled the form in, greets them and quotes their message (`src/lib/inquiryReply.ts`); after it was opened the row asks whether it was sent and marks the request in one click. The enquiry mail links to the list, a lead somebody else assigned opens the lead itself from the bell and the mail, and the notice about a self-registered employer opens the verification queue, goes to org-level admins only, and the company keeps the contact name.
+
+## [0.852.1-beta] - 2026-12-30
+
+_Shipped 2026-12-30 08:26 UTC · commit [3c40a9a](https://github.com/21072026/Internship/commit/3c40a9ad2b5209556f92b5b125dbcf70462a3108)_
+
+- **A lead can be about a person other than the account's primary contact** — nullable `MentorshipRelation.contactId` → `CompanyContact`, read only through `src/lib/leadContact.ts`; null keeps today's rule, so no existing record changes. Making another contact primary, merging two accounts and erasing a person keep every lead on its own person, and a contact with a lead cannot be removed or moved (`409 contact_has_lead`). Nothing binds a lead yet; the form follows (#4273).
+
+## [0.852.0-beta] - 2026-12-30
+
+_Shipped 2026-12-30 08:17 UTC · commit [0d4863b](https://github.com/21072026/Internship/commit/0d4863bfb5ca24e24067829aca615e81ea14543d)_
+
+- **Registrations, paying customers and commission per affiliate campaign** (#3735). Account events take an optional `campaign`, stored on `AffiliateCustomer.campaign` (first one wins, a malformed one is dropped); the partner's campaign table and the admin's customer list show it. `/r/<code>?c=<tag>` hands the tag on as `campaign=` only with the new `forwardCampaign` programme setting, off by default. The "without a campaign" row no longer counts tags past the 20-row limit.
+
+## [0.851.2-beta] - 2026-12-30
+
+_Shipped 2026-12-30 08:17 UTC · commit [ba97138](https://github.com/21072026/Internship/commit/ba971381a845dd42ff66fc714d6fce9a1ea6d22d)_
+
+- **Surveys, push and chat speak the organization's own product (#4624).** A survey made from a built-in instrument was written from the base dictionary, so a MARKETING organization asked its customers about "this program"; the push and chat adapters did the same with the notification sentence. `renderSurveyTemplate()` and `surveyInputFromTemplate()` now take the organization's dictionaries (`orgSurveyTexts()`), `listSurveyTemplates(capabilities)` leaves out the destination and end-of-pairing instruments without `mentorship`, and both adapters render from `emailDictionary(locale, orgId)`. New MARKETING copy for the survey mails, the dashboard's stage note, admin tiers and a few refusals. The nightly health digest is no longer mailed to an organization whose product has no health screen.
+
+## [0.851.1-beta] - 2026-12-30
+
+_Shipped 2026-12-30 08:02 UTC · commit [79f0cbb](https://github.com/21072026/Internship/commit/79f0cbb5206d58771ca792e41fa48e2412830e9b)_
+
+- **Daily screens no longer fail in silence** (#4612). Candidate, mentor, sales and company pages, the same faults the admin rounds removed. Data loss: a follow-up saved while its images could not be read no longer drops them (`nextActionImageIds` is sent only once the stored images are in the form); the floating meeting notes save one after another, so typing on during the first save no longer creates a second note; "load more" on a requisition cannot add the same page twice. Lists cut too early: mentor offers and the document review queue filtered after cutting the list, so people and documents behind the cut never appeared. Some twenty panels that disappeared when their read failed show an error with a retry (`usePanelData()`, `LoadErrorCard` / `LoadErrorLine`), and a value that is not known yet cannot be overwritten. Cut lists say so (`readListLimit()` + `ListCapNote`): interview requests and panels, applications, offers, kudos, document reviews, account notes. Withdrawing an offer, rejecting an application, cancelling an invitation and removing a picture, logo or time away ask first. The mentor's application list also shows the applicant's message, target position and field.
+
+## [0.851.0-beta] - 2026-12-30
+
+_Shipped 2026-12-30 07:59 UTC · commit [52be31b](https://github.com/21072026/Internship/commit/52be31be3bfe421f91820c1003bbcba84d5ae85a)_
+
+- **Sales accounts: the rep adds and edits contacts** on an account they look after or have a record at (`contactEditor()`), and reads that account's contacts in full there. Removing, moving and making primary stay with the ADMIN; every other account stays redacted and answers 404 (#4273).
+
+## [0.850.3-beta] - 2026-12-30
+
+_Shipped 2026-12-30 07:46 UTC · commit [427c2c0](https://github.com/21072026/Internship/commit/427c2c0adba17d2965b5c3899e4bb1bb6e5eb689)_
+
+- **Admin screens on a phone, and event mail in the product's own words** (#4615): a notification event's default mail read the base dictionary, so a MARKETING org's reps got "mentee" / "mentor" copy although the overlay had the right line; `codeDefault()` now takes the org's `emailDictionary()`. The template editor lists only the events the org's product sends (`eventApplies()`) and shows the same defaults. On a phone: six more lists fold their filters (`PhoneFilters`: relation health, SLA, weekly reports, invitations, audit, bug reports), the programme scorecard, the deal value table and the reminder list use `.stack-table`, which now applies to `screen` only so a printed page keeps its columns, dashboard counters sit two by two and a project card uses its full width. The AI limit hint of the sales product claimed one pool for the whole installation; it is per organisation.
+
+## [0.850.2-beta] - 2026-12-30
+
+_Shipped 2026-12-30 07:38 UTC · commit [f1a27ee](https://github.com/21072026/Internship/commit/f1a27ee3f60e23fbcd86d7d6b59ee9a1292fb0ec)_
+
+- **Three more accessibility criteria are checked on every menu screen** (#2864). `e2e/a11y-menu-sweep.spec.ts` checks text spacing (1.4.12), label in name (2.5.3) and focus (3.2.1) across the admin, mentor, mentee and company menus and eleven public pages. It found no failure, so the three rows of the accessibility report now say *Supports*.
+
+## [0.850.1-beta] - 2026-12-30
+
+_Shipped 2026-12-30 07:36 UTC · commit [3d01df9](https://github.com/21072026/Internship/commit/3d01df9570d7fb8d1d4a1fad61ef578f1e8a1cab)_
+
+**Employer pages are linked only where they open** (#4611): a programme without a public address of its own is no longer offered one on the company profile, and the profile, the requisition list and the job board no longer link to a 404 there (`employerPagesFor()`). The requisition list tells the company's owner when open roles could have a public page and leads to the switch.
+
+## [0.850.0-beta] - 2026-12-30
+
+_Shipped 2026-12-30 07:36 UTC · commit [db8dd6f](https://github.com/21072026/Internship/commit/db8dd6f8cb1b9381a64732747cb28d226cf31fe6)_
+
+- **To-dos on a sales lead** — the record's owner can note further work on a lead beside its single follow-up. They are ordinary to-dos (`ProjectTask.relationId`, nullable): on `/todos` and the Today card with the lead's name, ticked through the same route, and the open ones move to the new owner on a hand-off (#4273).
+
+## [0.849.0-beta] - 2026-12-30
+
+_Shipped 2026-12-30 07:36 UTC · commit [db8dd6f](https://github.com/21072026/Internship/commit/db8dd6f8cb1b9381a64732747cb28d226cf31fe6)_
+
+- **Account page: estimated value, close date and a way to the lead** — the leads table of an account shows each record's estimated monthly value and expected close date (a passed one in red) with the open total above it, and the recent interactions link to their lead. A colleague's follow-up, note and estimate are left out unless the org lets the team read whole records, the lead page's own rule. "This account already exists" now links to an account the rep looks after without a record there (#4273).
+
+## [0.848.1-beta] - 2026-12-30
+
+_Shipped 2026-12-30 07:11 UTC · commit [39effd1](https://github.com/21072026/Internship/commit/39effd12ed170b7131991c634399b4440342c1c7)_
+
+**The job board and a role's applicant board start with their rows on a phone**: search stays, the other filters fold behind one button that counts the ones in use (`PhoneFilters`). On the job board a failed load and a filter without a hit no longer read as "no open roles".
+
+## [0.848.0-beta] - 2026-12-30
+
+_Shipped 2026-12-30 06:59 UTC · commit [1a32ce5](https://github.com/21072026/Internship/commit/1a32ce5fa1dfb375f54f7374f33f92c84e8700e6)_
+
+**An employer's open role has its own public page** (#4565) once the company switches it on (`Company.publicRoles`, default off): `/employers/<slug>/jobs/<id>` in every language, in the sitemap, with its own share text and `JobPosting` structured data when description, city and country are known. The employer page linked roles to the signed-in job board, so a shared link showed a sign-in form and no search engine could list a role. A company sets its country on its profile and finds the public address on its requisition; the job board's cards show the company's logo.
+
+## [0.847.4-beta] - 2026-12-30
+
+_Shipped 2026-12-30 06:57 UTC · commit [c04f89c](https://github.com/21072026/Internship/commit/c04f89c9ec48d13a229be8f165153cd065f3fd17)_
+
+- **`mailparser` 3.15.14** (supersedes #4557). It now ships its HTML packages inside itself, with the fixed `domutils` 4.1.2, so 13 packages leave the production tree and the `domutils` override is gone. `npm audit`, the SBOM and the licence inventory do not see the bundled copies; `docs/security-exceptions.md` says where their versions are listed.
+
+## [0.847.3-beta] - 2026-12-30
+
+_Shipped 2026-12-30 06:56 UTC · commit [6c06171](https://github.com/21072026/Internship/commit/6c061715a363a24e8e323b369c441632b5e1ee8e)_
+
+- **Fixed: a programme admin's hiring surfaces stay inside its programmes (#1577).** A `PROGRAM_ADMIN` could list and move every application of the tenant, read every candidate message, decide any document review and change any group session. `visibleApplicationsWhere()`, `outreachActorWhere()`, the two document review routes, the `/api/events` routes and the account page's server read now ask its grants (the printed letters of a postal campaign ask `content.read`); another programme's row is a 404, and a new group session has to name a granted programme.
+
+## [0.847.2-beta] - 2026-12-30
+
+_Shipped 2026-12-30 06:47 UTC · commit [147dc86](https://github.com/21072026/Internship/commit/147dc8624252e00e53f681d273f3e767537ac515)_
+
+- **Admin screens of the sales product, read page by page** (#4603). `/admin/ai` lists only the switches of tasks the organisation's product can run (`AiTaskSpec.capability`); `/admin/organizations` shows the rollout note, the subtitle about tenants and the search to the operator only, and leaves out the columns no listed organisation can fill; on `/admin/users` "Login as" for a record without a login sits in the row's menu, so the row no longer wraps; the clear button of `/admin/invitations` has its own line and appears only when a filter is set; the deal value table starts one month before the first deal. Remaining formal address on admin screens (billing, attributes, announcements, support, safeguarding) is informal like the rest. **Fixed:** `GET /api/users?view=picker` honours `roles`, so the owner filter of the admin board, the default owner of an import, the default lead owner in the settings and the team recipients of a scheduled report no longer list mentees or leads.
+
+## [0.847.1-beta] - 2026-12-30
+
+_Shipped 2026-12-30 06:46 UTC · commit [2b0d9d2](https://github.com/21072026/Internship/commit/2b0d9d2a34327bf1dbbf941b1eeac568a31495b4)_
+
+- **Fixed: an observer admin changes nothing.** The `OBSERVER` tier was refused every write behind `requirePermission()`, but the routes that ask "an admin of the tenant, or one of the two seats" (goals, agendas, minutes, meetings, projects, to-dos, a pair's thread, company contacts) never read the tier. `src/middleware.ts` now refuses every write of an `OBSERVER` session unless its path is listed in `src/lib/readOnlyTierRule.ts` (own account, own conversations and to-dos, public doors), with the same 403 `permission_denied` and `authz.capability_denied` row. Company contacts ask `company.write`, so a `PROGRAM_ADMIN` no longer edits them either.
+
+## [0.847.0-beta] - 2026-12-30
+
+_Shipped 2026-12-30 06:33 UTC · commit [9cdd5b2](https://github.com/21072026/Internship/commit/9cdd5b2ea9a953e4a59a2d4d71bcedf2609b87af)_
+
+- **A programme admin stays inside its programmes, record by record** (#1577). The helpers whose rule is "an admin, or one of the pair" (goals, minutes, agendas, weekly reports, threads, meetings and series, to-dos, projects, documents, CVs, AI drafts, availability, person card, ICS feed) let a PROGRAM_ADMIN open another programme's rows by id; they now ask `outsideProgram()` (`src/lib/programReach.ts`). In return its own programmes open fully: the relation-based analytics reports, the programme list, a candidate's page, meetings and calendar, and the per-relation routes, which pass a lazy subject (`programOfRelation()` / `programOfBody()`, `src/lib/authz.ts`).
+
+## [0.846.1-beta] - 2026-12-30
+
+_Shipped 2026-12-30 06:18 UTC · commit [9b16c39](https://github.com/21072026/Internship/commit/9b16c39d2b39720f7b44cbc15515ed0a5cca2755)_
+
+**One mentee, one active mentor, also when two admins assign at the same moment** (#2286): every transaction that makes a mentorship active or seats a mentee in a group now locks the mentee's row first (`lockMentees()`, `src/lib/activeMentorship.ts`), so simultaneous assignments, reopenings, win-backs, merges and the invitation auto-link run one after the other and the second one is refused. The planned unique index is dropped: it cannot see group seats. No schema change.
+
+## [0.846.0-beta] - 2026-12-30
+
+_Shipped 2026-12-30 06:09 UTC · commit [2339d37](https://github.com/21072026/Internship/commit/2339d37a6d4ea61823ea649b86302adb8a2471b1)_
+
+**Mistyped e-mail domains** (#4591) — `<EmailInput>` (`src/components/ui/EmailInput.tsx`) offers the likely address for `name@gmial.com` and the like, on the public, sign-up, invitation and lead forms. The rule is `suggestEmail()` (`src/lib/emailSuggestion.ts`); it never blocks a form.
+
+## [0.845.1-beta] - 2026-12-30
+
+_Shipped 2026-12-30 06:02 UTC · commit [6b757da](https://github.com/21072026/Internship/commit/6b757daaee7eed09dfa3520dc93e9c0b8b9e978e)_
+
+- **The remaining silent reads of the admin screens** (#4597). The programme pickers on `/admin/mentorship`, the skills-gap report and the project picker on `/admin/invite`, the skill pickers on `/admin/skills`, the announcement audience lists, the e-mail health and log in the settings, the integration roll-up on `/admin/operations`, the funnel and stage-duration cards on `/admin/analytics` and the NPS line of the outcomes report now say when they did not load and offer a retry. The programme cost lines are read a hundred at a time and say when there are more, instead of stopping at 500.
+
+## [0.845.0-beta] - 2026-12-30
+
+_Shipped 2026-12-30 05:46 UTC · commit [ac8f06c](https://github.com/21072026/Internship/commit/ac8f06c5af0c27ce061618a5b0c7d2593361e7a9)_
+
+**A partner's debt from refunds can be asked back** (#3475, part 2): on the affiliate Payouts tab an admin requests a transfer (`AffiliateRepaymentRequest`; the e-mail, category `affiliate-repayment`, is previewed before it is sent), records it when it arrives (`AffiliateRepayment`, in part or in full) or closes the debt as uncollectable with an audited reason. An ended partnership opens the request by itself, without a mail. Requests past their day show on the overview. New tables only; `src/lib/affiliateDebtLedger.ts` is the one place that settles debt.
+
+## [0.844.0-beta] - 2026-12-30
+
+_Shipped 2026-12-30 05:46 UTC · commit [ac8f06c](https://github.com/21072026/Internship/commit/ac8f06c5af0c27ce061618a5b0c7d2593361e7a9)_
+
+**Refunds take their share of the affiliate commission back** (#3475, part 1): `recordAffiliateRefund()` (`src/lib/affiliateRefundWriter.ts`, rule in `affiliateRefundRule.ts`) records money a customer got back on a payment. An unpaid commission is reduced by the refunded share or cancelled; for a paid one the partner owes the share (`AffiliateClawback`), and `createPayout()` deducts it from the next payouts, never below zero (`AffiliatePayout.deductedMinor`). With a reason the admin can leave the commission with the partner. Entry on the payments screen (`POST /api/admin/affiliate/payments/[id]/refunds`); the debt shows on the overview, before a payout and in the partner portal. New tables `AffiliateRefund`, `AffiliateClawback`, `AffiliateClawbackSettlement`, new nullable or defaulted columns only.
+
+## [0.843.0-beta] - 2026-12-30
+
+_Shipped 2026-12-30 05:46 UTC · commit [ac8f06c](https://github.com/21072026/Internship/commit/ac8f06c5af0c27ce061618a5b0c7d2593361e7a9)_
+
+**Refunds from the source system and the imports** (#3475, part 3): `recordInvoiceRefund()` records a refund that names an invoice, split over its payments when it was paid in several (#4238). New account event `payment_refunded` with a `refund` block; the monthly invoice file reads a negative amount as a credit note on the invoice it names; the data workbook reads `REFUNDED`. A total smaller than recorded is a refund of the difference in both imports, except for a payment typed by hand (`total_decreased`, skipped as before). The dry run shows every refund (`refundMinor`), and a delivery sent twice records it once.
+
+## [0.842.0-beta] - 2026-12-30
+
+_Shipped 2026-12-30 05:35 UTC · commit [9c2e575](https://github.com/21072026/Internship/commit/9c2e575fb80d484998a8d3f4f4c6779b336b3eff)_
+
+**An invoice paid in parts is recorded in full** (#4238): the affiliate payment writer takes an invoice's total paid so far (`recordAffiliatePayment({ invoiceTotal: true })`) and writes the difference to what is recorded as one more payment (`AffiliatePayment.invoiceRef`, reference `<invoice>#<n>`), under the partner lock. One pure rule, `invoiceDifference()` in `src/lib/affiliateInvoiceTotalRule.ts`, serves the unified data import, the monthly invoice CSV and `payment_received` with an `invoice_no`; the previews show the row as `UPDATE` with the amount. The same total writes nothing, a smaller one is refused (refunds: #3475).
+
+## [0.841.6-beta] - 2026-12-30
+
+_Shipped 2026-12-30 05:32 UTC · commit [25d6cd7](https://github.com/21072026/Internship/commit/25d6cd72479f4e0d45cb30d5b1305bf0dc3dfd52)_
+
+- **Admin pages: tab and heading agree, the state comes before the form** (#4592). `/admin/re-engagement` is headed like its tab and explains the pool to the admin instead of addressing the mentee; the support tab "Reports" is "Bug reports" and the menu entry "Templates" is "Document templates". `/admin/agreements` lists the pairings and versions first, the editor last, asks before unsaved text is left and keeps Save closed until the current text is loaded. `/admin/insights` says when no AI provider is set up. Desktop candidate cards carry the stage instead of "Assigned", as the phone cards do; the sales product's lead list has no skill, project or orphan filter. `/admin/skills` folds more than six neighbours. Three pages lose their double page padding.
+
+## [0.841.5-beta] - 2026-12-30
+
+_Shipped 2026-12-30 05:09 UTC · commit [1b43ab7](https://github.com/21072026/Internship/commit/1b43ab7e6cd2ff0ff0847c6a02ed2989196fa406)_
+
+**One place, one spelling** (#4587) — eligibility rules on profile fields and the title/location parts of the requisition fit compare through `plainTextKey()` (`src/lib/searchText.ts`): `İstanbul` = `Istanbul`, `Köln` = `Koeln`. The candidate city filter uses `searchWhere()`. Name, title and place fields of the write routes are trimmed, so a value of spaces is refused.
+
+## [0.841.4-beta] - 2026-12-30
+
+_Shipped 2026-12-30 04:46 UTC · commit [2d834ca](https://github.com/21072026/Internship/commit/2d834ca62da2abe6b745184f9a9969e6f307134c)_
+
+- **A settings form that did not load can no longer overwrite what is stored (#4588).** The safeguarding keywords, the evaluation criteria and schedule, the first-contact automation and the stage time limits opened with empty or default values and an active Save button when their data could not be read; saving then replaced the stored settings. Switching the time limits or the working-day rule to a programme or mentor whose rows did not load could also save the previous scope's numbers there. Save now waits for the stored values, and a failed load offers a retry.
+
+## [0.841.3-beta] - 2026-12-30
+
+_Shipped 2026-12-30 04:46 UTC · commit [2d834ca](https://github.com/21072026/Internship/commit/2d834ca62da2abe6b745184f9a9969e6f307134c)_
+
+- **A report outside the plan shows no filters it cannot use (#4588).** `/admin/reports` hides the slice and date fields when the plan does not include the report; the plan notices use the informal address in German and Turkish like the rest of the app; the internship board no longer asks for a sales team; match rounds and plan requests say when the list was cut; the mentor-request form links to the directory when there are more mentors than the picker holds.
+
+## [0.841.2-beta] - 2026-12-30
+
+_Shipped 2026-12-30 04:46 UTC · commit [2d834ca](https://github.com/21072026/Internship/commit/2d834ca62da2abe6b745184f9a9969e6f307134c)_
+
+- **A picker whose choices did not load says so (#4588).** The company, source, tag, mentor, cohort, partner, project, session, template and owner pickers on the admin screens stayed empty when their list could not be read, which reads as "there are none". They now show an error with a retry (`useOptions()` + `<OptionsError>`), and the two-request owner lists ask once.
+
+## [0.841.1-beta] - 2026-12-30
+
+_Shipped 2026-12-30 04:29 UTC · commit [11c754e](https://github.com/21072026/Internship/commit/11c754e532b78fd4b4ea59b6597701dcbf9ad16c)_
+
+**Phone numbers and web addresses as people write them** (#4585) — the WhatsApp button builds its link through `whatsAppNumber()` (`src/lib/telHref.ts`): `0176 …`, `0049 …` and `+49 (0)176 …` open the right chat, a number that names no country says so instead of opening a wrong one. `isValidPhone()` takes `/` and `.`; the profile and onboarding forms explain a refusal in the reader's language. A shared `<Input type="url">` completes a bare domain with `https://`.
+
+## [0.841.0-beta] - 2026-12-30
+
+_Shipped 2026-12-30 04:06 UTC · commit [6547e7d](https://github.com/21072026/Internship/commit/6547e7de3566b3a5baec971baa5b20b7791920f1)_
+
+**Invoice import reads Excel** (#4583) — `/admin/affiliates/invoices` reads `.xlsx` and Windows-encoded CSV files through the shared `readImportFile()`. A number cell of a workbook is read as its format shows it (45.225 shown as 45.23), and one without a format never looks like a thousands group. The subscriber list's CSV follows the reader's language like the other downloads.
+
+## [0.840.1-beta] - 2026-12-30
+
+_Shipped 2026-12-30 03:49 UTC · commit [089cd97](https://github.com/21072026/Internship/commit/089cd97e8ece58a3da48fa27ee2efdb356cf89d7)_
+
+- **A read-only count of what earlier erasures left behind** (#4580). `node prisma/count-erasure-leftovers.mjs` counts the rows that erasures and consent withdrawals from before #4572 and #4575 did not reach. It prints numbers only, never writes, and no deploy runs it.
+
+## [0.840.0-beta] - 2026-12-30
+
+_Shipped 2026-12-30 03:48 UTC · commit [e9e99ff](https://github.com/21072026/Internship/commit/e9e99ff1da76e29fffd50c6a2174b167e26e3697)_
+
+**Bulk invitations read any list** (#4579) — `/admin/invite/bulk` takes an Excel or CSV file and parses with the shared import parser: comma, semicolon or tab, a header row in any order and language, name before address, and recipients copied from a mail program (`Name <address>`). Its own CSV line splitter is gone.
+
+## [0.839.9-beta] - 2026-12-30
+
+_Shipped 2026-12-30 03:38 UTC · commit [e2b8f9f](https://github.com/21072026/Internship/commit/e2b8f9f84e170279b4f6e3e7dbac3c4e324b6167)_
+
+- **The invitation CSV holds every matching invitation (#4568).** It was cut at the board's 2000 newest rows before the status filter was applied, without saying so.
+
+## [0.839.8-beta] - 2026-12-30
+
+_Shipped 2026-12-30 03:38 UTC · commit [e2b8f9f](https://github.com/21072026/Internship/commit/e2b8f9f84e170279b4f6e3e7dbac3c4e324b6167)_
+
+- **Buttons that delete something now ask first (#4568).** Source, stage-history entry, CV, template resets, SSO mapping, admin grant, eligibility rule, saved view, partner terms, calendar connection and calendar link went on one click; they use `useConfirm()` now, with the consequence in the question. Deleting a saved view also reports a failure instead of ignoring it.
+
+## [0.839.7-beta] - 2026-12-30
+
+_Shipped 2026-12-30 03:38 UTC · commit [e2b8f9f](https://github.com/21072026/Internship/commit/e2b8f9f84e170279b4f6e3e7dbac3c4e324b6167)_
+
+- **A list that was cut says so and offers the rest (#4568).** Company inquiries, support tickets, feedback reports, mentorship requests, testimonials and post campaigns stopped at 50 or 100 rows without a word; `src/lib/listLimit.ts` + `<ListCapNote>` add the note and "Show more" (up to 500). The subscriber CSV was cut at 1000 rows and now contains every subscriber.
+
+## [0.839.6-beta] - 2026-12-30
+
+_Shipped 2026-12-30 03:38 UTC · commit [e2b8f9f](https://github.com/21072026/Internship/commit/e2b8f9f84e170279b4f6e3e7dbac3c4e324b6167)_
+
+- **The affiliate import check shows totals per partner (#4568).** `partnerTotals()` sums the file's paid and still owed commissions per partner, so an admin can compare them with the previous system before importing. The removed three-file screen compared them itself; the workbook has no column for the source's totals.
+
+## [0.839.5-beta] - 2026-12-30
+
+_Shipped 2026-12-30 03:38 UTC · commit [e2b8f9f](https://github.com/21072026/Internship/commit/e2b8f9f84e170279b4f6e3e7dbac3c4e324b6167)_
+
+- **An admin panel whose read fails stays on the page (#4568).** SLA compliance, deal value, meeting attendance, cohort and source comparison, benchmark, skills gap, mail queue, suppressions, company entitlements and the mentorship request queue rendered nothing (or "off") after a failed read; they show the error with a retry (`usePanelData()`). The mentor field of the invitation form does the same, and an announcement's audience count no longer keeps the previous audience's number.
+
+## [0.839.4-beta] - 2026-12-30
+
+_Shipped 2026-12-30 03:35 UTC · commit [152aad2](https://github.com/21072026/Internship/commit/152aad202d093da5bbd326dd55b10807b9f6717b)_
+
+- **The preview sanitiser covers every table again** (#4577). `scripts/sanitize-db.mjs` now deletes or overwrites the personal columns and the copied credentials of other systems added since its list was written, switches single sign-on off and empties the job queue. `scripts/test/sanitize-coverage.test.mjs` ties it to the erasure decisions.
+
+## [0.839.3-beta] - 2026-12-30
+
+_Shipped 2026-12-30 03:35 UTC · commit [152aad2](https://github.com/21072026/Internship/commit/152aad202d093da5bbd326dd55b10807b9f6717b)_
+
+- **Withdrawing a consent deletes what it allowed** (#4575). `setConsent()` removes the page views (`ACTIVITY_TRACKING`) or the AI artefacts and the profile digest of every task registered under the consent, in the transaction that records the withdrawal. A provider call that was already running no longer stores its result, and the interaction summary is not returned without an active consent.
+
+## [0.839.2-beta] - 2026-12-30
+
+_Shipped 2026-12-30 03:25 UTC · commit [6b697ab](https://github.com/21072026/Internship/commit/6b697abefeaccd87fe864fdc8b753cb9693af676)_
+
+**CSV downloads follow the reader's language** (#4573) — candidates, placements, reports (also as mail attachment), sales report, invitations, audit log, 2FA coverage, AI usage and roster runs use `;` and a decimal comma in German and Turkish, through the shared `csvRow()` in `src/lib/csvCell.ts`. English files are unchanged.
+
+## [0.839.1-beta] - 2026-12-30
+
+_Shipped 2026-12-30 03:21 UTC · commit [643cbce](https://github.com/21072026/Internship/commit/643cbcee610e5c41cbb09527a4a0823c17cf03d1)_
+
+- **Erasure reaches what it used to walk past** (#4572). Rows keyed by an address only (`src/lib/addressErasure.ts`: invitations, survey invitees, meeting guests, report recipients, partner applications, external reviewers, source contacts, sent-letter snapshots, the sign-in counter), rows an anonymised account kept because only a cascade removes them (`cascadeOnlyOps()`), and short notes and titles. "Forget this contact" uses the same builder. A roster feed no longer writes an anonymised person back. `check:erasure-coverage` now also asks for a decision on person-named short columns and on every table that cascades from `User`.
+
+## [0.839.0-beta] - 2026-12-30
+
+_Shipped 2026-12-30 03:05 UTC · commit [0fa290d](https://github.com/21072026/Internship/commit/0fa290d97697c194f93cdb9938359d0dfd21edb9)_
+
+**Merge two records the scan did not find** (#4566) — `/admin/duplicates` lets an admin search for two candidates or two companies and opens the same comparison, name + password confirmation and audit as for a found pair. `GET /api/admin/duplicates` and `/companies` answer `{ records }` for `?q=` / `?id=`; the candidate page and the company list link there with `?with=<id>`.
+
+## [0.838.2-beta] - 2026-12-30
+
+_Shipped 2026-12-30 02:42 UTC · commit [610cdb7](https://github.com/21072026/Internship/commit/610cdb7c8736b2227d2ec274c29e0ae6a6dad3f5)_
+
+### Changed
+- **Copied code moved into one place, no behaviour change** (#4562): the pager of the affiliate admin lists, the "mentor is full or paused" warning (it was written out in four routes), the stage columns of the two boards, the label/hint/error of `Input` and `Select`, the account switches on the users page, the status line of the mentee's mentorship card, the admin and mentor calendar page, the phone and birth date checks of the profile, and the duplicate-row check (`isUniqueViolation`).
+
+## [0.838.1-beta] - 2026-12-30
+
+_Shipped 2026-12-30 02:12 UTC · commit [1915135](https://github.com/21072026/Internship/commit/1915135cbda60516a4cdfc7fd3aea420810e11ae)_
+
+**Long public pages have a contents row, and links stay inside the product** (#4553). `/features` and `/developers` open with the shared `SectionNav`; the feature groups show how many entries they hold. API paths stay on one line inside the scrolling table. On a marketing host `/developers` no longer links to `/release-notes` (a 404 there) or to the internship demo, and `e2e/host-vertical-public-pages.spec.ts` follows every link of every listed page. A wrong address under `/de` or `/tr` answers in that language. The ROI calculator's button has room for a label on two lines.
+
+## [0.838.0-beta] - 2026-12-30
+
+_Shipped 2026-12-30 02:12 UTC · commit [1915135](https://github.com/21072026/Internship/commit/1915135cbda60516a4cdfc7fd3aea420810e11ae)_
+
+**A company's logo is an uploaded file and is really shown** (#4558). The profile asked for a logo address, but the page policy (`img-src 'self'`) blocks other websites, so the employer page showed a broken image. New `CompanyLogo` table, `POST`/`DELETE /api/companies/[id]/logo` and `GET /api/company-logo/[id]`; the logo appears on the employer page and the job page, and a company merge keeps it. An external brand logo falls back to the logo mark in the app instead of a broken image. The source portal's API page describes a source's own records instead of a company's.
+
+## [0.837.4-beta] - 2026-12-30
+
+_Shipped 2026-12-30 02:09 UTC · commit [077e608](https://github.com/21072026/Internship/commit/077e608b723c069e2cd0023b096f20bf6f8b5aa3)_
+
+**Converting an enquiry warns about a similar company** (#4550) — the conversion answers `409 possible_duplicate` after its own refusals and before anything is created or mailed, unless `confirmDuplicate: true` is sent. The question is one hook now, `useConfirmSimilarCompanies()`, shared with the company form (#4541).
+
+## [0.837.3-beta] - 2026-12-30
+
+_Shipped 2026-12-30 01:42 UTC · commit [fe5adf5](https://github.com/21072026/Internship/commit/fe5adf5bf34bfb6b991923e15d4690ded3ed0240)_
+
+- **Roster feeds only where there is mentorship (#4554).** Menu entry, page (not found), all `/api/admin/roster-feeds` routes (403) and the scheduled sweep need the `mentorship` capability, so the MARKETING vertical no longer has them. Feed rows are kept.
+
+## [0.837.2-beta] - 2026-12-30
+
+_Shipped 2026-12-30 01:42 UTC · commit [fe5adf5](https://github.com/21072026/Internship/commit/fe5adf5bf34bfb6b991923e15d4690ded3ed0240)_
+
+- **A double click no longer sends twice (#4554).** `useOnce()` (`src/lib/useOnce.ts`) lets one action run at a time and gives the button its busy state. Used where nothing guarded the request: creating API keys and webhooks, rotating a secret, test and replay deliveries, saved views, days away, and suggesting another time from an invitation.
+
+## [0.837.1-beta] - 2026-12-30
+
+_Shipped 2026-12-30 01:42 UTC · commit [fe5adf5](https://github.com/21072026/Internship/commit/fe5adf5bf34bfb6b991923e15d4690ded3ed0240)_
+
+- **The affiliate module has one import (#4554).** The old three-CSV takeover screen, its API route and its writer are gone; `/admin/affiliates/migration` redirects to the workbook import, which covers a first takeover too. No data is deleted. The cell rules both imports share live in `src/lib/affiliateImportCells.ts`.
+
+## [0.837.0-beta] - 2026-12-30
+
+_Shipped 2026-12-30 01:36 UTC · commit [8ea5d1c](https://github.com/21072026/Internship/commit/8ea5d1c75dd62a33bd653e014adb6e54df9193cb)_
+
+**“Download my data” holds the person's data, and public pages state import and SSO as they are** (#4547). `GET /api/account/export` gave the profile, mentorships and notifications only. It now also holds messages sent, goals, evaluations, weekly reports, tasks, minutes, notes, applications, offers, consents, survey answers, support messages and the list of uploaded files (`src/lib/personalExport.ts`); other people's private notes, reason codes and staff records stay out, and an impersonated session is refused. `scripts/test/personal-export.test.mjs` compares it with the erasure list. The solution pages, the pricing page and the FAQ now say that imports take Excel as well as CSV and that single sign-on covers OpenID Connect. The Backup card in the settings leads to the organization export instead of the administrator's own file.
+
+## [0.836.2-beta] - 2026-12-30
+
+_Shipped 2026-12-30 01:30 UTC · commit [3f02d26](https://github.com/21072026/Internship/commit/3f02d26229ba21a177ad416a9b69d9da0feb4040)_
+
+Removed the unused `node-cron` dependency (and with it `uuid` 8, an open moderate advisory). Schedules have run through the job queue since #1677.
+
+## [0.836.1-beta] - 2026-12-30
+
+_Shipped 2026-12-30 01:28 UTC · commit [cc69743](https://github.com/21072026/Internship/commit/cc697435edb63bfdf7094dbc48b4eb18a31bdea9)_
+
+- **Text limits that were wider than the column, or missing** — `/api/apply`, `/api/register`, `/api/mentor/mentees`, `/api/profile`, the company and source login routes, meetings, meeting series, offers and the enquiry conversion now cap with `TEXT_LIMITS`, and their forms stop at the same number; a long value used to pass validation and die in the insert as a 500. An e-mailed reply whose Message-ID is longer than 191 characters is stored under a hash of it instead of failing on every mailbox tick. `Company.size` stops at 40 in the two employer forms, as in the API. `Meeting`, `MeetingSeries`, `Offer`, `InvitationToken`, `UserConsent` and `Message` joined `textLimitsRegistry.ts`, and `User.fullName`, `phone`, `whatsapp` and `referralSource` are checked there instead of exempt.
+
+## [0.836.0-beta] - 2026-12-30
+
+_Shipped 2026-12-30 01:24 UTC · commit [ec47c4d](https://github.com/21072026/Internship/commit/ec47c4da80762eb928794458dff0b929f2c55df7)_
+
+**Adding a company warns about a similar one** (#4541) — `POST /api/companies` answers `409 possible_duplicate` with up to five matches from the shared rule (`findCompanyMatches()` in `src/lib/companyDuplicateRule.ts`) unless `confirmDuplicate: true` is sent, like the mentee form (#841). Nothing is blocked or merged. `useModalFocus()` gives the keyboard to the dialog opened last, so Escape on a question no longer closes the form behind it as well.
+
+## [0.835.0-beta] - 2026-12-30
+
+_Shipped 2026-12-30 01:21 UTC · commit [5fd243d](https://github.com/21072026/Internship/commit/5fd243d5a3319f7dd722839760542dd285eda670)_
+
+**A lost deal closes its record** (#2847): entering `DEAL_LOST` ends the relation (`COMPLETED` + `ENDED_EARLY`, `completedAt`) in the stage write's own transaction, so it leaves the billing meter, the attention queue and the open counts without a stage-key special case. Moving it back out reopens it (409 `already_mentored` when the lead has another open record), a win-back turns it into `ENDED_CHURNED`, and the sales board and team book keep listing it. One rule, `lossTransition()` / `lossColumns()` in `src/lib/winBackRule.ts`, shared by the stage write path, the account-event feed and the account import. Backfill `0040-close-lost-records` closes existing open lost records of MARKETING organisations.
+
+## [0.834.5-beta] - 2026-12-30
+
+_Shipped 2026-12-30 01:13 UTC · commit [8a864ce](https://github.com/21072026/Internship/commit/8a864ce6d62fd3b304c1faf9dbf14145dc7a113a)_
+
+- **CSV link on the affiliate payments and payouts screens** — the files from #4363 are now linked there too, with the list's filters (#4542).
+
+## [0.834.4-beta] - 2026-12-30
+
+_Shipped 2026-12-30 01:10 UTC · commit [13a20ee](https://github.com/21072026/Internship/commit/13a20ee0337ace220eebc520540dda95c8713a83)_
+
+**The trust page names every service data can go to, and public pages keep one form of address** (#4537, #4538). `/trust` still named a retired hosting panel, denied any copy of the data outside the server and said that nothing filters by organization. It now lists the six services that were missing (off-site backups, Microsoft 365, Slack and Teams, Expo push, Have I Been Pwned, an external error tracker) and describes tenant separation as it is. `scripts/test/trust-register.test.mjs` compares the register with `.env.example`. The Turkish and German feature catalogue, terms, imprint and accessibility pages use siz / Sie throughout, which `i18n-glossary.test.mjs` now checks. A MARKETING organization's lead list no longer offers a graduation-year filter.
+
+## [0.834.3-beta] - 2026-12-30
+
+_Shipped 2026-12-30 00:51 UTC · commit [525fcfa](https://github.com/21072026/Internship/commit/525fcfaadcd7501c6ab0ac1532188495548e9403)_
+
+- **A page past the end is no longer an empty list (#4539).** Deleting or moving the last row of the last page, or following an old `?page=` link, showed "nothing here yet" although the list had rows. `useLastPage()` (`src/lib/useLastPage.ts`) goes back to the last page that has rows; the paged admin, affiliate, notification, talent pool and job lists use it.
+
+## [0.834.2-beta] - 2026-12-30
+
+_Shipped 2026-12-30 00:51 UTC · commit [525fcfa](https://github.com/21072026/Internship/commit/525fcfaadcd7501c6ab0ac1532188495548e9403)_
+
+- **Six more admin lists keep their filters in the address (#4539).** Activity, audit, relationship health, placements, company inquiries and mentor applications use `useListState()`, so Back, a reload and a shared link return to the same rows. Inquiries and applications also ignore a late answer for a tab that was left (`useLatestRequest()`). The safeguarding queue stays out on purpose (`docs/lists.md`). A link clicked right after a filter change opens again: `useListState()` writes the address before the click is handled, because a write during the navigation cancelled it.
+
+## [0.834.1-beta] - 2026-12-30
+
+_Shipped 2026-12-30 00:45 UTC · commit [f170245](https://github.com/21072026/Internship/commit/f170245fa74e54f9632788e137327f0443fb17e9)_
+
+- **Dependency updates** (supersedes #4258, #4262). `postcss-selector-parser` 6.1.6 closes a CPU-exhaustion bug in the build tooling; `nodemailer` 10.6.11, `mailparser` 3.15.10, `react-hook-form` 7.94.0 and rrweb 2.4.2 are minor and patch updates. The licence inventory now lists `fsevents`, which `prisma` pulls in as an optional production dependency.
+
+## [0.834.0-beta] - 2026-12-30
+
+_Shipped 2026-12-30 00:38 UTC · commit [0e36377](https://github.com/21072026/Internship/commit/0e36377d554a3d54b1c32da4b51eb18f36a09c96)_
+
+**Imports read Excel files and match their columns** (#4371) — every import screen takes `.xlsx` (read in the browser by `src/lib/importFile.ts`, without the `xlsx` package's parse path), UTF-8/UTF-16 and Turkish/German Windows CSVs. The people and marketing-account imports recognize column names in EN/TR/DE and show an editable mapping (`src/lib/importColumns.ts`). People lists may hold 5 000 rows (written in parts of 500, look-alikes found through an index). The marketing import accepts country and stage names besides codes and keys, and its row notes name columns and stages the way the screen does (`src/lib/marketingImportLabels.ts`).
+
+## [0.833.0-beta] - 2026-12-30
+
+_Shipped 2026-12-30 00:38 UTC · commit [0e36377](https://github.com/21072026/Internship/commit/0e36377d554a3d54b1c32da4b51eb18f36a09c96)_
+
+**The company list exports to Excel** (#4376) — `/admin/companies` → `GET /api/admin/export/companies`: every row the filters match, behind `audit.export` + `REPORT_EXPORT`. A MARKETING tenant's file carries the newest funnel record and uses the import mapping's column names, so it can be corrected and imported again.
+
+## [0.832.0-beta] - 2026-12-30
+
+_Shipped 2026-12-30 00:35 UTC · commit [73ec37d](https://github.com/21072026/Internship/commit/73ec37dca252e3fd3d1fd282843639375da6588e)_
+
+**A company sees its new applicants on its first screen** (#4535). `/company` lists applications nobody has moved yet, with a link to the role; each requisition shows how many people applied and how many are new. The cookie banner no longer lies over the buttons of an open dialog. An INTERVIEWER seat now reads only its panels' candidates in `GET /api/company/applications` and on an applicant's page too, as `docs/company-team-seats.md` says. German and Turkish company screens use the formal address throughout.
+
+## [0.831.6-beta] - 2026-12-30
+
+_Shipped 2026-12-30 00:10 UTC · commit [5c1ed2d](https://github.com/21072026/Internship/commit/5c1ed2dfdd32ade1ef0ba07be1470b82d6bc3445)_
+
+- **Scheduled mails print names as text.** The open-position alert, the overdue-stage reminder and the mentee activity table put a name, company or target position into the HTML as it was typed, so markup in a profile became a link in someone else's mail. They now go through `mailHtml()` / `esc()`, and an announcement's link is escaped inside its attribute.
+
+## [0.831.5-beta] - 2026-12-30
+
+_Shipped 2026-12-30 00:10 UTC · commit [5c1ed2d](https://github.com/21072026/Internship/commit/5c1ed2dfdd32ade1ef0ba07be1470b82d6bc3445)_
+
+- **Reminder, automation, match and nudge mails follow the channel table.** The mentor's no-contact reminder, the stage-automation mail and the open-position alert go through `notifyEvent()`, and a nudge asks the same rule, so the "E-mail" box and quiet hours on `/account` apply to them. The no-contact reminder is sent at most once per mentor and day.
+
+## [0.831.4-beta] - 2026-12-30
+
+_Shipped 2026-12-30 00:03 UTC · commit [bc845f8](https://github.com/21072026/Internship/commit/bc845f8705104b37242e0061e593fddc6ab80775)_
+
+**Dead link and job application, for somebody who is signed in** (#4532). The 404 page offered registration and "Become a mentor" to people who already have an account; it now leads them back to their own dashboard. The job application form tells a mentee when the CV or the skills are missing from the profile the company will open, with a link straight to the field (`applicationProfileGaps()`, on the completeness meter's rule); applying stays possible.
+
+## [0.831.3-beta] - 2026-12-30
+
+_Shipped 2026-12-30 00:03 UTC · commit [bc845f8](https://github.com/21072026/Internship/commit/bc845f8705104b37242e0061e593fddc6ab80775)_
+
+**"Request this mentor" stays in view** (#4528): `/portal?mentor=<id>` scrolls to the request form, and the picked mentor is kept in the browser (`src/lib/askedMentor.ts`, seven days, per account) while the mentee completes profile and CV.
+
+## [0.831.2-beta] - 2026-12-29
+
+_Shipped 2026-12-29 23:59 UTC · commit [37cbf13](https://github.com/21072026/Internship/commit/37cbf13fcfe786a827f85c4ff8846273c0ddeecb)_
+
+- **Affiliate admin screens recover from a failed request (#4530).** The eleven screens under `/admin/affiliates` load through `sendRequest()` and show `LoadErrorCard` with a retry; a failed access check no longer reads as "view only", and a refused save names its reason. Saving the commission plan re-reads only the plan, so contract and referral text being written on another tab survives, and all settings sections ask before unsaved work is left (`useUnsavedChanges`).
+
+## [0.831.1-beta] - 2026-12-29
+
+_Shipped 2026-12-29 23:59 UTC · commit [37cbf13](https://github.com/21072026/Internship/commit/37cbf13fcfe786a827f85c4ff8846273c0ddeecb)_
+
+- **Admin lists tell "no match" from "nothing here yet" (#4530).** A search or filter without a hit showed the first-run screen on companies and candidates ("no companies yet, add one"), and a bare line elsewhere. All of them now render `<NoMatches onClear>` (`src/components/ui/NoMatches.tsx`), whose button drops every filter of the list. Candidates, offers and placements that cannot load show `LoadErrorCard` with a retry instead of an empty list or a dead line.
+
+## [0.831.0-beta] - 2026-12-29
+
+_Shipped 2026-12-29 23:36 UTC · commit [6979aa6](https://github.com/21072026/Internship/commit/6979aa69fe71a6ad74d6b1b4fcafab433bbf507f)_
+
+**A public profile leads somewhere** (#4520): a signed-out visitor of a requestable mentor's `/p/<id>` gets sign-in and create-account buttons that come back to the request form; public projects on a profile link to their page. `/auth/register` accepts `callbackUrl` and keeps it through e-mail confirmation (`withTarget()` / `peekSignInTarget()` in `src/lib/signInTarget.ts`); the sign-in page passes it on to "create account", the demo drops it when it hands registration to the main site.
+
+## [0.830.3-beta] - 2026-12-29
+
+_Shipped 2026-12-29 23:32 UTC · commit [388858f](https://github.com/21072026/Internship/commit/388858f7da20d4e9193cac6db8bcd13624a3bb66)_
+
+- **Support pushes go through the notification router** (#4525). The "Push" box of the channel table, quiet hours and blackout days now apply to them, each one has a ledger row, and after quiet hours a ticket buzzes once, not at all when it was read meanwhile.
+
+## [0.830.2-beta] - 2026-12-29
+
+_Shipped 2026-12-29 23:20 UTC · commit [a1d6cc5](https://github.com/21072026/Internship/commit/a1d6cc5402edf9c5f0d970170ee65ddcf9f9cacd)_
+
+- **The channel table on `/account` now covers the bell and message mail** (#4516). `notify()`, the direct bell write used by about 60 call sites, asks the category switch and the "In-app" box; essential events stay exempt. The mail copy of a new message goes through the notification router, so "E-mail" off, quiet hours and blackout days apply, and a mail held overnight is dropped when the thread was read meanwhile. The unread digest waits for the window as well.
+
+## [0.830.1-beta] - 2026-12-29
+
+_Shipped 2026-12-29 23:09 UTC · commit [918f97e](https://github.com/21072026/Internship/commit/918f97ea669a7cd83ce3fd64f2b87ce7d53b4540)_
+
+**The invited address no longer lands under the invitee's typing** — on `/auth/register?token=…` the pre-filled address arrives a moment after the page; when the cursor was already in the e-mail field it joined what was being typed and the browser refused the form. It now waits until the field is left, and fills it only if it is still empty.
+
+## [0.830.0-beta] - 2026-12-29
+
+_Shipped 2026-12-29 23:05 UTC · commit [e830544](https://github.com/21072026/Internship/commit/e830544ceb83475dd33dbc68564c9967d7509f33)_
+
+- **Admin editors ask before unsaved changes are lost** (#4521). `useUnsavedChanges(value)` (`src/hooks/useUnsavedChanges.ts`) compares what an editor would save with its last saved state; a click on a link of the app asks through `useConfirm()`, closing or reloading the tab through the browser. Used by settings, form definitions, pipeline stages, matching rules, announcements, newsletters, automations, nudges, programme journeys and post campaigns. In every dialog built on `useModalFocus()`, a click on the backdrop no longer closes it once something was typed, nor when a text selection ends outside it.
+
+## [0.829.0-beta] - 2026-12-29
+
+_Shipped 2026-12-29 22:59 UTC · commit [bd875c4](https://github.com/21072026/Internship/commit/bd875c47a3d8eac7a96aea8ad7b745e8f2041c5b)_
+
+**Mentor application link** (#4514): `/apply/<mentorId>` wears the public header and footer, has its own share text and is `noindex`; `POST /api/apply` runs the shared bot filter (`looksAutomated()`) before it opens an account or mails anyone, stores the applicant's language and writes the welcome mail in it; an address that already has an account gets a way to sign in, and errors show beside the button.
+
+## [0.828.4-beta] - 2026-12-29
+
+_Shipped 2026-12-29 22:48 UTC · commit [5e07a92](https://github.com/21072026/Internship/commit/5e07a9262df8510c1e211b9d500a308a01c34eb8)_
+
+- **After quiet hours a thread buzzes once, and only if it is still unread** (#4513). A held new-message push is skipped when the thread was read or muted meanwhile, the message was deleted, or a later message in the same thread has its own push. It was sent once per message, without another look.
+
+## [0.828.3-beta] - 2026-12-29
+
+_Shipped 2026-12-29 22:47 UTC · commit [bbee6c8](https://github.com/21072026/Internship/commit/bbee6c80ba35bf6325f4e120e46d544e9db39fd9)_
+
+Affiliate admin: the list filter bar is one compact row (labels kept for screen readers, search with an icon, the date range as one control); the payment and payout entry forms open from a button beside the list instead of standing above it; the settings page's own tabs use the segmented control of the other sub-tabs (#4272).
+
+## [0.828.2-beta] - 2026-12-29
+
+_Shipped 2026-12-29 22:44 UTC · commit [cafe9f0](https://github.com/21072026/Internship/commit/cafe9f0e25127de896df4d335fd9a5d7b5b59c34)_
+
+**Every way of signing in leads back to the page a link pointed at** — SSO, a social account and the mailed sign-in link now end where the password form does (`src/lib/signInTarget.ts`: kept in the browser for 30 minutes, read once, never sent to the identity provider).
+
+## [0.828.1-beta] - 2026-12-29
+
+_Shipped 2026-12-29 22:44 UTC · commit [cafe9f0](https://github.com/21072026/Internship/commit/cafe9f0e25127de896df4d335fd9a5d7b5b59c34)_
+
+**A mentor without mentees can start** — the empty mentee list on the mentor's home page and the empty board offer "Add mentee" instead of saying there is nothing to do (`/api/mentor/mentees` has allowed it all along).
+
+## [0.828.0-beta] - 2026-12-29
+
+_Shipped 2026-12-29 22:44 UTC · commit [cafe9f0](https://github.com/21072026/Internship/commit/cafe9f0e25127de896df4d335fd9a5d7b5b59c34)_
+
+**A new mentee is led to the mentor request** — the first-run checklist gains "Ask for a mentor" after profile and CV (done by a pending request or any mentorship), the public profile is marked optional, and the empty journey, questions and mentor-directory pages link to the request form instead of only saying that nothing is there.
+
+## [0.827.0-beta] - 2026-12-29
+
+_Shipped 2026-12-29 22:44 UTC · commit [cafe9f0](https://github.com/21072026/Internship/commit/cafe9f0e25127de896df4d335fd9a5d7b5b59c34)_
+
+**Published employer pages can be found** — the sitemap lists them for the host's tenant in all three languages, `/tr/` and `/de/employers/<slug>` exist, and the page carries `Organization` structured data.
+
+## [0.826.7-beta] - 2026-12-29
+
+_Shipped 2026-12-29 22:34 UTC · commit [78dbe46](https://github.com/21072026/Internship/commit/78dbe46e117055c2ce2efd0829580c240baba214)_
+
+- **A reminder held by quiet hours is checked again before it leaves** (#4510). When the window opens, a meeting or group session reminder is skipped if the meeting has begun (`expired`) or was cancelled or moved (`superseded`). Push and chat reminders had no expiry at all; the mail had one for the start time only.
+
+## [0.826.6-beta] - 2026-12-29
+
+_Shipped 2026-12-29 22:08 UTC · commit [757390f](https://github.com/21072026/Internship/commit/757390f4fa96cadca3b48cd3fdf8777727ffef69)_
+
+- **A newsletter that is still being sent is not sent a second time** (#4506). The quarter-hour tick resumed every issue in `SENDING`, a run still in progress included, which mailed people twice (bulk mail inline) or counted them twice (bulk mail queued). A run now touches its issue every minute and only one that has been quiet for five minutes is resumed.
+
+## [0.826.5-beta] - 2026-12-29
+
+_Shipped 2026-12-29 22:05 UTC · commit [ebe8d5a](https://github.com/21072026/Internship/commit/ebe8d5a296bef27d5c5928282af9cdc38c0a614a)_
+
+- **Four pages no longer download the whole dictionary** (#4504). `/u/[token]`, `/admin/email`, `/mentor/email` and `/admin/analytics/outcomes` imported `src/i18n/dictionaries.ts` in client code, which put every text of all three languages (2.5 MB of JavaScript) into their bundle. Their server pages now pass only the texts they print, and the unsubscribe page shows a reader the wording of the product they are on. `scripts/test/client-dictionary.test.mjs` fails when a client file reaches the dictionary again.
+
+## [0.826.4-beta] - 2026-12-29
+
+_Shipped 2026-12-29 22:05 UTC · commit [ebe8d5a](https://github.com/21072026/Internship/commit/ebe8d5a296bef27d5c5928282af9cdc38c0a614a)_
+
+- **The dictionary is one file per area and locale** (#4507). `src/i18n/dictionaries.ts` (45,270 lines) is now the import path only; the texts live in `src/i18n/messages/<locale>/<area>.ts`, 29 areas per locale, none over 1,000 lines. Every string, key and per-page dictionary scope is unchanged. `i18n:export` / `i18n:import`, the scope scan and the affected-spec picker read the new files, and `scripts/test/dictionary-structure.test.mjs` refuses a namespace in two areas or an area file nothing imports.
+
+## [0.826.3-beta] - 2026-12-29
+
+_Shipped 2026-12-29 21:56 UTC · commit [46eb00a](https://github.com/21072026/Internship/commit/46eb00a8a316fd67b0c62c46a2c28169efeba703)_
+
+- **Admin record pages and saves survive a failed request (#4493).** Candidate, mentor application, form, post campaign, matching round, programme journey, feedback report and the pipeline board show the error card with a retry when their read fails, instead of "not found", an endless placeholder or empty columns. Requests on admin screens (affiliate pages excepted) go through `sendRequest()`, so a dropped connection is a refused save: the button comes back and the screen says why.
+
+## [0.826.2-beta] - 2026-12-29
+
+_Shipped 2026-12-29 21:56 UTC · commit [46eb00a](https://github.com/21072026/Internship/commit/46eb00a8a316fd67b0c62c46a2c28169efeba703)_
+
+- **Admin screens say when something failed** (#4493). Thirty-odd admin lists read "no records" (or stayed blank, or spun forever) when their request failed; they now show `LoadErrorCard` / `LoadErrorLine` with a retry. One-click writes that ignored a refusal (deactivate, delete, resend, snooze, acknowledge, SSO mappings, webhooks, API keys …) go through `useAdminWrite()`, which says why in a toast, and the mentor dialog stays open when its save is refused. The browser's own confirm and prompt boxes on admin screens are replaced by `useConfirm()` / `useAskText()` (now with `defaultValue`); deleting a webhook or an audit stream and revoking an API key ask first.
+
+## [0.826.1-beta] - 2026-12-29
+
+_Shipped 2026-12-29 21:53 UTC · commit [9ee71ef](https://github.com/21072026/Internship/commit/9ee71ef03de11d4e262c2509584773a9a5070bb8)_
+
+- **No reminders to a switched-off account** (#4498) — bulk mail, push and chat (deadlines, meeting reminders, unread digests, no-contact reminders) now stop at an account that was deactivated, in the notification router (`account_off`) and in `sendEmail()`. The no-contact and next-action sweeps leave such an owner out without using up the reminder, so whoever takes the record over still gets it. Accounts waiting for approval, essential mail and the re-engagement pool are unaffected.
+
+## [0.826.0-beta] - 2026-12-29
+
+_Shipped 2026-12-29 21:26 UTC · commit [73d7c1a](https://github.com/21072026/Internship/commit/73d7c1ab217e75a96375f9c21ba12a84b2d58ce5)_
+
+**Public records say what to do next** — a signed-out reader of an employer page or of an active public project finds sign-in (with the way back) and registration, and the ROI calculator's result leads to the programme enquiry with its plan. A shared link to an employer or a project shows that record's own text instead of a generic line (`src/lib/snippet.ts`).
+
+## [0.825.2-beta] - 2026-12-29
+
+_Shipped 2026-12-29 21:07 UTC · commit [a586bc4](https://github.com/21072026/Internship/commit/a586bc4958c8d4884f2d41d9dbd4920a2628e37f)_
+
+- **Fixed: a delisted address starts with a clean soft-bounce count** — bounces from before the delist no longer count, so one more full mailbox does not suppress the address again (#4495).
+
+## [0.825.1-beta] - 2026-12-29
+
+_Shipped 2026-12-29 21:02 UTC · commit [31926b8](https://github.com/21072026/Internship/commit/31926b8256038a228ba52b1a2c6020d97b1f4388)_
+
+- **The mail service is split by subject** (#4491). `src/services/emailService.ts` (7,400 lines) is now a door that re-exports 14 files under `src/services/email/`: transport, links, layout, unsubscribe, send, the mails and the scheduled sweeps. No mail, schedule or import path changes. `check:tenant-queries` no longer takes an imported helper near the top of a file for a tenant filter; the two sites it had hidden were reviewed and are scoped by their callers.
+
+## [0.825.0-beta] - 2026-12-29
+
+_Shipped 2026-12-29 20:59 UTC · commit [6955d5f](https://github.com/21072026/Internship/commit/6955d5fa76851fe17f40aeb8676946d9cdfc3892)_
+
+**Signing in leads back to the page that was asked for** — a link from a mail or a shared address, opened signed out, ended on the dashboard after signing in. Every page that needs a session now passes its own address, query included, through `signInHere()` (`src/lib/signInHere.ts`); role homes stay unnamed, and a page of another role still ends at the person's own home.
+
+## [0.824.4-beta] - 2026-12-29
+
+_Shipped 2026-12-29 20:57 UTC · commit [b0ccd7b](https://github.com/21072026/Internship/commit/b0ccd7b6bdaa8208c0fe04e990f44a56c865d20b)_
+
+- **Fixed: browser push ends with the session, and notices no longer replace each other** — signing out (or revoking every session) now removes the browser's push subscription, the same person gets it back at the next sign-in there, and an impersonating admin cannot subscribe their browser. One-shot push events carry their own tag, an outage of the push service no longer deletes working devices, and a push that no device accepted is `FAILED` in the ledger instead of `no_device` (#4487).
+
+## [0.824.3-beta] - 2026-12-29
+
+_Shipped 2026-12-29 20:28 UTC · commit [e9c79e0](https://github.com/21072026/Internship/commit/e9c79e0c1b5278aea8d28aaf5cb30cce70878e38)_
+
+**Signed-in pages carry less text they never show.** The sales and partner areas ship their dictionary per section, like the mentor and mentee areas (the lead list went from 131 KB of German dictionary JSON to 70 KB), and the frame every admin and mentor page shares dropped from 46 and 38 KB to 12 KB: count badges and role names have blocks of their own (`navBadges`, `roleNames`), the words of a tour are fetched when the tour starts (`GET /api/guidance/tour`), and the scope scanner no longer counts a key deep in one block as a read of another (#4445).
+
+## [0.824.2-beta] - 2026-12-29
+
+_Shipped 2026-12-29 20:22 UTC · commit [5d9c73e](https://github.com/21072026/Internship/commit/5d9c73e7da98c2024f603be02ea06b9b89ae215f)_
+
+- **Fixed: a second silent episode gets its check-in mail** — the "still interested?" nudge was named by relation and counter only, so after an answer had reset the counter the delivery ledger took the next episode's first nudge for the old one and dropped it (#4484).
+
+## [0.824.1-beta] - 2026-12-29
+
+_Shipped 2026-12-29 20:09 UTC · commit [4c44160](https://github.com/21072026/Internship/commit/4c441607dcb233fec2e98992e47293ea2ae3ecab)_
+
+- **Seven more mails go through the notification router** — role change, project join request, public-profile enquiry, group session (seat / call-off) and meeting invite, move and cancellation now have a delivery-ledger row, follow the channel matrix and quiet hours, are retried after a failed send and leave once per occasion; an invitation is not mailed after its meeting has ended. A routed mail that is already rendered no longer keeps its parameters in the clear part of the job. Fixed: a meeting moved a second time to the same hour was not announced again (#4473, #1711).
+
+## [0.824.0-beta] - 2026-12-29
+
+_Shipped 2026-12-29 19:48 UTC · commit [ee2f262](https://github.com/21072026/Internship/commit/ee2f262e23fabdabf82ccaa1198f0a9c2b2d1069)_
+
+**The public demo no longer loses enquiries** — on the demo host `/signup`, `/for-companies`, `/for-companies/signup`, `/apply-as-mentor` and `/auth/register` lead to the main site with plan, campaign and language kept (`src/lib/demoHandoff.ts`); before, they wrote into a database that is wiped twice a day. The demo's root opens the choice of role with one-click sign-in instead of a second landing page, and the demo bar links to changing the role and to starting with one's own data.
+
+## [0.823.0-beta] - 2026-12-29
+
+_Shipped 2026-12-29 19:44 UTC · commit [c9ed380](https://github.com/21072026/Internship/commit/c9ed38045681a7f9334f1c90800b5ab4909e1619)_
+
+- **Admin record page and phone layouts** (#4466). `/admin/candidates/[id]` gets the section links the mentor's page has; a MARKETING lead no longer shows cohort, project or internship timeline filters (`visibleKinds()` follows the org's modules) and the page stops calling routes that answer 403 there. The to-do row wraps by its card's width. The stage editor and mentee activity fit a phone; relation health, operations, offers, placements, skills, organizations, sources and cohorts show one block per row there (`.stack-table`), and the filters of mentorships and companies fold behind one button (`PhoneFilters`). `/admin/attributes` lists before it creates, and `/admin/subscribers` shows loading, empty and error states.
+
+## [0.822.4-beta] - 2026-12-29
+
+_Shipped 2026-12-29 19:38 UTC · commit [53239c9](https://github.com/21072026/Internship/commit/53239c9d0e4cc07007e7f72d41e26ab587127b89)_
+
+**List pages ship only their own dictionary part (#4470).** `/mentor/mentees`, `/admin/candidates` and the `/admin/affiliates` tabs shared one i18n scope with their record pages. `SPLIT_SECTIONS` in `scripts/i18n-scopes.mjs` gives each sub-directory its own scope on top of the section's: German dictionary JSON goes from 110 to 24 KB on the mentee list and from 120 to 47 KB on the candidate list.
+
+## [0.822.3-beta] - 2026-12-29
+
+_Shipped 2026-12-29 19:37 UTC · commit [8b85417](https://github.com/21072026/Internship/commit/8b8541709a6a34fef606ad64d27b38c20e72d53e)_
+
+- **The partner programme's guides match today's screens** — overdue commissions and missing bank details on the overview, customer search, CSV files, paying out from the commission list, transaction counts as a payment's base, and the payout notice; `help-guides.test.mjs` now also checks every label these two guides quote (#4287).
+
+## [0.822.2-beta] - 2026-12-29
+
+_Shipped 2026-12-29 19:29 UTC · commit [d0ecbb5](https://github.com/21072026/Internship/commit/d0ecbb57ed9790d231087e49b236fefa086caf70)_
+
+**Dead ends on the first screens** — a stale password-reset link leads straight to requesting a new one, and the document review queue no longer reports "the decision could not be saved" when it merely failed to load or the reader has no queue (`loadJson`, `LoadErrorLine`). A SOURCE login whose source was deleted is told that it is not linked, instead of getting a form that answers 403. The markers in the employer's first-steps list keep their size on phones. The enquiry form names an e-mail address it cannot accept at the field instead of reporting a fault on our side, and its text fields stop at the length the server takes. The mentee application page links the privacy notice and the home page. German and Turkish texts on the source portal and the application page keep one form of address.
+
+## [0.822.1-beta] - 2026-12-29
+
+_Shipped 2026-12-29 19:25 UTC · commit [5d7fdd6](https://github.com/21072026/Internship/commit/5d7fdd6f147bef88a84fb69963bfd6fe550f6785)_
+
+**One template list behind three admin screens** — goal templates, message templates and session guides share `useTemplatePool()` and `<TemplateList>` (`src/components/admin/TemplatePool.tsx`): reading and writing the pool, search with its spoken result count, editing in place and the delete question. The document-requirement route uses `isUniqueViolation()`. No behaviour change.
+
+## [0.822.0-beta] - 2026-12-29
+
+_Shipped 2026-12-29 19:17 UTC · commit [71f2ac8](https://github.com/21072026/Internship/commit/71f2ac8af6723e35fa71e431b9af4955958579ec)_
+
+- **Rotating a webhook secret has an overlap** (#4440). For 24 hours after a rotation each delivery also carries `X-Signature-Previous`, the HMAC under the replaced secret, so a receiver that accepts either header loses no event while it is redeployed. `X-Signature` and the body are unchanged; the recipe on `/developers` shows the check. On `/admin/integrations` the webhook's address and events are readable again next to its buttons, and a new secret scrolls into view.
+
+## [0.821.20-beta] - 2026-12-29
+
+_Shipped 2026-12-29 19:12 UTC · commit [8a6d1c6](https://github.com/21072026/Internship/commit/8a6d1c6a54c731cd70f96e282217e2a34ed08448)_
+
+**Help: the guides cover the newest screens** (#4287): outside guests, connected calendars and the meeting rating for mentors; stepping through leads, correcting an interaction and the account search for sales; one owner for several accounts for sales administrators.
+
+## [0.821.19-beta] - 2026-12-29
+
+_Shipped 2026-12-29 19:03 UTC · commit [c31cd7e](https://github.com/21072026/Internship/commit/c31cd7ed407dc8011584e1d24a17b7ed19206708)_
+
+**Shared code for the last copied route checks** — the two admin CSV imports for existing people (`runCsvImportRoute()`), the single and batch account-event routes (`openEventSource()`), the edit and delete handlers of interactions, relation notes and agenda lines, the two permission guards in `authz.ts`, the versioned legal texts (`pickActiveText()`) and the notification mail's result handling each have one implementation; 40 unused exports and the last untyped Prisma access are gone. No behaviour change.
+
+## [0.821.18-beta] - 2026-12-29
+
+_Shipped 2026-12-29 18:53 UTC · commit [0a5c31d](https://github.com/21072026/Internship/commit/0a5c31db2e0ad3c499457999707ef7ade53ec8c7)_
+
+**Opening the inbox no longer writes for every mentorship.** `/messages` and `GET /api/conversations` ran one `UPDATE Message` per mentorship on every visit to move old relation messages into the pair's conversation, although after the first visit there is nothing to move, and each one locked the messages it scanned. Two reads now tell which pairs still need it (#4457).
+
+## [0.821.17-beta] - 2026-12-29
+
+_Shipped 2026-12-29 18:52 UTC · commit [164ee56](https://github.com/21072026/Internship/commit/164ee56582571b6db506a8a541b63f08d694e2ec)_
+
+**The sample programme and the starter rubrics speak the admin's language.** `createSampleProgram()` and `applyOrgStarterPack()` stored English titles, notes and rubric names whatever language the admin used; they now pick the words by the locale already passed in. Rows that exist keep theirs, and removal still goes by the `sampleData` flag, never by the name.
+
+## [0.821.16-beta] - 2026-12-29
+
+_Shipped 2026-12-29 18:52 UTC · commit [164ee56](https://github.com/21072026/Internship/commit/164ee56582571b6db506a8a541b63f08d694e2ec)_
+
+**The MARKETING product speaks sales on its shared admin screens.** About 65 strings on automations, leads, duplicates, service levels, retention, analytics, surveys and settings still said candidate, programme, university or CV to a sales team; they now have MARKETING overlay entries in EN/TR/DE. Turkish uses one term, "müşteri adayı", where a few texts said "potansiyel müşteri". INTERNSHIP copy is unchanged.
+
+## [0.821.15-beta] - 2026-12-29
+
+_Shipped 2026-12-29 18:52 UTC · commit [164ee56](https://github.com/21072026/Internship/commit/164ee56582571b6db506a8a541b63f08d694e2ec)_
+
+**Ten mails and one chat line in the recipient's language.** New message, application, mentorship request and decision, meeting request and decision, public profile contact, project join request, interaction reminder and data retention mails were hard-coded English for everybody; so was the "started a meeting" line in a chat. They now follow `User.preferredLanguage` through `emailDictionary()` (`personMail`, `mentorshipMail`, both server-only), dates included. `mailHtml()` (`src/lib/mailText.ts`) escapes every name, which the application, message, reminder and retention mails did not do.
+
+## [0.821.14-beta] - 2026-12-29
+
+_Shipped 2026-12-29 18:52 UTC · commit [164ee56](https://github.com/21072026/Internship/commit/164ee56582571b6db506a8a541b63f08d694e2ec)_
+
+**The interview panel outcome card shows words, not codes.** The application list read `SCREENING`, and the note about the pipeline printed a stage key or a code such as `no_next_stage`. Both are worded in the reader's language now; the outcome route returns the stage label.
+
+## [0.821.13-beta] - 2026-12-29
+
+_Shipped 2026-12-29 18:52 UTC · commit [164ee56](https://github.com/21072026/Internship/commit/164ee56582571b6db506a8a541b63f08d694e2ec)_
+
+- **One word per concept in the Turkish and German copy** — Turkish: `mentor` (138 strings said `mentör`, a form the per-tenant terminology does not replace), `kurum`, `parola`, `kohort`, `pipeline`, `yönetici`; German: `Phase` for a pipeline stage, `Plan`, `Wiedervorlage`, the colon form. `docs/i18n.md` carries the glossary and `scripts/test/i18n-glossary.test.mjs` keeps the drifting words out.
+
+## [0.821.12-beta] - 2026-12-29
+
+_Shipped 2026-12-29 18:52 UTC · commit [164ee56](https://github.com/21072026/Internship/commit/164ee56582571b6db506a8a541b63f08d694e2ec)_
+
+**One register per screen in Turkish and German.** About 540 strings said "siz"/"Sie" on screens and in mails that otherwise say "sen"/"du", often in the same dialog. Everything an administrator, mentor, sales rep or mentee reads is now informal; public buyer pages, company, source and partner screens stay formal. The rule is written down in `docs/i18n.md`.
+
+## [0.821.11-beta] - 2026-12-29
+
+_Shipped 2026-12-29 18:52 UTC · commit [164ee56](https://github.com/21072026/Internship/commit/164ee56582571b6db506a8a541b63f08d694e2ec)_
+
+**Percentages and scores in the reader's notation.** About 45 figures on 35 screens were printed as `45%` and `3.5/5` in every language; Turkish now reads `%45` and `3,5/5`, German `45 %` and `3,5/5`, charts included. New `useNumberFormat()` hook over `src/lib/money.ts`, with a guard test. CSV and Excel exports are unchanged.
+
+## [0.821.10-beta] - 2026-12-29
+
+_Shipped 2026-12-29 18:52 UTC · commit [164ee56](https://github.com/21072026/Internship/commit/164ee56582571b6db506a8a541b63f08d694e2ec)_
+
+**Import row notes in the reader's language.** The marketing account import, the Klaviyo preview and a paused roster feed showed the engine's English sentences to every reader. They are now worded from `importReasons` (EN/TR/DE) by the pure `src/lib/importReasonText.ts`; the engines, the CLI report and stored runs keep their English text, and the file's own values and column names are carried over untouched. `scripts/test/import-reason-text.test.mjs` reads every reason out of the engines' source and fails on one without an entry. Also: the last English words on the Turkish landing cards, and the contributor terms' connection error.
+
+## [0.821.9-beta] - 2026-12-29
+
+_Shipped 2026-12-29 18:52 UTC · commit [164ee56](https://github.com/21072026/Internship/commit/164ee56582571b6db506a8a541b63f08d694e2ec)_
+
+**Empty lists say why they are empty.** A search or filter without a hit on the mentors, mentorships, users, cohorts, sources, organizations, audit, activity, template, mentor application and company candidate lists read "No … yet", as if nothing had ever been created; it now says that nothing matches the filters (`common.noMatches`). Ten first-use texts name the next step.
+
+## [0.821.8-beta] - 2026-12-29
+
+_Shipped 2026-12-29 18:52 UTC · commit [164ee56](https://github.com/21072026/Internship/commit/164ee56582571b6db506a8a541b63f08d694e2ec)_
+
+**Administration screens word a refusal in the reader's language.** About 30 admin screens and dialogs printed the API's own English sentence ("Cannot unlock another admin", "Validation failed") whatever language the person had chosen. The routes now send a `code`, `adminFailure()` (`src/lib/adminFailure.ts`) words it from the new `adminErrors` namespace, and `e2e/localized-refusals.unit.spec.ts` covers the admin area too. The candidate list no longer reads as empty when loading it failed.
+
+## [0.821.7-beta] - 2026-12-29
+
+_Shipped 2026-12-29 18:35 UTC · commit [1e64846](https://github.com/21072026/Internship/commit/1e648463b5f5797cb7ecd073d0c8221764e1dd88)_
+
+**A finished refresh or navigation always reaches the screen** — the React that Next 15.5 bundles could forget a transition whose data arrived while it was rendering, so a `router.refresh()` or a link fetched the new content and kept showing the old one. The upstream fix (facebook/react#36134, shipped only from Next 16.3) is applied to the client bundle at build time by `scripts/react-dom-ping-loader.cjs`.
+
+## [0.821.6-beta] - 2026-12-29
+
+_Shipped 2026-12-29 18:23 UTC · commit [cf01fc8](https://github.com/21072026/Internship/commit/cf01fc8256b1659125fcf96ba5cf474478df53e9)_
+
+**The missing-documents filters fit a phone.** On `/admin/documents?tab=requirements` a long stage name made the stage filter wider than a 360 px screen; the two selects now stop at the row's width. The dashboard screenshot baselines follow the menu and the first-steps card as they are on `main`.
+
+## [0.821.5-beta] - 2026-12-29
+
+_Shipped 2026-12-29 18:22 UTC · commit [5a4f706](https://github.com/21072026/Internship/commit/5a4f7061353cfbda065b32fa3fd01d77113d9c7e)_
+
+**Public forms no longer drop people whose device clock runs ahead** — the spam filter compared the server's clock with the visitor's, so a clock a few seconds ahead read as a bot: the visitor saw "thank you" and nothing was stored. The browser now measures the time the form was open (`useFormTimer`), and all six public forms share one rule (`src/lib/formTiming.ts`).
+
+## [0.821.4-beta] - 2026-12-29
+
+_Shipped 2026-12-29 18:15 UTC · commit [4173a5d](https://github.com/21072026/Internship/commit/4173a5da5b2eef9d7d5ac800fc054385e7548c67)_
+
+**One check for a lost unique-constraint race, and the last private copies next to it:** 43 modules compared `error.code` with `P2002` in five spellings; they now call `isUniqueViolation()` (`src/lib/prismaErrors.ts`). Nine more admin checks use `sessionCan()`, the health token, API cursor and subscriber link comparisons use `safeEqual()`, and five lint exemptions, two casts and the unused `.container-page` class are gone. No behaviour change.
+
+## [0.821.3-beta] - 2026-12-29
+
+_Shipped 2026-12-29 17:54 UTC · commit [f369fe0](https://github.com/21072026/Internship/commit/f369fe05c59f50bc22b51c739d5a17662060dc7f)_
+
+**The production deploy can tell older from newer again** (#4444) — the gate job's shallow fetch left the shared clone on the runner without history, so the forward-only guard could not see that a commit was older than the live one and only warned that prod was "off-branch". The deploy restores the history first, and refuses when it still cannot tell.
+
+## [0.821.2-beta] - 2026-12-29
+
+_Shipped 2026-12-29 17:54 UTC · commit [650f68a](https://github.com/21072026/Internship/commit/650f68aaf67ec7798f99329bcef548e6195b0321)_
+
+`Input` and `Select` take their DOM id from `useId()` instead of the label text: two fields with the same label on one page shared an id, so the second label named and focused the first field (affiliate commission tiers, the newsletter audience). The webhook and audit-stream URL fields and the newsletter cadence picker show their label.
+
+## [0.821.1-beta] - 2026-12-29
+
+_Shipped 2026-12-29 17:54 UTC · commit [650f68a](https://github.com/21072026/Internship/commit/650f68aaf67ec7798f99329bcef548e6195b0321)_
+
+Dashboard launch checklist (`OnboardingChecklist`, all roles): only the open steps are listed, the completed ones sit behind one toggle, so the dashboard's own numbers are back above the fold. `/admin/users`: rows without a selection box keep its width and mentee names look like the links they are. `/admin/sources`: the list comes before the two create forms.
+
+## [0.821.0-beta] - 2026-12-29
+
+_Shipped 2026-12-29 17:48 UTC · commit [1383e67](https://github.com/21072026/Internship/commit/1383e67d9c7a7d0ea7877a186ad1feac0fcd85b0)_
+
+- **Lead page: previous / next and back to the list** — a lead opened from the lead list links back to the same filters, sort and page, and to the records before and after it there (`LeadTrail`, tab-local `sessionStorage`, ids only) (#4273).
+
+## [0.820.0-beta] - 2026-12-29
+
+_Shipped 2026-12-29 17:48 UTC · commit [1383e67](https://github.com/21072026/Internship/commit/1383e67d9c7a7d0ea7877a186ad1feac0fcd85b0)_
+
+- **Lead page: correct a logged interaction** — an open row of the timeline can be edited or deleted by the record's writer, through the same PUT/DELETE the mentor page uses; `InteractionFields` is now one set of fields for both forms. **Attention queue:** an open deal past its expected close date is listed as `close_date_passed` (dashboard and daily round-up) until the date is moved or the deal is closed (#4273).
+
+## [0.819.0-beta] - 2026-12-29
+
+_Shipped 2026-12-29 17:48 UTC · commit [1383e67](https://github.com/21072026/Internship/commit/1383e67d9c7a7d0ea7877a186ad1feac0fcd85b0)_
+
+- **Sales account list: search, pages, open value and last contact** — `/sales/accounts` finds an account by its name or a contact's e-mail address, pages instead of silently stopping at 200, and shows the viewer's own open deal value (per currency) and last contact there (#4273).
+
+## [0.818.7-beta] - 2026-12-29
+
+_Shipped 2026-12-29 17:45 UTC · commit [f7c1b1b](https://github.com/21072026/Internship/commit/f7c1b1b6b5e9209bc71b5765d0bdad92358c04a0)_
+
+**Stale casts, lint exemptions and file references removed:** `session.user.orgId` is typed since the NextAuth module declaration, so the `as { orgId?: … }` casts around it are gone; eight `eslint-disable` comments that no longer suppressed anything are gone; five comments and `docs/testing.md` name the file that exists today. Two admin routes no screen has called since they were superseded are removed: `POST /api/admin/duplicates/check` (the create route answers with the duplicates itself) and `POST /api/admin/sla/[id]/acknowledge` (the queue uses the bulk `POST /api/admin/sla/acknowledge`).
+
+## [0.818.6-beta] - 2026-12-29
+
+_Shipped 2026-12-29 17:45 UTC · commit [f7c1b1b](https://github.com/21072026/Internship/commit/f7c1b1b6b5e9209bc71b5765d0bdad92358c04a0)_
+
+- **One copy of the small text helpers** — HTML/XML escaping (`src/lib/escapeHtml.ts`), `{placeholder}` substitution (`src/lib/interpolate.ts`) and the UI class joiner (`src/components/ui/cn.ts`) each had up to eleven private copies. Same output as before.
+
+## [0.818.5-beta] - 2026-12-29
+
+_Shipped 2026-12-29 17:45 UTC · commit [f7c1b1b](https://github.com/21072026/Internship/commit/f7c1b1b6b5e9209bc71b5765d0bdad92358c04a0)_
+
+**One signer for every mailed link:** ten modules (unsubscribe, newsletter, reply address, e-mail action, meeting feedback, consent renewal, CRM BCC, contact permission, report subscription, re-engagement) each carried their own copy of the HMAC-and-compare code; they now share `src/lib/signedToken.ts`, and the default link origin lives in `src/lib/mailLinkOrigin.ts`. Every token keeps its exact bytes, pinned by `e2e/signed-token.unit.spec.ts`, so links in mail already sent keep working. Six shared-secret checks use `safeEqual()`. The attribute and mentor-limit CSV cards share `PersonCsvImport`. The aliases marked "for one release" are gone: `GET /api/admin/analytics/cohorts` (use `/programs`), the `cohorts` key of that payload, `trackParseErrors()` and the `isAiConfigured` re-export of `cvExtractAi.ts`.
+
+## [0.818.4-beta] - 2026-12-29
+
+_Shipped 2026-12-29 17:45 UTC · commit [f7c1b1b](https://github.com/21072026/Internship/commit/f7c1b1b6b5e9209bc71b5765d0bdad92358c04a0)_
+
+- **One copy of seven route and store helpers** — the unique-constraint check (`prismaErrors.ts`), analytics range presets (`rangePreset.ts`), JSON in multipart fields (`multipartJson.ts`), a SOURCE user's own source (`ownSource.ts`), the org-or-programme settings scope (`settingsProgram.ts`), a relation's own journey (`placement.ts`) and the cron-secret compare (`secretBox.ts`). No behaviour change.
+
+## [0.818.3-beta] - 2026-12-29
+
+_Shipped 2026-12-29 17:45 UTC · commit [f7c1b1b](https://github.com/21072026/Internship/commit/f7c1b1b6b5e9209bc71b5765d0bdad92358c04a0)_
+
+**`sessionCan()` for the "may this session do X?" question:** 34 handlers loaded the live actor and called `can()` by hand in the same two lines; they now call `sessionCan(session, permission, subject?)` in `src/lib/authz.ts`. Same live read, same rule, same answers.
+
+## [0.818.2-beta] - 2026-12-29
+
+_Shipped 2026-12-29 17:45 UTC · commit [f7c1b1b](https://github.com/21072026/Internship/commit/f7c1b1b6b5e9209bc71b5765d0bdad92358c04a0)_
+
+- **Unused translation keys removed** — 158 dictionary keys (EN/TR/DE each) that no page, route, mail or script reads any more, with their MARKETING overlays. The company guide (`/help`) named a “View” button that no card has; it now says to click the name.
+
+## [0.818.1-beta] - 2026-12-29
+
+_Shipped 2026-12-29 17:29 UTC · commit [ff5ada4](https://github.com/21072026/Internship/commit/ff5ada40f5b1b020d688446148081370b031ce9a)_
+
+**Mobile: a file that a web page builds itself can be saved in the app (#4441):** the download button for recovery codes, the calendar's `.ics` file, templates and CSV exports did nothing inside the app, because a web view ignores a link to a `blob:` address. The page now hands the file to the app, which opens it in the phone's viewer; one that cannot be read says so. Print buttons, which were just as silent, now offer to open the page in the browser.
+
+## [0.818.0-beta] - 2026-12-29
+
+_Shipped 2026-12-29 17:15 UTC · commit [1f41ea8](https://github.com/21072026/Internship/commit/1f41ea85f97d0c640d3062696e4f6cf99778b922)_
+
+- **Saved views on `/mentor/mentees` are kept on the server** (#4340) — the list has its own surface (`mentees`), a MENTOR may use the saved-view API for lists of their own records only (`OWN_LIST_SURFACES`), and views there are always private. Presets saved in the browser move up once.
+
+## [0.817.0-beta] - 2026-12-29
+
+_Shipped 2026-12-29 17:15 UTC · commit [1f41ea8](https://github.com/21072026/Internship/commit/1f41ea85f97d0c640d3062696e4f6cf99778b922)_
+
+- **The mentee list says who is waiting** — `/mentor/mentees` sorts by newest, name, longest without contact or next step due, and an active card shows the last contact (`GET /api/mentorship?lastContact=1`, the rule of docs/last-contact.md) and the follow-up. Filters, order and the dormant toggle live in the address (#4330).
+
+## [0.816.0-beta] - 2026-12-29
+
+_Shipped 2026-12-29 17:15 UTC · commit [1f41ea8](https://github.com/21072026/Internship/commit/1f41ea85f97d0c640d3062696e4f6cf99778b922)_
+
+- **Lists keep their state** — filters, order and page of the candidate, user, company, mentorship, mentor, SLA, talent-pool and job lists live in the address (`useListState()`, docs/lists.md), and `useListScroll()` restores the scroll position on Back. Saved views now carry every filter of their list (source, programme, agreement, verification were dropped), the company and mentorship lists ignore an older answer, and a global search hit without a page of its own opens the filtered user list (#4327).
+
+## [0.815.0-beta] - 2026-12-29
+
+_Shipped 2026-12-29 17:15 UTC · commit [1f41ea8](https://github.com/21072026/Internship/commit/1f41ea85f97d0c640d3062696e4f6cf99778b922)_
+
+- **Sort candidates, users and mentorships** (#4333): newest, oldest or by name, kept in the address and in saved views (`src/lib/listSort.ts`, `<ListSortSelect>`). Paged reads that sorted only by a timestamp now end in the id, so rows written together no longer repeat or go missing between pages.
+
+## [0.814.0-beta] - 2026-12-29
+
+_Shipped 2026-12-29 17:15 UTC · commit [1f41ea8](https://github.com/21072026/Internship/commit/1f41ea85f97d0c640d3062696e4f6cf99778b922)_
+
+- **Saved views on the lead list** (#4389, MARKETING) — `/sales/leads` keeps named views on the server, private to the person (surface `leads`), and searches by the shared rule (`searchWhere`): every word, any order, Müller/Mueller.
+
+## [0.813.0-beta] - 2026-12-29
+
+_Shipped 2026-12-29 17:15 UTC · commit [1f41ea8](https://github.com/21072026/Internship/commit/1f41ea85f97d0c640d3062696e4f6cf99778b922)_
+
+- **Name one owner for several accounts** (#4355, MARKETING) — `/admin/companies` shows each account's owner, filters for accounts nobody is named for (`?owner=none`), and sets one owner for the ticked accounts (`PUT /api/companies/owner`, at most 100, one activity entry each).
+
+## [0.812.0-beta] - 2026-12-29
+
+_Shipped 2026-12-29 17:01 UTC · commit [a188a17](https://github.com/21072026/Internship/commit/a188a1799f23919fc670ec6de654505f837bbcd1)_
+
+- **Payout e-mail for partners** — recording a partner payout now also mails the partner once, next to the notice in the portal: amount, transfer day, reference and a link to the payout (`affiliatePayoutNotice.ts`, category `affiliate-payout`) (#4286).
+
+## [0.811.7-beta] - 2026-12-29
+
+_Shipped 2026-12-29 17:01 UTC · commit [a188a17](https://github.com/21072026/Internship/commit/a188a1799f23919fc670ec6de654505f837bbcd1)_
+
+- **Affiliate customer search follows the shared search rule** — every word in any order, ı as i, ß as ss, and a typed `%` or `_` is text (`searchWhere()`, docs/search.md).
+
+## [0.811.6-beta] - 2026-12-29
+
+_Shipped 2026-12-29 16:57 UTC · commit [18289ee](https://github.com/21072026/Internship/commit/18289ee47218c24911afff63bd0090f0c24e11a0)_
+
+The `?` shortcut stays off from the first keypress of a page when the person switched it off; it used to open the help sheet until the stored choice was read after hydration (`CommandPalette`).
+
+## [0.811.5-beta] - 2026-12-29
+
+_Shipped 2026-12-29 16:56 UTC · commit [94614fd](https://github.com/21072026/Internship/commit/94614fd970b12a8bf67cd7758c12bccbbadfbaac)_
+
+**Mobile (iOS): a file from an in-app web page opens in the phone's viewer (#4433):** an offer letter or an export used to replace the page in the web view, with no way to save or share it. It is now fetched with the app's session, only from the product's own origin, and keeps the name the server gave it.
+
+## [0.811.4-beta] - 2026-12-29
+
+_Shipped 2026-12-29 16:56 UTC · commit [b7a9a99](https://github.com/21072026/Internship/commit/b7a9a991d682e73f2d386744cb5437fb477a9fae)_
+
+- **The re-engagement mail follows the recipient's language** — it was Turkish with a bilingual subject for everybody; the copy now comes from the dictionaries (`reEngagementEmail`), and the name and the note are escaped.
+
+## [0.811.3-beta] - 2026-12-29
+
+_Shipped 2026-12-29 16:56 UTC · commit [b7a9a99](https://github.com/21072026/Internship/commit/b7a9a991d682e73f2d386744cb5437fb477a9fae)_
+
+- **Meeting request mails go through the notification router (#1711)** — the request and its answer honour the channel matrix and quiet hours, are sent once per request, keep a ledger row, and are dropped when quiet hours hold them past the meeting; a routed mail can now carry a small text attachment, which keeps the calendar file on the confirmation. The router lets a mail group switched on by hand (`email:<group>: true`) send although its older category switch is off, which is what the settings page shows. An in-app notification whose row could not be written is recorded `FAILED` in the ledger, not `SENT`.
+
+## [0.811.2-beta] - 2026-12-29
+
+_Shipped 2026-12-29 16:56 UTC · commit [b7a9a99](https://github.com/21072026/Internship/commit/b7a9a991d682e73f2d386744cb5437fb477a9fae)_
+
+- **E-mails are complete HTML documents with a usable plain-text part.** `prepareEmail()` wraps a template's fragment through `mailDocument()` (`src/lib/mailHtml.ts`: doctype, language when the sender named one, charset, viewport); `htmlToText()` keeps the address of a link broken across lines, decodes entities and separates table cells. `ctaBlock()` and the newsletter button keep their padding in Outlook on Windows, and a newsletter copy declares the language it is written in.
+
+## [0.811.1-beta] - 2026-12-29
+
+_Shipped 2026-12-29 16:56 UTC · commit [b7a9a99](https://github.com/21072026/Internship/commit/b7a9a991d682e73f2d386744cb5437fb477a9fae)_
+
+- **Every mail button keeps its shape in Outlook on Windows** — the RSVP pair, the digests, the survey and evaluation mails, the document request and the confirmation mails now use the table-cell button (`ctaBlock()`, `rsvpButtons()`); a unit test refuses a new bare one. **A notification mail held for approval is no longer recorded as sent**: its ledger row says `SKIPPED` / `held_for_approval` and becomes `SENT` when the approved mail is delivered.
+
+## [0.811.0-beta] - 2026-12-29
+
+_Shipped 2026-12-29 16:54 UTC · commit [b724762](https://github.com/21072026/Internship/commit/b724762c55ccab1446ea7bc4a8c61de15af57cef)_
+
+- **Owners resume their own webhook** (#4351). `/company/integrations` and `/source/integrations` show when a hook last delivered and why it was switched off, with a Resume button that keeps the signing secret. The admin webhook routes answer 400, not 500, on a body that is not JSON.
+
+## [0.810.0-beta] - 2026-12-29
+
+_Shipped 2026-12-29 16:54 UTC · commit [b724762](https://github.com/21072026/Internship/commit/b724762c55ccab1446ea7bc4a8c61de15af57cef)_
+
+- **Operation ids, tags and `webhooks` in the public OpenAPI document** (#4320). A generated client gets stable method names, the outgoing events are standard OpenAPI 3.1 webhooks next to `x-webhooks`, and the spec says what `updatedSince` does not report.
+
+## [0.809.1-beta] - 2026-12-29
+
+_Shipped 2026-12-29 16:54 UTC · commit [b724762](https://github.com/21072026/Internship/commit/b724762c55ccab1446ea7bc4a8c61de15af57cef)_
+
+- **The integration health board reads the webhook delivery log** (#4316). The webhooks row is degraded while a subscription fails or was switched off, failing when all of them are, and shows the last success and the last error. It used to count subscriptions only.
+
+## [0.809.0-beta] - 2026-12-29
+
+_Shipped 2026-12-29 16:54 UTC · commit [b724762](https://github.com/21072026/Internship/commit/b724762c55ccab1446ea7bc4a8c61de15af57cef)_
+
+- **A connector can see its own webhook deliveries** (#4304). `GET /api/v1/hooks/{id}` and `GET /api/v1/hooks/{id}/deliveries`; `active` is false once a subscription was switched off after repeated failures, with `disabledAt` and `disabledReason`. Delivery honours a receiver's `Retry-After`, the log names the reason behind `fetch failed` and its real duration, and an attempt cut off by a restart no longer stays pending.
+
+## [0.808.2-beta] - 2026-12-29
+
+_Shipped 2026-12-29 16:54 UTC · commit [b724762](https://github.com/21072026/Internship/commit/b724762c55ccab1446ea7bc4a8c61de15af57cef)_
+
+- **An `Idempotency-Key` no longer stays locked when a deploy cuts its request off** (#4315). A retry of the same request takes an unanswered claim over after 10 minutes instead of getting `idempotency_in_progress` for a day, and failing to store the replay no longer turns a finished write into a 500.
+
+## [0.808.1-beta] - 2026-12-29
+
+_Shipped 2026-12-29 16:51 UTC · commit [e19d309](https://github.com/21072026/Internship/commit/e19d309a22c0094498c440b27a47b06b4e1de28e)_
+
+- **A page render does each lookup once and sends no hidden 404 page** — the session's account row, the language, the vertical and the pipeline stages are read once per render (React `cache()`), which halves the queries of `/messages` and `/admin/board`; the root `not-found.tsx` is a lazily loaded client screen instead of a server tree inside every payload; the dictionary scope scan follows `const n = t.ns`, so a key that shares a namespace's name no longer ships that namespace (#4368).
+
+## [0.808.0-beta] - 2026-12-29
+
+_Shipped 2026-12-29 16:49 UTC · commit [0f3d772](https://github.com/21072026/Internship/commit/0f3d772b440dbe2eacc66f5d158f8bd527c71c1b)_
+
+- **Bookings read busy hours from Outlook, and a meeting no longer collides with itself** (#4425). `providerBusy()` asks Graph's `calendarView` for people with a Microsoft connection (`busy` and `oof` only). `busyWindows()` cuts the slots of the meetings being moved out of the provider's answer, and `forgetBusy()` drops the cached answer when this app writes to that calendar.
+
+## [0.807.0-beta] - 2026-12-29
+
+_Shipped 2026-12-29 16:47 UTC · commit [8d38257](https://github.com/21072026/Internship/commit/8d382578c726363652e51209d605765787345fb0)_
+
+**Help: a guide for every role, and tours that match today's menu** (#4287). `/help` now has guides for programme administrators, sales administrators, mentors, mentees, companies and referral sources, EN/TR/DE; an admin or mentor can also read the guides of the people they look after. Internship guides live in their own dictionary blocks (`helpAdmin`, `helpMentor`, `helpMentee`, `helpCompany`, `helpSource`), handed out only to an org with `mentorship`; the sales admin guide is `helpCenter.guides.salesAdmin`. `/sales` gets a first-run tour (`sales-first-run`), the admin tour speaks of leads in the MARKETING vertical, and the admin, mentor and sales tours end at the account menu, where the help page is. A unit test compares every label a guide quotes with the dictionary, so a renamed button cannot leave a guide behind. Help in the account menu and the command palette opens at the section for the page in view (`/help?from=…`, `sectionForPage()`). The `?` shortcut, once switched off, now also stays off in the first moment after a page load: the key listener reads the stored choice at the key press. The mobile app's More tab links to the help page as well.
+
+## [0.806.2-beta] - 2026-12-29
+
+_Shipped 2026-12-29 16:45 UTC · commit [60a018f](https://github.com/21072026/Internship/commit/60a018fddecb500b08a52eb0d5481694b4843ff0)_
+
+- **Accessibility sweep of every screen** (#4356). Muted text, placeholders and icon buttons clear AA in both themes; every field has a label or `aria-label` (`e2e/field-names.unit.spec.ts` now covers the admin area and no longer accepts a placeholder); card titles are `h2`; the calendar's event links are no longer nested in the day button; the sign-in pages have a `<main>`; links inside sentences are underlined; small icon buttons are at least 24 px. The green, teal and amber accents are one step darker so white button text clears AA (`e2e/accent-contrast.unit.spec.ts`). Fields for a person's own details declare `autocomplete`; fields about someone else say `off`. Six public pages no longer scroll sideways at 320 px with widened text spacing (`e2e/text-spacing.spec.ts`); the affiliate customer list no longer widens the phone page; template previews, offer letters and message history scroll by keyboard. Every page names itself in the browser tab: a page without its own metadata takes its menu label or heading from `src/lib/pageTitles.ts` (`e2e/page-titles.unit.spec.ts` fails on a new page without one). Keyboard focus no longer disappears under a pinned table column (`src/lib/revealFocused.ts`).
+
+## [0.806.1-beta] - 2026-12-29
+
+_Shipped 2026-12-29 16:39 UTC · commit [bb95b5d](https://github.com/21072026/Internship/commit/bb95b5d4233aa4485556a84d22269bba9629cd23)_
+
+**The confirmation link has no dead ends** — `/auth/verify` offers a new link on the spot when the old one expired, a link opened twice still reads as confirmed (the spent link stays refused, with `code: already_verified`), and an account waiting for an admin is told so instead of being promised access (`pending`). After an open sign-up or an organization sign-up the mail can be asked for again with one click.
+
+## [0.806.0-beta] - 2026-12-29
+
+_Shipped 2026-12-29 16:39 UTC · commit [bb95b5d](https://github.com/21072026/Internship/commit/bb95b5d4233aa4485556a84d22269bba9629cd23)_
+
+**The invited person's first minutes** — `/auth/register?token=` names the inviting organization and the role, hides the raw token field and the mentor application for a live invitation, and signs the new account in through the ordinary credentials door; a refusal (SSO, verification) or another session in the browser falls back to the sign-in page with the address filled in. A dead token still looks like none. The portal's company-visibility card stacks on phones, and a mentor without mentees is no longer welcomed "back".
+
+## [0.805.3-beta] - 2026-12-29
+
+_Shipped 2026-12-29 16:34 UTC · commit [7db1a06](https://github.com/21072026/Internship/commit/7db1a06c4f880aea7749475947dc8357f559109b)_
+
+**Failures that lose something leave a trace** (#4404) — a claim that could not be released (integration event, API idempotency key, nudge), a lead hand-off or lead note mail that could not be handed over, an undelivered invitation that could not be withdrawn, an import row without a job, a missing audit row and a confirmation-mail slot not given back were swallowed silently. They are logged now and therefore counted on `/admin/operations`.
+
+## [0.805.2-beta] - 2026-12-29
+
+_Shipped 2026-12-29 16:34 UTC · commit [7db1a06](https://github.com/21072026/Internship/commit/7db1a06c4f880aea7749475947dc8357f559109b)_
+
+**The deploy names environment variables it does not pass on** (#4401) — a variable set in the server's env file but missing from the list in `infra/deploy-prod.sh` had no effect and nothing said so; the deploy now warns with its name (never its value). `RATE_LIMIT_REDIS_URL`, `REALTIME_REDIS_URL`, `LOG_LEVEL`, `DB_SLOW_QUERY_MS` and `DB_QUERY_WARN_CEILING` are passed on when they are set, and a unit test fails when a new `.env.example` variable is neither forwarded nor listed with a reason. The app's own operator alerts now reach somebody in production: the deploy passes on `ALERT_EMAIL_TO` and switches the new-error mail on (`ERROR_ALERT_ENABLED=1`).
+
+## [0.805.1-beta] - 2026-12-29
+
+_Shipped 2026-12-29 16:31 UTC · commit [4401aa7](https://github.com/21072026/Internship/commit/4401aa7fab9f6f544df19b19b488495e96ba8f7f)_
+
+**A failing tenant no longer stops a scheduled sweep** (#1572). The evaluation reminders, the weekly missing-document reminders and the roster-feed sweep go on with the next tenant when one tenant's step fails. The two reminder jobs still end as failed, so the queue retries what was missed and a tenant that keeps failing stays visible.
+
+## [0.805.0-beta] - 2026-12-29
+
+_Shipped 2026-12-29 16:01 UTC · commit [7942b57](https://github.com/21072026/Internship/commit/7942b5755cf382d800b2ee854f00315430e77cbf)_
+
+- **Recurring meetings reach Outlook** (#4362): the series mirror goes through `CalendarSyncProvider.writeSeries()`, so a project call or a standing 1:1 is one repeating event in a connected Microsoft 365 calendar too, moved and withdrawn like the Google one.
+
+## [0.804.1-beta] - 2026-12-29
+
+_Shipped 2026-12-29 16:01 UTC · commit [7942b57](https://github.com/21072026/Internship/commit/7942b5755cf382d800b2ee854f00315430e77cbf)_
+
+- **Session minutes no longer overwrite each other** (#4354): a save names the version it started from (`base`) and answers `409 note_changed` when there is a newer one; the editor keeps the text and shows the other version. Notes a person rewrote on an automatic interaction entry are no longer replaced by the meeting's minutes, and a dropped connection is reported in the minutes and agenda panels.
+
+## [0.804.0-beta] - 2026-12-29
+
+_Shipped 2026-12-29 16:01 UTC · commit [7942b57](https://github.com/21072026/Internship/commit/7942b5755cf382d800b2ee854f00315430e77cbf)_
+
+- **A mentor sees how their meetings are rated** (#4370): on `/mentor/feedback`, in half points and as of the start of the month; the response floor now counts people, not answers.
+
+## [0.803.0-beta] - 2026-12-29
+
+_Shipped 2026-12-29 16:01 UTC · commit [7942b57](https://github.com/21072026/Internship/commit/7942b5755cf382d800b2ee854f00315430e77cbf)_
+
+- **Outside guests on a planned meeting** (#4369): `MeetingGuestList` invites one later and withdraws a mistyped address through `/api/meetings/[id]/guests`, on the meetings page and the candidate page.
+
+## [0.802.0-beta] - 2026-12-29
+
+_Shipped 2026-12-29 16:01 UTC · commit [7942b57](https://github.com/21072026/Internship/commit/7942b5755cf382d800b2ee854f00315430e77cbf)_
+
+- **Connecting a calendar adds what is already planned** (#4378): upcoming meetings and recurring ones are written to a newly connected Google or Outlook calendar, and a disconnect takes the events still ahead out again, since nothing could update them afterwards.
+
+## [0.801.0-beta] - 2026-12-29
+
+_Shipped 2026-12-29 15:55 UTC · commit [af83cdb](https://github.com/21072026/Internship/commit/af83cdba6799770fc0914a4de36ec6032a65e410)_
+
+Long admin screens split and quieter: `/admin/integrations` (Status · Connected apps · API, `?tab=`), `/admin/documents` (Templates · Requirements, review queue on top) and `/admin/newsletters` (Compose · Issues · Schedule) use `UrlTabs` with panels hidden, not unmounted; `/admin/analytics` groups its cards under five headings with a jump strip (everything stays on the page, so print and Ctrl+F are unchanged); `/admin/ai` has one table (switch, allowance, model) with one save and translated task names; a mentorship row keeps the company picker and moves change mentor / pause / end into a `MoreMenu` (`RelationLifecycleControls` gained `menu`). The remaining bare file inputs on admin screens use `FileField`, and locked report pages and `/admin/plan-requests` have a page heading. The chat connect redirects land on `?tab=apps`.
+
+## [0.800.0-beta] - 2026-12-29
+
+_Shipped 2026-12-29 15:55 UTC · commit [af83cdb](https://github.com/21072026/Internship/commit/af83cdba6799770fc0914a4de36ec6032a65e410)_
+
+**One entry for imports, meetings and calendar as two tabs.** The people / account import moved from the end of `/admin/settings?tab=data` to its own page `/admin/import`; it shares one sidebar row (`NAV_FAMILIES.imports`) with the programme migration and the roster feeds, and links to the bulk invitation. The settings tab keeps a link to the new page. Meetings and Calendar are one sidebar row with two tabs. No URL was removed.
+
+## [0.799.5-beta] - 2026-12-29
+
+_Shipped 2026-12-29 15:47 UTC · commit [fbfc65b](https://github.com/21072026/Internship/commit/fbfc65b0ebcd5b9a8a0aa95e243cc8fd90da231c)_
+
+**The sales boards no longer jump while they load** (#4311) — the colleague strip and the hand-over button on every card came from a second request, so `/sales/board` and `/admin/board` moved down by about 150 px after the cards were already on screen; a drag started in that moment grabbed the empty column. The board now stays on its loading line until the team answered, for at most 1.5 seconds.
+
+## [0.799.4-beta] - 2026-12-29
+
+_Shipped 2026-12-29 15:39 UTC · commit [97b6742](https://github.com/21072026/Internship/commit/97b6742f997ea5a5c115704fd7a7c53a84396ac7)_
+
+- **A transferred mentee counts once in cohorts, benchmark and first destination** — `/api/cohorts`, the benchmark card and `loadOutcomeReport()` read each hand-over chain's newest link (`CURRENT_LINK_WHERE`); a change of mentor no longer reads as a completed programme (#4405).
+
+## [0.799.3-beta] - 2026-12-29
+
+_Shipped 2026-12-29 15:39 UTC · commit [97b6742](https://github.com/21072026/Internship/commit/97b6742f997ea5a5c115704fd7a7c53a84396ac7)_
+
+- **Mentor analytics: "All time" is all time** — `GET /api/mentor/analytics?from=all` reaches back to the mentor's first record instead of falling back to six months (#4387).
+
+## [0.799.2-beta] - 2026-12-29
+
+_Shipped 2026-12-29 15:33 UTC · commit [9335e9d](https://github.com/21072026/Internship/commit/9335e9ddb80985f1f55b1c2123fac92e02c774e6)_
+
+- **The image runs Node 24** instead of end-of-life Node 20; the same build answers 2 to 2.7 times the requests. CI tests on the same major, and `scripts/test/node-version.test.mjs` keeps the two equal (#4353).
+
+## [0.799.1-beta] - 2026-12-29
+
+_Shipped 2026-12-29 15:33 UTC · commit [6edea3e](https://github.com/21072026/Internship/commit/6edea3eedd92325d785bfc5c7996b19632661998)_
+
+**Merging duplicates survives a concurrent write (#4331)** — a merge of two candidates or two companies that lost a database deadlock to another write answered 500 with nothing merged. The rolled-back transaction is now run again, up to four times (`withWriteConflictRetry()`).
+
+## [0.799.0-beta] - 2026-12-29
+
+_Shipped 2026-12-29 15:33 UTC · commit [6edea3e](https://github.com/21072026/Internship/commit/6edea3eedd92325d785bfc5c7996b19632661998)_
+
+- **Duplicates: compare before merging, and rule a pair out** — `GET /api/admin/duplicates/preview` (fields side by side, what hangs off each record, a suggested keeper), a choice per differing field (`take`), and `POST|DELETE /api/admin/duplicates/dismiss` on the new `DuplicateDismissal`. A kept record without a login takes over the absorbed one's. Rules in `src/lib/mergeFieldRule.ts` (#4331).
+
+## [0.798.0-beta] - 2026-12-29
+
+_Shipped 2026-12-29 15:33 UTC · commit [6edea3e](https://github.com/21072026/Internship/commit/6edea3eedd92325d785bfc5c7996b19632661998)_
+
+- **Duplicate companies: find, compare, merge** — a second tab on `/admin/duplicates`. `src/lib/companyDuplicateRule.ts` compares VAT number, source-system id, e-mail, phone, domain and the name without its legal form; two different VAT numbers or source ids are never one company. `mergeCompanies()` follows the declared inventory in `src/lib/mergeCompanyPlan.ts` (checked against the schema), keeps an objection to advertising from either record (`mergeContactPermissions()`), and turns the second primary contact into a further contact. Phone keys now match with and without the country code outside Turkey as well (#4352).
+
+## [0.797.0-beta] - 2026-12-29
+
+_Shipped 2026-12-29 15:11 UTC · commit [47c3199](https://github.com/21072026/Internship/commit/47c319998e0857107cbc7adf0f2c7143a1c6daac)_
+
+- **Caught errors count in the error ledger.** The error ledger now also receives every server-side `logger.error()` line (`source=log`): until now a failure that was caught and answered with a 500, or swallowed so a request could go on, existed in container stdout only. 145 raw `console.error` calls in routes, libraries and services moved to the logger, which writes an `Error` masked instead of with the arguments of the failed database call; ESLint's `no-console` refuses new ones there. `errors.alert` can mail `ALERT_EMAIL_TO` the errors that are new, each one once and at most one mail in two hours; it is off unless `ERROR_ALERT_ENABLED=1`.
+
+## [0.796.1-beta] - 2026-12-29
+
+_Shipped 2026-12-29 15:08 UTC · commit [41220b8](https://github.com/21072026/Internship/commit/41220b8abacef7690c517ad01642d8cb303ddce8)_
+
+**Mobile: sign-in from the keyboard, errors that stay on one screen, and the right menu for partners (#4398):** the keyboard's Next/Go keys move through and submit the sign-in form, the password can be shown, and the button waits for the 2FA code once it is asked for. A screen that throws shows a retry in place instead of closing the app. Notifications and messages offer a retry when they cannot be loaded and say when the rows on screen are old; "mark all read" is undone when the server refuses it. `GET /api/app/navigation` answered a COMPANY or SOURCE account with the mentee portal's menu; it now returns their own (`src/lib/partnerNavLinks.ts`, the one list `PartnerShell` renders too). CI also bundles the app for iOS and runs when a web file its tests compare with changes.
+
+## [0.796.0-beta] - 2026-12-29
+
+_Shipped 2026-12-29 15:08 UTC · commit [41220b8](https://github.com/21072026/Internship/commit/41220b8abacef7690c517ad01642d8cb303ddce8)_
+
+**Mobile: send photos and files in a chat, and open the ones received (#4398):** the composer has an attach button (photo library or the phone's files; PDF, Word, PNG, JPEG, up to ten files of 10 MB, the web's own rule compared by a test). What does not fit is refused before the upload, and a failed send keeps the text and the files. A received PDF or Word file opens in the phone's viewer; it used to open the in-app web view, which stays blank on a download. The viewed file is kept in the cache only until the next one or the sign-out. Needs a new app build (native modules `expo-image-picker`, `expo-file-system`).
+
+## [0.795.5-beta] - 2026-12-29
+
+_Shipped 2026-12-29 15:07 UTC · commit [37c9512](https://github.com/21072026/Internship/commit/37c95120cec24830f239309f5df5f0a313b54958)_
+
+- **Outbound address checks** — `src/lib/ssrfGuard.ts` reads every IPv6 spelling (bracketed literals, IPv4-mapped, NAT64, 6to4) and refuses the remaining reserved ranges; the logo on generated PDFs is fetched through `fetchPublicBytes()` (redirect targets checked, 5 MB cap); web push endpoints are checked at subscription and at each delivery (#4328).
+
+## [0.795.4-beta] - 2026-12-29
+
+_Shipped 2026-12-29 15:07 UTC · commit [37c9512](https://github.com/21072026/Internship/commit/37c95120cec24830f239309f5df5f0a313b54958)_
+
+- **Mailed link tokens are stored as digests** — password-reset and e-mail verification rows keep `sha256:<hex>` (`src/lib/mailedToken.ts`); links sent before the change stay valid until they expire (#4348).
+
+## [0.795.3-beta] - 2026-12-29
+
+_Shipped 2026-12-29 15:07 UTC · commit [37c9512](https://github.com/21072026/Internship/commit/37c95120cec24830f239309f5df5f0a313b54958)_
+
+- **One CSV cell rule, one link rule** — every CSV export writes its cells through `csvCell()` (`src/lib/csvCell.ts`), which leaves phone numbers and amounts as they are; profile, project and mentor-application links accept http(s) only (`src/lib/httpUrl.ts`) (#4339).
+
+## [0.795.2-beta] - 2026-12-29
+
+_Shipped 2026-12-29 15:07 UTC · commit [37c9512](https://github.com/21072026/Internship/commit/37c95120cec24830f239309f5df5f0a313b54958)_
+
+- **Body ceiling for every `/api` write** — forms, uploads and unusual content types are judged by their declared length too (`src/lib/bodyLimitRule.ts`; uploads 110 MiB, everything else as JSON) (#4328).
+
+## [0.795.1-beta] - 2026-12-29
+
+_Shipped 2026-12-29 15:01 UTC · commit [10a76f1](https://github.com/21072026/Internship/commit/10a76f173f1bfd8fc4b99802d86af9d6522c9b4f)_
+
+**Public links keep the language of the address** — on `/de/…` and `/tr/…` every link to a page that has that language stays in it (`PublicLink` on the server, `PublicClientLink` through `PublicShell` in the browser); before, buttons in the page body dropped the reader and the crawler onto the English address. The landing and `/features` link to the solution pages.
+
+## [0.795.0-beta] - 2026-12-29
+
+_Shipped 2026-12-29 14:55 UTC · commit [d5bd032](https://github.com/21072026/Internship/commit/d5bd0327a22d58208e3a88819635dabf3c9c09b4)_
+
+- **Three admin features get their screen** (#4365). `/admin/surveys` lists the survey campaigns with what they sent and lets an admin pause, resume and rename one. `/admin/agreements` counts the pairings both sides accepted and filters to the missing ones. The candidate page opens a pair's health history, up to 180 days, from the nightly snapshots.
+
+## [0.794.5-beta] - 2026-12-29
+
+_Shipped 2026-12-29 14:50 UTC · commit [580f822](https://github.com/21072026/Internship/commit/580f82262ee4f77461b2faef4e487320e50c30d4)_
+
+- **A testimonial approval names the wording it approves** — an admin could redraft the excerpt while the author's approval page was open, and the author's click then approved the unseen new text. `POST /api/testimonials/approve` takes the `excerpt` that was shown and answers 409 `excerpt_changed` when it is no longer the draft (#4361).
+
+## [0.794.4-beta] - 2026-12-29
+
+_Shipped 2026-12-29 14:50 UTC · commit [580f822](https://github.com/21072026/Internship/commit/580f82262ee4f77461b2faef4e487320e50c30d4)_
+
+- **Changing a message reaction** — a lookup by emoji matched every other emoji under `utf8mb4_unicode_ci` (all characters outside the BMP weigh the same), so replacing 👍 with 🎉 removed the reaction. `toggleMessageReaction()` (`src/lib/messageReactions.ts`) compares in code; the app and the e-mail link share it (#4332).
+
+## [0.794.3-beta] - 2026-12-29
+
+_Shipped 2026-12-29 14:50 UTC · commit [580f822](https://github.com/21072026/Internship/commit/580f82262ee4f77461b2faef4e487320e50c30d4)_
+
+- **Activity log entries with a long detail are kept** — `ActivityLog.detail` was `VARCHAR(191)`, so a longer detail (replacing a pipeline's stages, for one) failed the insert and the entry was dropped with only a server log line. It is `TEXT` now, like `AuditLog.detail` (#4358).
+
+## [0.794.2-beta] - 2026-12-29
+
+_Shipped 2026-12-29 14:44 UTC · commit [2313071](https://github.com/21072026/Internship/commit/2313071a5febb43445d8d34d9bd4375184799229)_
+
+A pipeline stage move, its `StatusChange` row and its `pipeline.stage_change` event are written in one transaction on every path (board, bulk advance, `/api/v1`, interview outcome, accepted offer, first contact, trial reopen, account-event feed), so a webhook, an automation rule or the placement ledger can neither miss a committed move nor hear about one that was rolled back (#1680). `commitStageMove()` / `moveStage()` in `src/lib/stageMove.ts` are the shared path, and `emitInTransaction()` now rejects on a failed write instead of swallowing it.
+
+## [0.794.1-beta] - 2026-12-29
+
+_Shipped 2026-12-29 14:43 UTC · commit [f36ae31](https://github.com/21072026/Internship/commit/f36ae315ac459a39feb5283aa06519273c361634)_
+
+- **Sales team page** — "Open" per person no longer counts won and lost records (it now matches the rep's own dashboard and lead list), an open stage links to its leads, and won/lost of the week and month link to the same records in the sales report (`src/lib/salesTeam.ts`). The analytics pipeline bars open the candidate list on that stage, and the dashboard bars and that list count a handed-over record once, at the stage it is at now.
+
+## [0.794.0-beta] - 2026-12-29
+
+_Shipped 2026-12-29 14:43 UTC · commit [f36ae31](https://github.com/21072026/Internship/commit/f36ae315ac459a39feb5283aa06519273c361634)_
+
+- **Sales report** — `/sales/reports` (MARKETING only): won, lost, win rate, median and average time to win, loss reasons with their share, stage conversion of the leads that arrived in the period, per-person figures for whoever may read them, the records behind every won/lost/reason figure and a CSV of them. Rules in `src/lib/salesOutcomeRule.ts` (the same wins and losses as the team page, unit-tested against it), queries in `src/lib/salesOutcomes.ts` (#4273).
+
+## [0.793.0-beta] - 2026-12-29
+
+_Shipped 2026-12-29 14:43 UTC · commit [f36ae31](https://github.com/21072026/Internship/commit/f36ae315ac459a39feb5283aa06519273c361634)_
+
+- **Programme costs are entered on the ROI report** — `/admin/analytics/roi` lists the cost lines of the selected dates and cohort and lets `org.settings.write` add, edit and delete them; until now `/api/admin/program-costs` had no screen, so the report always read "no costs". A currency filter that no longer matches any line is dropped (#4364).
+
+## [0.792.0-beta] - 2026-12-29
+
+_Shipped 2026-12-29 14:43 UTC · commit [f36ae31](https://github.com/21072026/Internship/commit/f36ae315ac459a39feb5283aa06519273c361634)_
+
+- **Named reports take a date range** — `GET /api/admin/reports/[key]?from=&to=` and two date fields on `/admin/reports` for the reports that count arrivals (`dateRange` in `src/lib/reports/definitions.ts`); the file name says which days it covers. The report picker and the subscription form list only the reports the organization's vertical has (`availableReports()`) (#4326).
+
+## [0.791.2-beta] - 2026-12-29
+
+_Shipped 2026-12-29 14:42 UTC · commit [ae0bf0d](https://github.com/21072026/Internship/commit/ae0bf0daff79e0f0b18144e41e19c267f5bc7ad6)_
+
+**Tenant filters in shared library queries.** The contributor-terms report and its export take the caller's tenant, a survey campaign or offer whose `orgId` is still NULL is read as the default org's (`rowOrgWhere()`) instead of as "no filter", and `check:tenant-queries` now also covers whole-table queries in `src/lib` and `src/services` — each remaining one carries its reason in the baseline.
+
+## [0.791.1-beta] - 2026-12-29
+
+_Shipped 2026-12-29 14:39 UTC · commit [18bfae1](https://github.com/21072026/Internship/commit/18bfae11fb4cdc6d13c8ab97e8035d7a3fca4b1c)_
+
+- **Shared controls work by keyboard and screen reader** (#4305). The closed phone drawer leaves the tab order and the open one is a dialog with a focus trap; account menu, conversation menu and every tab strip take the arrow keys (`ui/rovingKeys`); `<Input>`/`<Select>` errors are the field's description (`aria-invalid`, `aria-describedby`); the toast stack is a mounted live region and waits while it is hovered or focused; field focus is a 2px blue-500 line instead of a pale halo.
+
+## [0.791.0-beta] - 2026-12-29
+
+_Shipped 2026-12-29 14:38 UTC · commit [12aeb28](https://github.com/21072026/Internship/commit/12aeb28d59e815ac1a6e999da4d09284732d1a5b)_
+
+- **In-app help** — `/help`, in the account menu of every shell: the guide of the reader's own role and vertical, a searchable FAQ and the part all roles share. First guide: the sales rep. Registry `src/lib/helpGuides.ts`, body shared with the two affiliate guides (`src/components/guide/GuideBody.tsx`); a unit test fails when a guide links to a screen that no longer exists (#4287).
+
+## [0.790.0-beta] - 2026-12-29
+
+_Shipped 2026-12-29 14:34 UTC · commit [7f87c29](https://github.com/21072026/Internship/commit/7f87c2994940c859443e0d1b86fd96f66d04914d)_
+
+- **Solution pages** — `/solutions/<slug>` in EN/TR/DE: internship management, mentoring software and universities on the internship product, sales pipeline and spreadsheet-to-CRM on the marketing product. Copy in `src/lib/solutions.ts`, figures from the price list, FAQPage data, own share card, a footer column, sitemap and llms.txt per product. Breadcrumb data on a language URL now names that language's addresses (#4293).
+
+## [0.789.1-beta] - 2026-12-29
+
+_Shipped 2026-12-29 14:34 UTC · commit [7f87c29](https://github.com/21072026/Internship/commit/7f87c2994940c859443e0d1b86fd96f66d04914d)_
+
+**Search snippets** — `/pricing`, `/features` and `/for-companies` have their own search title and description (`seo.*`, 110–170 characters) instead of reusing the hero sentence, which was too short or cut off; the marketing home page's title and description name who the product is for, in the visitor's language.
+
+## [0.789.0-beta] - 2026-12-29
+
+_Shipped 2026-12-29 14:34 UTC · commit [7f87c29](https://github.com/21072026/Internship/commit/7f87c2994940c859443e0d1b86fd96f66d04914d)_
+
+**First day of a new organization** — the `/admin` first-run panel offers the bulk invitation, the programme migration and the labelled sample programme (load and remove from the dashboard, `org.settings.write` only). Sample rows no longer tick launch-list steps off, are not billed (`activeMatchedPairsWhere`) and `@sample.invalid` is refused by `prepareEmail()` before it is queued. Empty board, lead and company screens of a marketing organization offer the lead form and the CSV import instead of an invitation; the empty mentorship list explains itself and opens the assign dialog.
+
+## [0.788.0-beta] - 2026-12-29
+
+_Shipped 2026-12-29 14:34 UTC · commit [7f87c29](https://github.com/21072026/Internship/commit/7f87c2994940c859443e0d1b86fd96f66d04914d)_
+
+**First day of a sales organization** — `/admin` shows the first-run panel in a vertical without `mentorship` too, with its own three steps (import the list, add a lead, invite the team), instead of a pipeline of zeros.
+
+## [0.787.0-beta] - 2026-12-29
+
+_Shipped 2026-12-29 14:34 UTC · commit [7f87c29](https://github.com/21072026/Internship/commit/7f87c2994940c859443e0d1b86fd96f66d04914d)_
+
+- **Enquiry form and shared links** — the enquiry form asks how to get back to the sender (e-mail, or a call in the morning/afternoon, which then needs a number; stored in the message's first line), has typed and autofilled contact fields, and offers a next step after sending. `/demo` leads to the live demo, on a marketing host to `/#demo`. Share cards follow the language of the address (`/de/…/opengraph-image`); all page cards but the profile card are route handlers now. `/pricing` carries SoftwareApplication/Offer and FAQPage data built from the price list (#4350).
+
+## [0.786.0-beta] - 2026-12-29
+
+_Shipped 2026-12-29 14:34 UTC · commit [1cc3b88](https://github.com/21072026/Internship/commit/1cc3b88f5f8534a39b453aa3087ac1b2cfe52244)_
+
+- **Payouts that need attention** — the affiliate overview names approved commissions past their due day and those of partners without bank details; the partner portal asks for missing bank details while commissions are open and shows the next due day (#4329).
+
+## [0.785.0-beta] - 2026-12-29
+
+_Shipped 2026-12-29 14:34 UTC · commit [1cc3b88](https://github.com/21072026/Internship/commit/1cc3b88f5f8534a39b453aa3087ac1b2cfe52244)_
+
+- **CSV export in the partner portal** — commissions (current status filter) and payouts as a file for bookkeeping: `GET /api/affiliate/export/[dataset]`, rules in `affiliateExportRule.ts` (#4319).
+
+## [0.784.1-beta] - 2026-12-29
+
+_Shipped 2026-12-29 14:34 UTC · commit [1cc3b88](https://github.com/21072026/Internship/commit/1cc3b88f5f8534a39b453aa3087ac1b2cfe52244)_
+
+- **Partner notices ring the portal's bell** — a recorded payout and customers whose commission window ends soon now reach the partner as a notification in the portal (#4286, #4375).
+
+## [0.784.0-beta] - 2026-12-29
+
+_Shipped 2026-12-29 14:34 UTC · commit [1cc3b88](https://github.com/21072026/Internship/commit/1cc3b88f5f8534a39b453aa3087ac1b2cfe52244)_
+
+- **Affiliate customer list: partner filter and search** — by name or reference, kept in the URL; the table no longer widens the page on a phone. The partner portal says so when there is nothing to chart yet instead of drawing two empty charts, and the demo partner account now has customers, commissions, a payout and link clicks (#4357).
+
+## [0.783.0-beta] - 2026-12-29
+
+_Shipped 2026-12-29 14:34 UTC · commit [1cc3b88](https://github.com/21072026/Internship/commit/1cc3b88f5f8534a39b453aa3087ac1b2cfe52244)_
+
+- **Affiliate lists as CSV for admins** — commissions, customer payments and partner payouts through `/api/admin/export/affiliate-*`, with the list's own filters and behind `REPORT_EXPORT`; the commissions screen links it (#4363).
+
+## [0.782.1-beta] - 2026-12-29
+
+_Shipped 2026-12-29 14:33 UTC · commit [e304e30](https://github.com/21072026/Internship/commit/e304e30d51640ceb2276c53d297338563687e705)_
+
+**Mobile: the in-app web view survives real use (#4372):** Android's back button in one tab no longer walks the page history of the To-dos web view mounted behind it; a web view the phone killed, a failed load and a 502/503/504 come back to the page the person was on (and stop rebuilding after a second crash within 10 s); frames inside a page (the JaaS call, e-mail previews) stay in it on iOS instead of opening the browser; only listed schemes leave the app, so an `intent:` or `file:` link does nothing. The app now declares camera and microphone (EN/TR/DE texts, hardware optional), without which a video call could not start. The status bar goes back to the app theme after a dark page. Rules in `apps/mobile/src/lib/webLoad.ts`. Needs a new app build for the permissions.
+
+## [0.782.0-beta] - 2026-12-29
+
+_Shipped 2026-12-29 14:33 UTC · commit [e304e30](https://github.com/21072026/Internship/commit/e304e30d51640ceb2276c53d297338563687e705)_
+
+**Mobile: to-dos are a native screen (#4372):** the To-dos tab lists the person's own to-dos from `GET /api/todos`, late ones marked by day (never by hour), and lets them tick, add and take an open project goal. A tick shows at once and is undone with a message when the server refuses it. The team view, dates and the archive stay on the web page, one tap away in the header. A to-do notification opens the native list.
+
+## [0.781.0-beta] - 2026-12-29
+
+_Shipped 2026-12-29 14:33 UTC · commit [e304e30](https://github.com/21072026/Internship/commit/e304e30d51640ceb2276c53d297338563687e705)_
+
+**Mobile: the home screen shows the day (#4372):** unread messages, open and late to-dos and notifications as counts, the next three meetings with a join button (and the yes/no answer for the person invited), and shortcuts taken from the server's own menu. The shortcuts used to be built from the role alone: a MENTOR of the MARKETING vertical got /mentor/calendar instead of /sales/calendar, and an affiliate partner was sent to the mentee portal. The brand colour is lightened where it is text or an icon in dark mode (`readableOn`), the More tab says when its menu could not be loaded, and "Cancel" is a word instead of ✕.
+
+## [0.780.0-beta] - 2026-12-29
+
+_Shipped 2026-12-29 14:33 UTC · commit [e304e30](https://github.com/21072026/Internship/commit/e304e30d51640ceb2276c53d297338563687e705)_
+
+**Mobile: the native chat catches up with the web thread (#4372):** scrolling up loads older messages (the app only ever showed the newest 50); an edit, deletion or reaction anywhere in the thread shows up, not only on the last message; pictures appear in the thread, web addresses can be tapped (a link to the product stays in the app), and a long press offers the five reactions and the phone's share sheet. A half-written message survives leaving the screen (in memory, per person, cleared on sign-out), the keyboard stays open while sending, a lost connection says so above the composer, and a conversation the person can no longer open says that instead of asking every 5 s. A thread under another screen no longer polls, so it is no longer marked read unseen.
+
+## [0.779.15-beta] - 2026-12-29
+
+_Shipped 2026-12-29 14:28 UTC · commit [b09e4a5](https://github.com/21072026/Internship/commit/b09e4a57c0a140e6b803f2d106471f97d1279258)_
+
+- **Offered hours** — `expandSlots()` walks calendar dates instead of 24 h steps (the 23-hour day was skipped when read before midnight), the request panel removes booked blocks before it trims the list, and `parseWallClockInZone()` moves a time inside the skipped hour later instead of earlier (#4278).
+
+## [0.779.14-beta] - 2026-12-29
+
+_Shipped 2026-12-29 14:27 UTC · commit [3cff383](https://github.com/21072026/Internship/commit/3cff383a8d70afff8dd08377fad888c64480ad42)_
+
+- **Calendar files follow the meeting** — the reschedule and cancellation mails carry an `.ics` with the invitation's UID and a higher SEQUENCE (`METHOD:REQUEST` / `METHOD:CANCEL`), so the event moves or disappears in the recipient's calendar app; an accepted meeting request's mail carries the booked event. Files are folded at 75 octets and end with CRLF, follow-ups and date-only deadlines are all-day entries in the subscription feed, and the feed names a refresh interval (#4281).
+
+## [0.779.13-beta] - 2026-12-29
+
+_Shipped 2026-12-29 14:26 UTC · commit [e325c50](https://github.com/21072026/Internship/commit/e325c50ae1210375461cc4102cbd83d6bc0509bb)_
+
+- **Recurring meetings follow their people** (#4347): the Google Calendar mirror of a series is reconciled when a mentorship ends, pauses or changes mentor (`series-calendar` event subscriber) and when a project's members change, not only when the series is saved. Emptying the link field on an edit removes the link, and "ends on" needs its date.
+
+## [0.779.12-beta] - 2026-12-29
+
+_Shipped 2026-12-29 14:26 UTC · commit [e325c50](https://github.com/21072026/Internship/commit/e325c50ae1210375461cc4102cbd83d6bc0509bb)_
+
+- **Meeting list** — `/mentor/meetings` and `/admin/meetings` list what is still to come first, soonest on top, with past and cancelled meetings folded away below and marked; a colliding reschedule offers "Move anyway" instead of booking the form above, the reschedule field starts at the current time, and the candidate page's scheduler says why a booking failed (#4284).
+
+## [0.779.11-beta] - 2026-12-29
+
+_Shipped 2026-12-29 14:26 UTC · commit [e325c50](https://github.com/21072026/Internship/commit/e325c50ae1210375461cc4102cbd83d6bc0509bb)_
+
+- **The mentee's meeting card goes by the meeting's own length** (#4338): it hid every meeting one hour after its start, so a longer one lost its join link while running and a shorter or ended one kept its buttons. It now uses the shared rule (`splitMeetings()`), and a failed load offers a retry.
+
+## [0.779.10-beta] - 2026-12-29
+
+_Shipped 2026-12-29 14:26 UTC · commit [e325c50](https://github.com/21072026/Internship/commit/e325c50ae1210375461cc4102cbd83d6bc0509bb)_
+
+- **Invitations to a meeting that is off or over** — `/rsvp/<token>` says so instead of asking (no answer recorded, no join link, no bell for the organiser; `409 meeting_closed`), guests can no longer be added to such a meeting, and a meeting request whose time has passed can be declined but not accepted (`409 slot_in_past`). One rule: `src/lib/meetingClosed.ts` (#4280).
+
+## [0.779.9-beta] - 2026-12-29
+
+_Shipped 2026-12-29 14:26 UTC · commit [e325c50](https://github.com/21072026/Internship/commit/e325c50ae1210375461cc4102cbd83d6bc0509bb)_
+
+- **A long meeting is no longer logged as held while it is running** (#4337): the auto-log sweep waited two hours from the start whatever the meeting's length; it now waits until an hour past the meeting's own end (`meetingWasHeld()`), never less than two hours. The first-contact stage move and the feedback e-mail follow the same moment.
+
+## [0.779.8-beta] - 2026-12-29
+
+_Shipped 2026-12-29 14:22 UTC · commit [17114eb](https://github.com/21072026/Internship/commit/17114eb2c687114843b685442315625c923558cb)_
+
+- **Calendar labels** — `/api/calendar-events` names the other participant for a mentee, writes a stage deadline with the tenant's stage label in the reader's language instead of the raw key, and links a mentor's deadline to `/mentor/mentees/<id>` instead of an admin page (#4282).
+
+## [0.779.7-beta] - 2026-12-29
+
+_Shipped 2026-12-29 14:20 UTC · commit [0e4b4c2](https://github.com/21072026/Internship/commit/0e4b4c2962d734ab5de9c6a2431e7c84b36aee68)_
+
+- **Signed-in pages cost less than half the server CPU** — Prisma 5 rebuilds the field map of a model on every read of `prisma.<model>.findUnique` / `create` / `update` …, quadratic in the field count (~0.8 ms for `User`). `src/lib/prismaDelegates.ts` pins each operation once per client (#4310).
+
+## [0.779.6-beta] - 2026-12-29
+
+_Shipped 2026-12-29 14:17 UTC · commit [ee8322e](https://github.com/21072026/Internship/commit/ee8322e4785f4ae291efe5f5be57fff9ccc3e7c7)_
+
+- **Merging two candidates no longer deletes what the old inventory did not know.** Applications, placements, attendance, event seats, tags, custom field values, session notes, deal values and more went with the absorbed record. What happens to every user- and relation-keyed column is now declared in `src/lib/mergeUserPlan.ts` and compared with the schema by `scripts/test/merge-coverage.test.mjs`; when both records share a mentor, the running relation survives a closed one (#4285).
+
+## [0.779.5-beta] - 2026-12-29
+
+_Shipped 2026-12-29 14:16 UTC · commit [74a0392](https://github.com/21072026/Internship/commit/74a0392c5031fd2429132a26f1da8d023fd27e80)_
+
+- **Meetings somebody else books or deletes** — when an admin or a sales dispatcher schedules on a mentor's record, the mentor gets one in-app notice per batch and the meeting reaches their connected calendar; deleting a meeting that was still to come rings the bell for its participants. No additional e-mail (#4283).
+
+## [0.779.4-beta] - 2026-12-29
+
+_Shipped 2026-12-29 14:11 UTC · commit [3de1c3b](https://github.com/21072026/Internship/commit/3de1c3b186b6fc53c30bce3fecba6004d5cb1de6)_
+
+- **A notification suppressed by a preference no longer blocks the next one** — `claimDelivery()` takes over a `SKIPPED` ledger row whose reason was a switch or a missing address, so the same `dedupeKey` delivers once the person turns the category back on (`src/lib/notifications/ledger.ts`).
+
+## [0.779.3-beta] - 2026-12-29
+
+_Shipped 2026-12-29 14:11 UTC · commit [3de1c3b](https://github.com/21072026/Internship/commit/3de1c3b186b6fc53c30bce3fecba6004d5cb1de6)_
+
+- **Notification preferences no longer lose an opt-out** — every writer of `User.notificationPrefs` locks the row before its read-modify-write (`src/lib/notificationPrefsStore.ts`), and `PUT /api/profile` merges the switches it is sent instead of replacing the column, so a tab opened earlier cannot re-subscribe somebody who left through a mail's footer link.
+
+## [0.779.2-beta] - 2026-12-29
+
+_Shipped 2026-12-29 14:11 UTC · commit [3de1c3b](https://github.com/21072026/Internship/commit/3de1c3b186b6fc53c30bce3fecba6004d5cb1de6)_
+
+- **A notification mail's ledger row now says what happened** — a permanent SMTP refusal is no longer retried against the same address, the last failed attempt settles the `NotificationDelivery` row `FAILED` instead of leaving it `QUEUED`, and a mail that dies, expires or is suppressed on the mail queue corrects the row through its `ref` (`src/lib/mailRefHooks.ts`).
+
+## [0.779.1-beta] - 2026-12-29
+
+_Shipped 2026-12-29 14:11 UTC · commit [3de1c3b](https://github.com/21072026/Internship/commit/3de1c3b186b6fc53c30bce3fecba6004d5cb1de6)_
+
+- **The bell's read state is exact** — opening it marks only what it showed (`POST /api/notifications { before }`), keeps the new rows highlighted while it is open, restores the count when the mark fails, and a read anywhere updates every bell of that person over the live stream.
+
+## [0.779.0-beta] - 2026-12-29
+
+_Shipped 2026-12-29 14:11 UTC · commit [279f5e1](https://github.com/21072026/Internship/commit/279f5e1162aae6ffc70831982ca6ca5ea1fc359a)_
+
+- **Application errors are recorded in the app** (#4307). Uncaught server errors, failed job attempts and browser errors become one `ErrorGroup` row per distinct error with a count, shown on `/admin/operations` to the platform operator, with or without an external tracker. The browser reporter is on by default (`NEXT_PUBLIC_ERROR_TRACKING=0` switches it off). Also fixed: every Prisma error was reported with an empty message, because Prisma opens its messages with a blank line.
+
+## [0.778.1-beta] - 2026-12-29
+
+_Shipped 2026-12-29 14:09 UTC · commit [eb9d7dd](https://github.com/21072026/Internship/commit/eb9d7ddbfb1e84820fcdf19fb0dd232fec4d0a54)_
+
+- **Assignment and scorecard rules aligned** — `PATCH /api/project-tasks/[taskId]` uses the same reach rule as `POST /api/todos` (`src/lib/todoAccess.ts`) and keeps a goal's step inside the pair; `DELETE /api/evaluations/[id]` treats a submitted interview scorecard as final for its author, like the edit route (#4298).
+
+## [0.778.0-beta] - 2026-12-29
+
+_Shipped 2026-12-29 14:07 UTC · commit [60445d0](https://github.com/21072026/Internship/commit/60445d07b8f689833e8652cf7037f86296f5013f)_
+
+- **Lead list: find what went quiet** — last-contact column, a "no contact for 14 days" view (`contactSinceWhere()`, the SQL twin of `lastContactRule.ts`), an owner filter in the team list and search by e-mail or phone, on a colleague's rows only where their contact may be read (#4273).
+
+## [0.777.0-beta] - 2026-12-29
+
+_Shipped 2026-12-29 14:07 UTC · commit [60445d0](https://github.com/21072026/Internship/commit/60445d07b8f689833e8652cf7037f86296f5013f)_
+
+- **Lead list: act on several leads at once** — tick leads, then set one follow-up day or hand them to a colleague (`POST /api/sales/leads/bulk`, at most one page). Each lead goes through the rule of its own page (`src/lib/salesLeadBulk.ts`), the answer lists what was left out and why, and the recipient gets one bell and one mail per action instead of one per lead (#4273).
+
+## [0.776.0-beta] - 2026-12-29
+
+_Shipped 2026-12-29 14:02 UTC · commit [eb0c6fd](https://github.com/21072026/Internship/commit/eb0c6fd36320017060ddde22512a941c240cc3df)_
+
+- **One search rule** — `src/lib/searchText.ts` (#4300, docs/search.md) decides what a typed text matches, for loaded rows (`matchesSearch`) and for a Prisma `where` (`searchWhere`): every word, in any order and any field, with the spellings `utf8mb4_unicode_ci` tells apart (ı/i, ß/ss, ue/ü) and typed `%`/`_` taken literally. The global search ranks the best title first, also finds a person by phone, account or account address for an admin, shows a lead's real address instead of the import stand-in, and opens the first result on Enter.
+
+## [0.775.8-beta] - 2026-12-29
+
+_Shipped 2026-12-29 14:01 UTC · commit [373ba10](https://github.com/21072026/Internship/commit/373ba10c6a4be0a478f5a9468f5d07f509dc5521)_
+
+- **Dead code removed** — 59 exported helpers and constants under `src/` that no route, component, script or test referenced, and `src/lib/reducedMotion.ts`, a second copy of `src/lib/motion.ts`. No behaviour change.
+
+## [0.775.7-beta] - 2026-12-29
+
+_Shipped 2026-12-29 13:55 UTC · commit [e95575e](https://github.com/21072026/Internship/commit/e95575e4d3cad45a2ef87bf6997c682b97ee7929)_
+
+- **Every `/api/v1` failure is a problem document** (#4275). An exception answers `500 internal_error` with the request id instead of an empty body and reaches the error tracker, an unknown path answers `404 not_found` instead of the HTML page, and a 401 carries `WWW-Authenticate`. The spec documents the 500 and the 409 of the report triage.
+
+## [0.775.6-beta] - 2026-12-29
+
+_Shipped 2026-12-29 13:54 UTC · commit [ec075ac](https://github.com/21072026/Internship/commit/ec075acf3c61555fa66b38d0d94e30ced3689f78)_
+
+- **Analytics figures** — `from=all` really reaches back to the first record (`src/lib/adminAnalyticsData.ts`; the screen's "All time" used to get the six-month default), a trend over 24 months keeps the newest ones, loss reasons follow the selected range, interaction bars count what the headline counts, and a handed-over record is one record in the funnel, the pipeline reports and the programme comparison (`src/lib/dealChainWhere.ts`). `toCsv()` neutralises cells a spreadsheet would run as a formula (#4274).
+
+## [0.775.5-beta] - 2026-12-29
+
+_Shipped 2026-12-29 13:53 UTC · commit [01d3e1f](https://github.com/21072026/Internship/commit/01d3e1fe8ed815e513678e340bc5a8853b563270)_
+
+- **A finished mentorship's recurring 1:1** no longer shows on `/api/calendar-events` and the ICS feed, and no longer counts in `busyWindows()`; the banner and the reminders already asked for an ACTIVE relation (#4279).
+
+## [0.775.4-beta] - 2026-12-29
+
+_Shipped 2026-12-29 13:48 UTC · commit [c36e4c7](https://github.com/21072026/Internship/commit/c36e4c7522a5f267ade8919e4221f72c4be25a5e)_
+
+- **Error and result messages are announced** (#4306). 104 inline errors get `role="alert"` and 25 result lines `role="status"`; `e2e/announced-messages.unit.spec.ts` refuses a new silent one.
+
+## [0.775.3-beta] - 2026-12-29
+
+_Shipped 2026-12-29 13:47 UTC · commit [b6e9609](https://github.com/21072026/Internship/commit/b6e9609e1affb6460f22211bf0974032434fafa9)_
+
+- **The external monitor checks production's database and scheduler** (#4290). `uptime.yml` skipped its readiness check for lack of a secret that was never set; it now reads the status code of `/api/health?db=1`. New `/api/health?scheduler=1` answers 503 when no status sample has been written for 20 minutes, because a stopped scheduler takes the dead-letter alert down with it. The monitor also runs after CI and production deploys, since the schedule alone fires hours apart.
+
+## [0.775.2-beta] - 2026-12-29
+
+_Shipped 2026-12-29 13:29 UTC · commit [af0dc34](https://github.com/21072026/Internship/commit/af0dc34ef9edcc41930745186f8f0ca0c49acc23)_
+
+Domain events are an outbox now (#1680): a `DomainEvent` row stays `PENDING` until every subscriber has its delivery job, and the five-minute `outbox.relay` job finishes the ones whose process died or whose queue insert failed, so a webhook, automation or nudge is no longer lost in between. The keyed jobs keep it to one delivery per subscriber, events about one record are relayed in order, and a row still owed a delivery is never pruned. `emitInTransaction()` and `emit()` share one insert path.
+
+## [0.775.1-beta] - 2026-12-29
+
+_Shipped 2026-12-29 13:13 UTC · commit [7c256fb](https://github.com/21072026/Internship/commit/7c256fb28bcdbc93555965344d846d4a6a241b84)_
+
+**Mobile: the app keeps you signed in (#2775):** the first request after the 12-hour session ran out used to call the full `signOut()`, which also revoked the remembered device, so "keep me signed in" ended every 12 hours in the native app. A 401 now renews the session through the remembered device (`restoreSession`, one attempt per host at a time) and repeats the request; only a server that answers "signed out" shows the sign-in form, and nothing is revoked. A launch without a connection (or during a 5xx) shows a retry screen instead of the sign-in form, and every request has a 20 s deadline. `authClient.ts` and the new `http.ts` are now unit-tested against a stubbed server.
+
+## [0.775.0-beta] - 2026-12-28
+
+_Shipped 2026-12-28 20:02 UTC · commit [06f88f1](https://github.com/21072026/Internship/commit/06f88f11d8c3b5af3f87ff3e652bdb5ba4a87e21)_
+
+- **Group session reminders are mailed too** — `meetings.groupSessionReminders` now sends the mail next to bell and push, under `meeting_reminders` (#4222).
+
+## [0.774.0-beta] - 2026-12-28
+
+_Shipped 2026-12-28 09:49 UTC · commit [7ae02bb](https://github.com/21072026/Internship/commit/7ae02bb3ee8dc1277cf9aac5a66b1a3bf8f736b2)_
+
+- **Call direction and duration** — `InteractionLog.callDirection` / `callMinutes` for calls only (`src/lib/callDetails.ts`), shown on the lead, with minutes per week and month on the team page as team totals (#4162).
+
+## [0.773.0-beta] - 2026-12-28
+
+_Shipped 2026-12-28 09:49 UTC · commit [7ae02bb](https://github.com/21072026/Internship/commit/7ae02bb3ee8dc1277cf9aac5a66b1a3bf8f736b2)_
+
+- **Notes on an account** — `AccountNote` (note, call, e-mail, meeting) on both account pages of the sales product; rule `src/lib/accountNoteRule.ts`, writer `src/lib/accountNotes.ts`; part of the company export, contact erasure and the retention sweep (#4162).
+
+## [0.772.0-beta] - 2026-12-28
+
+_Shipped 2026-12-28 09:12 UTC · commit [c4836d6](https://github.com/21072026/Internship/commit/c4836d69756291a8d0f7b292eca0bf29e6c09ede)_
+
+- **A deal can carry an expected close date and a chance, and the team page shows a forecast by month.** `RelationValue` gained the optional `expectedCloseOn` and `probability`; `/sales/team` adds up open deals per currency and expected month, in full and weighted by their chance (`src/lib/dealForecast.ts`). A deal without a date or a chance is listed as such, never guessed (#4162).
+
+## [0.771.0-beta] - 2026-12-28
+
+_Shipped 2026-12-28 09:12 UTC · commit [c4836d6](https://github.com/21072026/Internship/commit/c4836d69756291a8d0f7b292eca0bf29e6c09ede)_
+
+- **An account can have an owner of its own.** `Company.accountOwnerId`, named by an admin or the sales dispatcher on the account page (`PUT /api/companies/[id]/owner`). "My companies" is now the accounts a person looks after plus the ones they have records at (`myAccountsWhere()`, `src/lib/accountOwner.ts`); records keep their own owners (#4162).
+
 ## [0.770.3-beta] - 2026-12-25
 
 _Shipped 2026-12-25 02:31 UTC · commit [ae22117](https://github.com/21072026/Internship/commit/ae22117997461035ad2b4acb22d1aa3eb263cdd5)_

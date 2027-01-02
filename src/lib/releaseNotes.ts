@@ -65,6 +65,3952 @@ export function getAllReleaseNotes(): ReleaseNote[] {
 
 export const RELEASE_NOTES: ReleaseNote[] = [
   {
+    version: '0.860.0-beta',
+    date: '2026-12-30',
+    time: '16:32',
+    commit: '694f84e',
+    highlights: {
+      en: [
+        "Typing /login, /register or /contact now opens the right page. All solution pages are listed at /solutions.",
+      ],
+      tr: [
+        "/login, /register veya /iletisim yazınca artık doğru sayfa açılıyor. Bütün çözüm sayfaları /solutions adresinde listeleniyor.",
+      ],
+      de: [
+        "Wer /login, /register oder /kontakt eintippt, landet jetzt auf der richtigen Seite. Alle Lösungsseiten stehen unter /solutions.",
+      ],
+    },
+  },
+  {
+    version: '0.859.0-beta',
+    date: '2026-12-30',
+    time: '16:22',
+    commit: '88cad2b',
+    highlights: {
+      en: [
+        "The activity log and the audit trail say what happened in plain words, and you can search by those words.",
+      ],
+      tr: [
+        "Aktivite günlüğü ve denetim kaydı ne olduğunu düz sözcüklerle anlatıyor; bu sözcüklerle arama da yapabilirsin.",
+      ],
+      de: [
+        "Aktivitätsprotokoll und Prüfprotokoll sagen in klaren Worten, was passiert ist, und du kannst nach diesen Worten suchen.",
+      ],
+    },
+  },
+  {
+    version: '0.858.0-beta',
+    date: '2026-12-30',
+    time: '16:18',
+    commit: '8acb6c0',
+    highlights: {
+      en: [
+        "Employers that publish their open roles now share one public page. A link to a role that has been filled leads there.",
+      ],
+      tr: [
+        "Açık pozisyonlarını yayımlayan işverenler artık tek bir herkese açık sayfada. Dolmuş bir pozisyonun linki de oraya götürüyor.",
+      ],
+      de: [
+        "Arbeitgeber, die ihre offenen Stellen veröffentlichen, stehen jetzt auf einer gemeinsamen öffentlichen Seite. Der Link zu einer besetzten Stelle führt dorthin.",
+      ],
+    },
+  },
+  {
+    version: '0.857.4-beta',
+    date: '2026-12-30',
+    time: '16:02',
+    commit: '3e35bc4',
+    highlights: {
+      en: [
+        "If a link opens something that is gone or belongs to your other account, the page now says so and lets you switch accounts.",
+      ],
+      tr: [
+        "Bir bağlantı silinmiş ya da diğer hesabına ait bir kaydı açıyorsa sayfa artık bunu söylüyor ve hesap değiştirmeni sağlıyor.",
+      ],
+      de: [
+        "Führt ein Link zu einem Eintrag, der entfernt wurde oder zu deinem anderen Konto gehört, sagt die Seite das jetzt und lässt dich das Konto wechseln.",
+      ],
+    },
+  },
+  {
+    version: '0.857.3-beta',
+    date: '2026-12-30',
+    time: '15:38',
+    commit: '4f97d40',
+    highlights: {
+      en: [
+        "The integrations page shows how many people in your organization have connected their calendar, and settings explain themselves without server jargon.",
+      ],
+      tr: [
+        "Entegrasyonlar sayfası kurumunda kaç kişinin takvimini bağladığını gösteriyor; ayar açıklamaları artık sunucu terimleri içermiyor.",
+      ],
+      de: [
+        "Die Integrationsseite zeigt, wie viele Personen deiner Organisation ihren Kalender verbunden haben, und Einstellungen erklären sich ohne Serverbegriffe.",
+      ],
+    },
+  },
+  {
+    version: '0.857.2-beta',
+    date: '2026-12-30',
+    time: '15:25',
+    commit: '1ffa2e0',
+    highlights: {
+      en: [
+        "If single sign-on does not work, the sign-in page now tells you why and what to do next.",
+        "An application link of a mentor who is full now shows how to find another mentor.",
+      ],
+      tr: [
+        "Tek oturum açma çalışmadığında giriş sayfası artık nedenini ve ne yapabileceğini söylüyor.",
+        "Kontenjanı dolan bir mentorun başvuru bağlantısı artık başka bir mentoru nasıl bulacağını gösteriyor.",
+      ],
+      de: [
+        "Klappt Single Sign-on nicht, sagt dir die Anmeldeseite jetzt, warum und wie es weitergeht.",
+        "Der Bewerbungslink eines ausgelasteten Mentors zeigt jetzt, wie du ein anderes Mentoring findest.",
+      ],
+    },
+  },
+  {
+    version: '0.857.1-beta',
+    date: '2026-12-30',
+    time: '15:18',
+    commit: 'f3fe267',
+    highlights: {
+      en: [
+        "Empty lists in the admin area say that nothing is there yet instead of blaming a filter, and the support inbox keeps your filters when you go back.",
+        "The role filter on the invitations page shows readable names.",
+      ],
+      tr: [
+        "Yönetimdeki boş listeler artık filtreyi suçlamak yerine henüz kayıt olmadığını söylüyor; destek kutusu geri döndüğünde filtrelerini koruyor.",
+        "Davetler sayfasındaki rol filtresi artık okunur adlar gösteriyor.",
+      ],
+      de: [
+        "Leere Listen im Adminbereich sagen jetzt, dass noch nichts da ist, statt auf einen Filter zu verweisen; der Support-Eingang behält deine Filter beim Zurückgehen.",
+        "Der Rollenfilter auf der Einladungsseite zeigt jetzt lesbare Namen.",
+      ],
+    },
+  },
+  {
+    version: '0.857.0-beta',
+    date: '2026-12-30',
+    time: '15:17',
+    commit: 'dcd1eaa',
+    highlights: {
+      en: [
+        "Partner programme: the public programme page can now be your own website — partner links and /partner send visitors there with the partner code, while the application form stays here.",
+      ],
+      tr: [
+        "Partner programı: herkese açık program sayfası artık kendi web siteniz olabilir — partner linkleri ve /partner ziyaretçiyi partner koduyla oraya gönderir, başvuru formu burada kalır.",
+      ],
+      de: [
+        "Partnerprogramm: Die öffentliche Programmseite kann jetzt Ihre eigene Website sein — Partnerlinks und /partner leiten Besucher mit dem Partnercode dorthin, das Bewerbungsformular bleibt hier.",
+      ],
+    },
+  },
+  {
+    version: '0.856.5-beta',
+    date: '2026-12-30',
+    time: '15:07',
+    commit: '4c68f29',
+    highlights: {
+      en: [
+        "Choosing your first password now signs you in right away.",
+        "After a password reset, the sign-in page confirms the new password and already has your email address filled in.",
+      ],
+      tr: [
+        "İlk parolanı belirlediğinde artık doğrudan giriş yapmış oluyorsun.",
+        "Parolanı yeniledikten sonra giriş sayfası bunu onaylıyor ve e-posta adresin dolu geliyor.",
+      ],
+      de: [
+        "Wenn du dein erstes Passwort festlegst, bist du jetzt direkt angemeldet.",
+        "Nach dem Zurücksetzen bestätigt die Anmeldeseite das neue Passwort und deine E-Mail-Adresse ist schon ausgefüllt.",
+      ],
+    },
+  },
+  {
+    version: '0.856.4-beta',
+    date: '2026-12-30',
+    time: '14:40',
+    commit: '7de690a',
+    highlights: {
+      en: [
+        "Invitation e-mails now name the person who sent them.",
+      ],
+      tr: [
+        "Davet e-postaları artık kimin davet ettiğini yazıyor.",
+      ],
+      de: [
+        "Einladungs-E-Mails nennen jetzt die Person, die eingeladen hat.",
+      ],
+    },
+  },
+  {
+    version: '0.856.3-beta',
+    date: '2026-12-30',
+    time: '14:37',
+    commit: 'db88d6b',
+    highlights: {
+      en: [
+        "Sign-in, registration and invitation forms now explain a wrong entry in your language.",
+        "The mentoring agreement is only published again when its text really changed, and you are asked first when people have to accept it again.",
+        "Admins can set when an account counts as “usage dropped” and when an application counts as stalled.",
+        "A lead's page no longer offers to send an activation link: leads do not sign in.",
+      ],
+      tr: [
+        "Giriş, kayıt ve davet formları hatalı bir girişi artık senin dilinde açıklıyor.",
+        "Mentorluk sözleşmesi yalnız metni gerçekten değiştiğinde yeniden yayınlanıyor; insanların yeniden onaylaması gerekecekse önce soruluyor.",
+        "Yöneticiler bir hesabın ne zaman “kullanım düştü”, bir başvurunun ne zaman “takılan” sayılacağını belirleyebiliyor.",
+        "Lead sayfası artık aktivasyon bağlantısı göndermeyi önermiyor: lead'ler giriş yapmaz.",
+      ],
+      de: [
+        "Anmeldung, Registrierung und Einladung erklären eine falsche Eingabe jetzt in deiner Sprache.",
+        "Die Mentoring-Vereinbarung wird nur neu veröffentlicht, wenn sich ihr Text wirklich geändert hat. Müssen Personen sie erneut bestätigen, wirst du vorher gefragt.",
+        "Admins können festlegen, ab wann bei einem Konto „Nutzung gesunken“ gilt und ab wann eine Bewerbung festgefahren ist.",
+        "Die Lead-Seite bietet keinen Aktivierungslink mehr an: Leads melden sich nicht an.",
+      ],
+    },
+  },
+  {
+    version: '0.856.2-beta',
+    date: '2026-12-30',
+    time: '14:27',
+    commit: '7eca016',
+    highlights: {
+      en: [
+        "If a request or registration cannot be sent, the reason now appears next to the button, also on a phone.",
+      ],
+      tr: [
+        "Bir talep ya da kayıt gönderilemezse nedeni artık telefonda da düğmenin hemen yanında görünüyor.",
+      ],
+      de: [
+        "Kann eine Anfrage oder Registrierung nicht gesendet werden, steht der Grund jetzt direkt beim Button, auch auf dem Handy.",
+      ],
+    },
+  },
+  {
+    version: '0.856.1-beta',
+    date: '2026-12-30',
+    time: '14:16',
+    commit: 'd22e877',
+    highlights: {
+      en: [
+        "Opening a message from the search now always takes you to that message, also in long conversations.",
+      ],
+      tr: [
+        "Aramadan açtığınız mesaj artık uzun konuşmalarda da her zaman ekrana geliyor.",
+      ],
+      de: [
+        "Eine Nachricht aus der Suche wird jetzt auch in langen Unterhaltungen immer direkt angezeigt.",
+      ],
+    },
+  },
+  {
+    version: '0.856.0-beta',
+    date: '2026-12-30',
+    time: '14:04',
+    commit: '505640b',
+    highlights: {
+      en: [
+        "Two new pages explain what the product does for course providers that place graduates, and for running a partner programme.",
+      ],
+      tr: [
+        "İki yeni sayfa, mezunlarını işe yerleştiren eğitim kurumları ve partner programı yürütenler için ürünün ne yaptığını anlatıyor.",
+      ],
+      de: [
+        "Zwei neue Seiten erklären, was das Produkt für Bildungsträger mit Jobvermittlung und für Partnerprogramme leistet.",
+      ],
+    },
+  },
+  {
+    version: '0.855.7-beta',
+    date: '2026-12-30',
+    time: '14:04',
+    commit: '505640b',
+    highlights: {
+      en: [
+        "The project pages now say what you can do there, before you accept the contributor terms and before you have an account.",
+      ],
+      tr: [
+        "Proje sayfaları, katkı şartlarını kabul etmeden ve hesap açmadan önce de orada ne yapabileceğini söylüyor.",
+      ],
+      de: [
+        "Die Projektseiten sagen jetzt, was du dort tun kannst, auch bevor du die Beitragsbedingungen akzeptierst oder ein Konto hast.",
+      ],
+    },
+  },
+  {
+    version: '0.855.6-beta',
+    date: '2026-12-30',
+    time: '14:04',
+    commit: '505640b',
+    highlights: {
+      en: [
+        "When a link from an e-mail no longer works, the page now says what you can do.",
+      ],
+      tr: [
+        "E-postadaki bir bağlantı artık çalışmıyorsa sayfa şimdi ne yapabileceğini söylüyor.",
+      ],
+      de: [
+        "Wenn ein Link aus einer E-Mail nicht mehr funktioniert, sagt die Seite jetzt, was du tun kannst.",
+      ],
+    },
+  },
+  {
+    version: '0.855.5-beta',
+    date: '2026-12-30',
+    time: '13:45',
+    commit: 'bc024c9',
+    highlights: {
+      en: [
+        "After you send your first invitations, the dashboard shows how many people joined, who is still to answer and which invitations expired.",
+      ],
+      tr: [
+        "İlk davetlerini gönderdikten sonra pano kaç kişinin katıldığını, kaç davetin cevap beklediğini ve kaçının süresinin dolduğunu gösteriyor.",
+      ],
+      de: [
+        "Nach den ersten Einladungen zeigt das Dashboard, wie viele beigetreten sind, wie viele Antworten fehlen und welche Einladungen abgelaufen sind.",
+      ],
+    },
+  },
+  {
+    version: '0.855.4-beta',
+    date: '2026-12-30',
+    time: '12:39',
+    commit: '1f6316c',
+    highlights: {
+      en: [
+        "An invitation link that was used, has expired or was withdrawn now says so right away.",
+        "If your first set-password link expired, you can request a new one and sign in with it directly.",
+      ],
+      tr: [
+        "Kullanılmış, süresi dolmuş ya da geri çekilmiş davet linki artık bunu hemen söylüyor.",
+        "İlk parola linkinin süresi dolduysa yenisini isteyip doğrudan giriş yapabiliyorsun.",
+      ],
+      de: [
+        "Ein benutzter, abgelaufener oder zurückgezogener Einladungslink sagt das jetzt sofort.",
+        "Ist dein erster Link zum Festlegen des Passworts abgelaufen, kannst du einen neuen anfordern und dich damit direkt anmelden.",
+      ],
+    },
+  },
+  {
+    version: '0.855.3-beta',
+    date: '2026-12-30',
+    time: '11:53',
+    commit: '87074de',
+    highlights: {
+      en: [
+        "Company invitations now say which company account they open.",
+        "Notifications and newsletters: going back or reloading returns you to the same filters and page.",
+      ],
+      tr: [
+        "Firma davetleri artık hangi firmanın hesabını açtığını söylüyor.",
+        "Bildirimler ve bülten: geri dönünce ya da sayfayı yenileyince aynı filtre ve sayfada kalıyorsun.",
+      ],
+      de: [
+        "Firmeneinladungen nennen jetzt die Firma, deren Konto sie öffnen.",
+        "Benachrichtigungen und Newsletter: Nach „Zurück“ oder Neuladen bleiben Filter und Seite erhalten.",
+      ],
+    },
+  },
+  {
+    version: '0.855.2-beta',
+    date: '2026-12-30',
+    time: '11:39',
+    commit: '9be5079',
+    highlights: {
+      en: [
+        "When a school or referral partner submits a candidate, admins now get a notification that leads to the record.",
+        "Referral partners see what happens after submitting, and when each person was submitted.",
+      ],
+      tr: [
+        "Bir okul ya da yönlendiren kurum aday gönderdiğinde yöneticiler artık kayda götüren bir bildirim alıyor.",
+        "Yönlendiren kurumlar, gönderdikten sonra ne olacağını ve kimi ne zaman gönderdiklerini görüyor.",
+      ],
+      de: [
+        "Reicht eine Schule oder ein Vermittlungspartner eine Person ein, bekommen Admins jetzt eine Benachrichtigung mit Link zum Datensatz.",
+        "Vermittlungspartner sehen, was nach dem Einreichen passiert und wann sie wen eingereicht haben.",
+      ],
+    },
+  },
+  {
+    version: '0.855.1-beta',
+    date: '2026-12-30',
+    time: '11:17',
+    commit: '7a77738',
+    highlights: {
+      en: [
+        "Mentees with a mentor find \"Say hello to your mentor\" as the first step on their dashboard.",
+        "On My journey, what your mentor does next is now separate from what is up to you.",
+      ],
+      tr: [
+        "Mentoru olan mentee'ler panolarında ilk adım olarak \"Mentoruna merhaba de\" görüyor.",
+        "Sürecim sayfasında mentorunun yapacakları artık senin yapacaklarından ayrı duruyor.",
+      ],
+      de: [
+        "Mentees mit einer Mentorin oder einem Mentor sehen auf dem Dashboard als ersten Schritt, Hallo zu sagen.",
+        "Auf der Seite Mein Weg stehen die nächsten Schritte der Mentorin oder des Mentors jetzt getrennt von deinen.",
+      ],
+    },
+  },
+  {
+    version: '0.855.0-beta',
+    date: '2026-12-30',
+    time: '10:53',
+    commit: '1e84d84',
+    highlights: {
+      en: [
+        "Companies can ask for a bigger plan right where a feature is locked. The request appears in your company enquiries.",
+      ],
+      tr: [
+        "Firmalar, kilitli bir özelliğe geldiklerinde planı oradan isteyebiliyor. Talep, firma taleplerinde görünüyor.",
+      ],
+      de: [
+        "Unternehmen können einen größeren Plan direkt an der gesperrten Funktion anfragen. Die Anfrage erscheint bei deinen Unternehmensanfragen.",
+      ],
+    },
+  },
+  {
+    version: '0.854.0-beta',
+    date: '2026-12-30',
+    time: '10:25',
+    commit: 'f588008',
+    highlights: {
+      en: [
+        "Pick who gets a demo request when you add it to the pipeline, then open the lead straight from the request.",
+        "A company's page now shows what they wrote in their request.",
+      ],
+      tr: [
+        "Demo talebini pipeline'a eklerken kime gideceğini seçebilir, lead'i doğrudan talepten açabilirsin.",
+        "Firmanın sayfasında artık talebinde yazdıkları da görünüyor.",
+      ],
+      de: [
+        "Wähle beim Übernehmen einer Demo-Anfrage, wer sie bekommt, und öffne den Lead direkt aus der Anfrage.",
+        "Auf der Seite eines Unternehmens steht jetzt auch, was in der Anfrage geschrieben wurde.",
+      ],
+    },
+  },
+  {
+    version: '0.853.5-beta',
+    date: '2026-12-30',
+    time: '10:01',
+    commit: '6cbf264',
+    highlights: {
+      en: [
+        "Resetting the stages of a sales organization to their defaults brings back the sales stages, so every lead stays on the board.",
+      ],
+      tr: [
+        "Satış kurumunda aşamaları varsayılana döndürünce satış aşamaları geri gelir, lead'lerin hepsi panoda kalır.",
+      ],
+      de: [
+        "Wenn du die Phasen einer Vertriebsorganisation zurücksetzt, kommen die Vertriebsphasen zurück und alle Leads bleiben auf dem Board.",
+      ],
+    },
+  },
+  {
+    version: '0.853.4-beta',
+    date: '2026-12-30',
+    time: '09:34',
+    commit: '338a8d3',
+    highlights: {
+      en: [
+        "New sales reps get three first steps on their home page, and every empty list opens the lead form directly.",
+      ],
+      tr: [
+        "Yeni satış temsilcileri ana sayfalarında ilk üç adımı görüyor; boş listelerin hepsi lead formunu doğrudan açıyor.",
+      ],
+      de: [
+        "Neue Vertriebsleute sehen auf ihrer Startseite die ersten drei Schritte, und jede leere Liste öffnet direkt das Lead-Formular.",
+      ],
+    },
+  },
+  {
+    version: '0.853.3-beta',
+    date: '2026-12-30',
+    time: '09:25',
+    commit: 'b1c5c30',
+    highlights: {
+      en: [
+        "Switching off the weekly mentor digest in the settings now really stops it.",
+        "The support e-mail from the settings is shown on the support page.",
+      ],
+      tr: [
+        "Ayarlardan kapattığın haftalık mentor özeti artık gerçekten gitmiyor.",
+        "Ayarlardaki destek e-postası artık destek sayfasında görünüyor.",
+      ],
+      de: [
+        "Der wöchentliche Mentoren-Überblick lässt sich in den Einstellungen jetzt wirklich abschalten.",
+        "Die Support-E-Mail aus den Einstellungen steht jetzt auf der Support-Seite.",
+      ],
+    },
+  },
+  {
+    version: '0.853.2-beta',
+    date: '2026-12-30',
+    time: '08:59',
+    commit: '368b7ee',
+    highlights: {
+      en: [
+        "Going back from a mentor's profile brings you to the same filtered list.",
+      ],
+      tr: [
+        "Bir mentorun profilinden geri döndüğünde filtrelediğin liste aynen duruyor.",
+      ],
+      de: [
+        "Zurück vom Profil eines Mentors landest du wieder in derselben gefilterten Liste.",
+      ],
+    },
+  },
+  {
+    version: '0.853.1-beta',
+    date: '2026-12-30',
+    time: '08:56',
+    commit: '931ada1',
+    highlights: {
+      en: [
+        "Your own e-mail texts now really go out: the editor lists only e-mails whose wording you can change, and assignment, decision, offer and reminder e-mails use your text.",
+        "Invitations: one status filter instead of two, and your filters survive Back and reload.",
+      ],
+      tr: [
+        "Kendi e-posta metinlerin artık gerçekten gidiyor: düzenleyicide yalnızca metnini değiştirebileceğin e-postalar var; atama, karar, teklif ve hatırlatma e-postaları senin metnini kullanıyor.",
+        "Davetler: iki yerine tek durum filtresi var, filtrelerin geri tuşunda ve yenilemede korunuyor.",
+      ],
+      de: [
+        "Deine eigenen E-Mail-Texte gehen jetzt wirklich raus: Der Editor zeigt nur E-Mails, deren Wortlaut du ändern kannst, und E-Mails zu Zuweisung, Entscheidung, Angebot und Erinnerung nutzen deinen Text.",
+        "Einladungen: ein Statusfilter statt zwei, und deine Filter bleiben bei Zurück und Neuladen erhalten.",
+      ],
+    },
+  },
+  {
+    version: '0.853.0-beta',
+    date: '2026-12-30',
+    time: '08:42',
+    commit: '17b2dd7',
+    highlights: {
+      en: [
+        "You can now keep several leads at one account, each for its own contact, with its own stage and follow-up. An admin turns this on in the settings.",
+      ],
+      tr: [
+        "Artık bir hesapta birden fazla lead tutabilirsin: her biri kendi kişisi, aşaması ve takip tarihiyle. Yönetici bunu ayarlardan açar.",
+      ],
+      de: [
+        "Du kannst jetzt mehrere Leads pro Account führen, jeden mit eigenem Kontakt, eigener Phase und Wiedervorlage. Ein Admin schaltet das in den Einstellungen ein.",
+      ],
+    },
+  },
+  {
+    version: '0.852.3-beta',
+    date: '2026-12-30',
+    time: '08:27',
+    commit: 'de51ee1',
+    highlights: {
+      en: [
+        "Signing up for product news on the home page is clearer: it says what is wrong with an address and what happens after you sign up.",
+      ],
+      tr: [
+        "Ana sayfadaki ürün haberleri kaydı daha anlaşılır: adreste ne yanlış, kayıttan sonra ne olacak, artık açıkça yazıyor.",
+      ],
+      de: [
+        "Die Anmeldung für Produktneuigkeiten auf der Startseite ist klarer: Sie sagt, was an einer Adresse nicht stimmt und wie es nach der Anmeldung weitergeht.",
+      ],
+    },
+  },
+  {
+    version: '0.852.2-beta',
+    date: '2026-12-30',
+    time: '08:27',
+    commit: 'de51ee1',
+    highlights: {
+      en: [
+        "Replying to an enquiry now opens a draft in the sender's language with their question quoted, and marking it as contacted is one click.",
+        "The notice about a new lead opens the lead itself.",
+      ],
+      tr: [
+        "Gelen bir talebi yanıtlarken taslak artık talebi gönderenin dilinde ve sorusu alıntılanmış olarak açılıyor; ardından tek tıkla iletişime geçildi olarak işaretliyorsun.",
+        "Yeni müşteri adayı bildirimi doğrudan adayın kendisini açıyor.",
+      ],
+      de: [
+        "Die Antwort auf eine Anfrage öffnet sich jetzt als Entwurf in der Sprache des Absenders, mit der Frage als Zitat. Danach markierst du sie mit einem Klick als kontaktiert.",
+        "Die Benachrichtigung über einen neuen Lead öffnet direkt den Lead.",
+      ],
+    },
+  },
+  {
+    version: '0.852.0-beta',
+    date: '2026-12-30',
+    time: '08:17',
+    commit: '0d4863b',
+    highlights: {
+      en: [
+        "Affiliate: the campaign table now also shows registrations, paying customers and earnings per campaign. For this your product has to report the campaign at sign-up; the new switch under the referral address passes it on.",
+      ],
+      tr: [
+        "Affiliate: Kampanya tablosu artık kampanya başına kayıt, ödeme yapan müşteri ve kazancı da gösteriyor. Bunun için ürününüzün kayıt sırasında kampanyayı bildirmesi gerekir; referans adresinin altındaki yeni ayar kampanyayı ürününüze iletir.",
+      ],
+      de: [
+        "Affiliate: Die Kampagnentabelle zeigt jetzt auch Registrierungen, zahlende Kunden und Verdienst je Kampagne. Dafür muss Ihr Produkt die Kampagne bei der Registrierung melden; die neue Einstellung unter der Referral-Adresse gibt sie weiter.",
+      ],
+    },
+  },
+  {
+    version: '0.851.2-beta',
+    date: '2026-12-30',
+    time: '08:17',
+    commit: 'ba97138',
+    highlights: {
+      en: [
+        "Sales organizations: surveys, push and chat messages now talk about leads and working together, not about a programme.",
+        "Sales organizations: surveys that only make sense for a mentoring programme are no longer offered.",
+      ],
+      tr: [
+        "Satış kurumları: anketler, push ve chat bildirimleri artık programdan değil, müşteri adaylarından ve birlikte çalışmaktan söz ediyor.",
+        "Satış kurumları: yalnızca mentorluk programında anlamlı olan anketler artık sunulmuyor.",
+      ],
+      de: [
+        "Vertriebsorganisationen: Umfragen, Push- und Chat-Nachrichten sprechen jetzt von Leads und Zusammenarbeit statt von einem Programm.",
+        "Vertriebsorganisationen: Umfragen, die nur in einem Mentoring-Programm Sinn ergeben, werden nicht mehr angeboten.",
+      ],
+    },
+  },
+  {
+    version: '0.851.1-beta',
+    date: '2026-12-30',
+    time: '08:02',
+    commit: '79f0cbb',
+    highlights: {
+      en: [
+        "When a box on your daily pages cannot be loaded, it now says so and offers to try again, instead of staying empty or disappearing.",
+        "Images on a follow-up and notes typed during a meeting are no longer lost or saved twice when the connection is slow.",
+        "Withdrawing an offer, rejecting an application, cancelling an invitation and removing a picture or logo now ask first.",
+        "Mentors see an applicant's message, target position and field directly in the application list.",
+      ],
+      tr: [
+        "Günlük sayfalarınızdaki bir kutu yüklenemezse artık boş kalmıyor ya da kaybolmuyor; bunu söylüyor ve yeniden denemenizi sağlıyor.",
+        "Bağlantı yavaşken takip görselleri kaybolmuyor, toplantı sırasında yazılan notlar iki kez kaydedilmiyor.",
+        "Teklifi geri çekmek, başvuruyu reddetmek, daveti iptal etmek ve fotoğraf ya da logo kaldırmak artık önce soruyor.",
+        "Mentorlar, başvuranın mesajını, hedef pozisyonunu ve alanını doğrudan başvuru listesinde görüyor.",
+      ],
+      de: [
+        "Kann ein Bereich auf Ihren täglichen Seiten nicht geladen werden, sagt er das jetzt und bietet einen neuen Versuch an, statt leer zu bleiben oder zu verschwinden.",
+        "Bilder an einer Wiedervorlage gehen bei langsamer Verbindung nicht mehr verloren, und Notizen aus einem Meeting werden nicht mehr doppelt gespeichert.",
+        "Ein Angebot zurückziehen, eine Bewerbung ablehnen, eine Einladung zurückziehen und ein Bild oder Logo entfernen: Vorher wird jetzt nachgefragt.",
+        "Mentoren sehen Nachricht, Zielposition und Fachgebiet direkt in der Bewerbungsliste.",
+      ],
+    },
+  },
+  {
+    version: '0.851.0-beta',
+    date: '2026-12-30',
+    time: '07:59',
+    commit: '52be31b',
+    highlights: {
+      en: [
+        "Sales reps can add and correct contacts on their own accounts.",
+      ],
+      tr: [
+        "Satışçılar kendi hesaplarına kişi ekleyebilir ve kişi bilgilerini düzeltebilir.",
+      ],
+      de: [
+        "Im Vertrieb kannst du bei deinen eigenen Accounts Kontakte anlegen und korrigieren.",
+      ],
+    },
+  },
+  {
+    version: '0.850.3-beta',
+    date: '2026-12-30',
+    time: '07:46',
+    commit: '427c2c0',
+    highlights: {
+      en: [
+        "Notification e-mails in the sales product speak of leads and reps, and the e-mail editor lists only the mails your product sends.",
+        "Admin pages read better on a phone: filters fold behind one button and wide tables turn into cards.",
+      ],
+      tr: [
+        "Satış ürünündeki bildirim e-postaları artık müşteri adayı ve temsilci diliyle gidiyor; e-posta düzenleyicisi yalnızca ürününün gönderdiği e-postaları listeliyor.",
+        "Yönetim sayfaları telefonda daha rahat okunuyor: filtreler tek düğmenin arkasında, geniş tablolar kart olarak görünüyor.",
+      ],
+      de: [
+        "Benachrichtigungs-E-Mails im Vertriebsprodukt sprechen von Leads und Vertrieb, und der E-Mail-Editor listet nur die E-Mails deines Produkts.",
+        "Admin-Seiten lesen sich auf dem Handy besser: Filter liegen hinter einer Schaltfläche, breite Tabellen werden zu Karten.",
+      ],
+    },
+  },
+  {
+    version: '0.850.2-beta',
+    date: '2026-12-30',
+    time: '07:38',
+    commit: 'f1a27ee',
+    highlights: {
+      en: [
+        "The accessibility report now confirms three more criteria: wider text spacing, matching button names and predictable keyboard focus.",
+      ],
+      tr: [
+        "Erişilebilirlik raporu artık üç ölçütü daha doğruluyor: geniş metin aralığı, görünen adıyla eşleşen düğmeler ve öngörülebilir klavye odağı.",
+      ],
+      de: [
+        "Der Bericht zur Barrierefreiheit bestätigt jetzt drei weitere Kriterien: größere Textabstände, passende Namen von Schaltflächen und vorhersehbaren Tastaturfokus.",
+      ],
+    },
+  },
+  {
+    version: '0.850.1-beta',
+    date: '2026-12-30',
+    time: '07:36',
+    commit: '3d01df9',
+    highlights: {
+      en: [
+        "Your requisition list now tells you when open roles can also be shown publicly. Links to employer pages appear only where such a page exists.",
+      ],
+      tr: [
+        "Pozisyon listeniz, açık pozisyonlarınızı herkese açık da gösterebileceğinizi artık söylüyor. İşveren sayfası bağlantıları yalnızca sayfa gerçekten varsa görünüyor.",
+      ],
+      de: [
+        "Ihre Stellenliste zeigt jetzt an, wenn offene Stellen auch öffentlich gezeigt werden können. Links zu Arbeitgeberseiten erscheinen nur, wo es die Seite gibt.",
+      ],
+    },
+  },
+  {
+    version: '0.850.0-beta',
+    date: '2026-12-30',
+    time: '07:36',
+    commit: 'db8dd6f',
+    highlights: {
+      en: [
+        "Add to-dos to a lead beside its follow-up. They show on your to-do list and move along when the lead is handed over.",
+      ],
+      tr: [
+        "Bir lead'e takibin yanında yapılacaklar ekleyebilirsin. Listende görünürler ve lead devredilince onunla birlikte geçerler.",
+      ],
+      de: [
+        "Lege zu einem Lead neben der Wiedervorlage weitere Aufgaben an. Sie stehen auf deiner Aufgabenliste und gehen bei einer Übergabe mit.",
+      ],
+    },
+  },
+  {
+    version: '0.849.0-beta',
+    date: '2026-12-30',
+    time: '07:36',
+    commit: 'db8dd6f',
+    highlights: {
+      en: [
+        "A company page now shows the estimated value and the expected close date of each lead there, and a recent interaction takes you straight to its lead.",
+      ],
+      tr: [
+        "Firma sayfası artık oradaki her lead'in tahmini değerini ve beklenen kapanış tarihini gösteriyor; son etkileşimlerden doğrudan ilgili lead'e geçebilirsin.",
+      ],
+      de: [
+        "Die Unternehmensseite zeigt jetzt zu jedem Lead den geschätzten Wert und das erwartete Abschlussdatum, und eine Interaktion führt dich direkt zum zugehörigen Lead.",
+      ],
+    },
+  },
+  {
+    version: '0.848.1-beta',
+    date: '2026-12-30',
+    time: '07:11',
+    commit: '39effd1',
+    highlights: {
+      en: [
+        "On a phone, the job board and the applicant board show roles and applicants right away. Filters are one tap away.",
+      ],
+      tr: [
+        "Telefonda ilanlar ve başvuru panosu artık doğrudan içerikle açılıyor. Filtreler tek dokunuş uzakta.",
+      ],
+      de: [
+        "Auf dem Handy zeigen Stellenliste und Bewerbungsübersicht sofort die Einträge. Die Filter sind einen Tipp entfernt.",
+      ],
+    },
+  },
+  {
+    version: '0.848.0-beta',
+    date: '2026-12-30',
+    time: '06:59',
+    commit: '1a32ce5',
+    highlights: {
+      en: [
+        "Companies can now publish their open roles as well as their employer page. Each role gets a public page to share, and candidates read it before they sign in. It is off until the company switches it on.",
+      ],
+      tr: [
+        "Şirketler artık işveren sayfasının yanında açık pozisyonlarını da yayımlayabilir. Her pozisyon paylaşılabilen, herkese açık bir sayfa alır, aday giriş yapmadan okuyabilir. Şirket açana kadar kapalıdır.",
+      ],
+      de: [
+        "Unternehmen können jetzt neben ihrer Arbeitgeberseite auch ihre offenen Stellen veröffentlichen. Jede Stelle bekommt eine öffentliche Seite zum Teilen, lesbar vor der Anmeldung. Das ist aus, bis das Unternehmen es einschaltet.",
+      ],
+    },
+  },
+  {
+    version: '0.847.3-beta',
+    date: '2026-12-30',
+    time: '06:56',
+    commit: '6c06171',
+    highlights: {
+      en: [
+        "Programme admins now see applications, candidate messages, document reviews and group sessions of their own programmes only.",
+      ],
+      tr: [
+        "Program yöneticileri artık yalnızca kendi programlarının başvurularını, aday mesajlarını, belge onaylarını ve grup oturumlarını görür.",
+      ],
+      de: [
+        "Programm-Admins sehen Bewerbungen, Nachrichten an Kandidaten, Dokumentprüfungen und Gruppentermine jetzt nur noch für ihre eigenen Programme.",
+      ],
+    },
+  },
+  {
+    version: '0.847.2-beta',
+    date: '2026-12-30',
+    time: '06:47',
+    commit: '147dc86',
+    highlights: {
+      en: [
+        "Admin: the AI page lists only the features your product has, and the organization page shows only what concerns your own organization.",
+        "Admin: tidier rows in the user list, and the invitation filters no longer run off the edge of the page.",
+        "Owner lists (board filter, import, settings, scheduled reports) offer only your team again, not the leads or mentees.",
+      ],
+      tr: [
+        "Yönetim: AI sayfası yalnızca ürününde bulunan özellikleri, kurum sayfası da yalnızca kendi kurumunu ilgilendirenleri gösteriyor.",
+        "Yönetim: kullanıcı listesinde satırlar daha derli toplu; davet filtreleri artık sayfanın kenarından taşmıyor.",
+        "Sorumlu listeleri (pano filtresi, içe aktarma, ayarlar, zamanlanmış raporlar) yeniden yalnızca ekibini gösteriyor; müşteri adayları ve menteeler listelenmiyor.",
+      ],
+      de: [
+        "Verwaltung: Die KI-Seite listet nur Funktionen, die dein Produkt hat, und die Organisationsseite zeigt nur, was deine eigene Organisation betrifft.",
+        "Verwaltung: aufgeräumtere Zeilen in der Benutzerliste, und die Einladungsfilter laufen nicht mehr über den Seitenrand hinaus.",
+        "Listen für Zuständige (Board-Filter, Import, Einstellungen, geplante Berichte) zeigen wieder nur dein Team, nicht die Leads oder Mentees.",
+      ],
+    },
+  },
+  {
+    version: '0.847.1-beta',
+    date: '2026-12-30',
+    time: '06:46',
+    commit: '2b0d9d2',
+    highlights: {
+      en: [
+        "Observers now only read: they can no longer change goals, agendas, meetings, projects or other people’s to-dos.",
+      ],
+      tr: [
+        "Gözlemciler artık yalnızca okur: hedefleri, gündemleri, toplantıları, projeleri ve başkalarının yapılacaklarını değiştiremez.",
+      ],
+      de: [
+        "Beobachter lesen jetzt nur noch: Ziele, Agenden, Termine, Projekte und Aufgaben anderer können sie nicht mehr ändern.",
+      ],
+    },
+  },
+  {
+    version: '0.847.0-beta',
+    date: '2026-12-30',
+    time: '06:33',
+    commit: '9cdd5b2',
+    highlights: {
+      en: [
+        "Programme admins now see reports, candidate pages, meetings and the calendar for their own programmes.",
+        "Records of other programmes, such as goals, messages, files and meetings, are closed to them, also through a direct link.",
+      ],
+      tr: [
+        "Program yöneticileri artık kendi programlarının raporlarını, aday sayfalarını, toplantılarını ve takvimini görüyor.",
+        "Diğer programların hedef, mesaj, dosya ve toplantı gibi kayıtları onlara kapalı; doğrudan bağlantıyla da açılmıyor.",
+      ],
+      de: [
+        "Programm-Admins sehen jetzt Berichte, Kandidatenseiten, Termine und den Kalender ihrer eigenen Programme.",
+        "Datensätze anderer Programme wie Ziele, Nachrichten, Dateien und Termine bleiben für sie geschlossen, auch über einen direkten Link.",
+      ],
+    },
+  },
+  {
+    version: '0.846.1-beta',
+    date: '2026-12-30',
+    time: '06:18',
+    commit: '9b16c39',
+    highlights: {
+      en: [
+        "Two admins who assign the same mentee at the same moment can no longer create two active mentorships: the first one counts, the second is told who the mentor is.",
+      ],
+      tr: [
+        "İki yönetici aynı mentee'yi aynı anda atadığında artık iki aktif mentorluk oluşmaz: ilk atama geçerlidir, ikincisine mentorun kim olduğu gösterilir.",
+      ],
+      de: [
+        "Weisen zwei Admins denselben Mentee im selben Moment zu, entstehen nicht mehr zwei aktive Mentorings: Die erste Zuweisung gilt, die zweite erhält den Hinweis, wer der Mentor ist.",
+      ],
+    },
+  },
+  {
+    version: '0.846.0-beta',
+    date: '2026-12-30',
+    time: '06:09',
+    commit: '2339d37',
+    highlights: {
+      en: [
+        "If an e-mail address looks mistyped (name@gmial.com), the form now suggests the right one. One click takes it, and you can always keep what you typed.",
+      ],
+      tr: [
+        "E-posta adresi yanlış yazılmış görünüyorsa (ad@gmial.com) form doğrusunu öneriyor. Tek tıkla kabul edebilir ya da yazdığın gibi bırakabilirsin.",
+      ],
+      de: [
+        "Sieht eine E-Mail-Adresse vertippt aus (name@gmial.com), schlägt das Formular die richtige vor. Ein Klick übernimmt sie, deine Eingabe kannst du aber immer behalten.",
+      ],
+    },
+  },
+  {
+    version: '0.845.1-beta',
+    date: '2026-12-30',
+    time: '06:02',
+    commit: '6b757da',
+    highlights: {
+      en: [
+        "More admin screens now say when something did not load, instead of simply leaving it out.",
+        "The list of programme costs now says when it shows only part of the lines.",
+      ],
+      tr: [
+        "Daha fazla yönetim ekranı, yüklenemeyen bir bölümü sessizce boş bırakmak yerine artık bunu söylüyor.",
+        "Program maliyetleri listesi artık satırların yalnızca bir kısmını gösterdiğinde bunu belirtiyor.",
+      ],
+      de: [
+        "Weitere Verwaltungsseiten sagen jetzt, wenn etwas nicht geladen wurde, statt es einfach wegzulassen.",
+        "Die Liste der Programmkosten sagt jetzt, wenn sie nur einen Teil der Posten zeigt.",
+      ],
+    },
+  },
+  {
+    version: '0.845.0-beta',
+    date: '2026-12-30',
+    time: '05:46',
+    commit: 'ac8f06c',
+    highlights: {
+      en: [
+        "Affiliate: if a partner owes commission for refunded payments and no payout will follow, ask for a transfer back. You see the e-mail before it is sent, record the money when it arrives, or close the debt as uncollectable.",
+      ],
+      tr: [
+        "Affiliate: partnerin iade edilen ödemeler için borcu varsa ve yeni ödeme olmayacaksa geri havale isteyebilirsiniz. E-postayı gönderilmeden önce görür, para gelince kaydeder ya da borcu tahsil edilemez olarak kapatırsınız.",
+      ],
+      de: [
+        "Affiliate: Schuldet ein Partner Provision für erstattete Zahlungen und folgt keine Auszahlung mehr, können Sie eine Rücküberweisung anfordern. Sie sehen die E-Mail vor dem Senden, erfassen den Eingang oder schließen die Schuld als uneinbringlich.",
+      ],
+    },
+  },
+  {
+    version: '0.844.0-beta',
+    date: '2026-12-30',
+    time: '05:46',
+    commit: 'ac8f06c',
+    highlights: {
+      en: [
+        "Affiliate: when a customer gets money back, record the refund on the payment. The partner's commission goes down by the same share; if it was already paid out, the amount is deducted from the partner's next payouts. Partners see what was taken back and what is still open.",
+      ],
+      tr: [
+        "Affiliate: müşteriye para iade edilince iadeyi ödemenin satırından kaydedebilirsiniz. Partnerin komisyonu aynı oranda azalır; komisyon partnere ödenmişse tutar sonraki partner ödemelerinden düşülür. Partner, geri alınan ve kalan tutarı kendi panelinde görür.",
+      ],
+      de: [
+        "Affiliate: Bekommt ein Kunde Geld zurück, erfassen Sie die Erstattung direkt bei der Zahlung. Die Provision des Partners sinkt um denselben Anteil; wurde sie schon ausgezahlt, wird der Betrag mit den nächsten Auszahlungen verrechnet. Partner sehen, was zurückgenommen wurde und was noch offen ist.",
+      ],
+    },
+  },
+  {
+    version: '0.843.0-beta',
+    date: '2026-12-30',
+    time: '05:46',
+    commit: 'ac8f06c',
+    highlights: {
+      en: [
+        "Affiliate: refunds now also arrive through the invoice import, the data import and the interface to your billing system. A credit note, a refunded invoice or a smaller paid amount reduces the partner's commission by the same share; the check before the import shows it.",
+      ],
+      tr: [
+        "Affiliate: iadeler artık fatura içe aktarmasından, veri içe aktarmasından ve fatura sisteminizin arayüzünden de geliyor. İade faturası, iade edilmiş fatura ya da daha düşük ödenen tutar, partnerin komisyonunu aynı oranda azaltır; içe aktarmadan önceki kontrol bunu gösterir.",
+      ],
+      de: [
+        "Affiliate: Erstattungen kommen jetzt auch über den Rechnungsimport, den Datenimport und die Schnittstelle zu Ihrem Abrechnungssystem. Eine Gutschrift, eine erstattete Rechnung oder ein kleinerer bezahlter Betrag senkt die Provision des Partners um denselben Anteil; die Prüfung vor dem Import zeigt es.",
+      ],
+    },
+  },
+  {
+    version: '0.842.0-beta',
+    date: '2026-12-30',
+    time: '05:35',
+    commit: '9c2e575',
+    highlights: {
+      en: [
+        "Affiliate: when a customer pays the rest of an invoice later, importing it again adds the difference as a new payment, and the partner earns the percentage on it. The preview shows the amount that will be added.",
+      ],
+      tr: [
+        "Affiliate: müşteri bir faturanın kalanını sonradan öderse, faturayı yeniden içe aktarmanız yeterli. Aradaki fark yeni ödeme olarak eklenir ve partner bu tutarın yüzdesini de alır. Önizleme, eklenecek tutarı gösterir.",
+      ],
+      de: [
+        "Affiliate: Zahlt ein Kunde den Rest einer Rechnung später, genügt ein erneuter Import. Die Differenz kommt als neue Zahlung hinzu, und der Partner erhält auch darauf seinen Prozentsatz. Die Vorschau zeigt den Betrag, der hinzukommt.",
+      ],
+    },
+  },
+  {
+    version: '0.841.6-beta',
+    date: '2026-12-30',
+    time: '05:32',
+    commit: '25d6cd7',
+    highlights: {
+      en: [
+        "The candidate and lead cards now show the stage each person is in.",
+        "Mentoring agreement: who has accepted comes first, the editor below it, and unsaved text is no longer lost without a question.",
+        "Several admin tabs now carry the same name as the page they open.",
+      ],
+      tr: [
+        "Aday ve müşteri adayı kartlarında artık kişinin hangi aşamada olduğu yazıyor.",
+        "Mentorluk sözleşmesi: önce kimlerin onayladığı, altında düzenleyici. Kaydedilmemiş metin artık sorulmadan kaybolmuyor.",
+        "Bazı yönetim sekmeleri artık açtıkları sayfayla aynı adı taşıyor.",
+      ],
+      de: [
+        "Die Karten von Kandidat:innen und Leads zeigen jetzt die Phase, in der die Person ist.",
+        "Mentoring-Vereinbarung: zuerst, wer zugestimmt hat, darunter der Editor. Ungespeicherter Text geht nicht mehr ohne Rückfrage verloren.",
+        "Mehrere Reiter in der Verwaltung heißen jetzt wie die Seite, die sie öffnen.",
+      ],
+    },
+  },
+  {
+    version: '0.841.5-beta',
+    date: '2026-12-30',
+    time: '05:09',
+    commit: '1b43ab7',
+    highlights: {
+      en: [
+        "Programme eligibility and role matching treat İstanbul and Istanbul, or Köln and Koeln, as the same city.",
+        "Names and titles made only of spaces are no longer accepted, and stray spaces around a name are removed.",
+      ],
+      tr: [
+        "Program uygunluk kuralları ve pozisyon eşleştirmesi İstanbul ile Istanbul'u, Köln ile Koeln'ü aynı şehir sayıyor.",
+        "Yalnız boşluktan oluşan ad ve başlıklar artık kabul edilmiyor, adın başındaki ve sonundaki boşluklar siliniyor.",
+      ],
+      de: [
+        "Teilnahmeregeln und der Abgleich mit Stellen behandeln İstanbul und Istanbul oder Köln und Koeln als dieselbe Stadt.",
+        "Namen und Titel nur aus Leerzeichen werden nicht mehr angenommen, Leerzeichen vor und nach einem Namen werden entfernt.",
+      ],
+    },
+  },
+  {
+    version: '0.841.4-beta',
+    date: '2026-12-30',
+    time: '04:46',
+    commit: '2d834ca',
+    highlights: {
+      en: [
+        "Settings that could not be loaded (message-safety keywords, evaluation schedule, stage time limits) can no longer be overwritten by accident.",
+      ],
+      tr: [
+        "Yüklenemeyen ayarlar (mesaj güvenliği anahtar kelimeleri, değerlendirme takvimi, aşama süreleri) artık yanlışlıkla ezilemiyor.",
+      ],
+      de: [
+        "Einstellungen, die nicht geladen wurden (Schlüsselwörter für sichere Nachrichten, Bewertungsplan, Zeitlimits der Phasen), können nicht mehr versehentlich überschrieben werden.",
+      ],
+    },
+  },
+  {
+    version: '0.841.3-beta',
+    date: '2026-12-30',
+    time: '04:46',
+    commit: '2d834ca',
+    highlights: {
+      en: [
+        "Reports outside your plan no longer show filters that do nothing, and choosing a preferred mentor links to the full directory when the list is long.",
+      ],
+      tr: [
+        "Planına dahil olmayan raporlarda işe yaramayan filtreler artık görünmüyor; mentor tercihi listesi uzunsa bütün dizine bağlantı var.",
+      ],
+      de: [
+        "Berichte außerhalb deines Plans zeigen keine wirkungslosen Filter mehr, und bei vielen Mentor:innen führt die Auswahl zum vollständigen Verzeichnis.",
+      ],
+    },
+  },
+  {
+    version: '0.841.2-beta',
+    date: '2026-12-30',
+    time: '04:46',
+    commit: '2d834ca',
+    highlights: {
+      en: [
+        "Filters and pickers on the management screens tell you when their choices could not be loaded, and let you try again.",
+      ],
+      tr: [
+        "Yönetim ekranlarındaki filtre ve seçim listeleri, seçenekler yüklenemediğinde bunu söylüyor ve yeniden denemeni sağlıyor.",
+      ],
+      de: [
+        "Filter und Auswahllisten in der Verwaltung sagen dir, wenn ihre Einträge nicht geladen werden konnten, und lassen dich es erneut versuchen.",
+      ],
+    },
+  },
+  {
+    version: '0.841.1-beta',
+    date: '2026-12-30',
+    time: '04:29',
+    commit: '11c754e',
+    highlights: {
+      en: [
+        "The WhatsApp button opens the right chat for numbers without a country code where the country is clear, and tells you when it is missing.",
+        "The profile accepts phone numbers like 030/123 45-67, and links without https://. Error messages appear in your language.",
+      ],
+      tr: [
+        "WhatsApp düğmesi, ülkesi belli olan numaralarda ülke kodu yazılmamış olsa da doğru sohbeti açıyor; belli değilse ülke kodunun eksik olduğunu söylüyor.",
+        "Profil 030/123 45-67 gibi yazılmış telefonları ve https:// olmadan yazılan bağlantıları kabul ediyor. Hata mesajları artık kendi dilinde.",
+      ],
+      de: [
+        "Der WhatsApp-Knopf öffnet auch ohne Ländervorwahl den richtigen Chat, wenn das Land eindeutig ist, und sagt sonst, dass die Vorwahl fehlt.",
+        "Das Profil nimmt Telefonnummern wie 030/123 45-67 und Links ohne https:// an. Fehlermeldungen erscheinen in deiner Sprache.",
+      ],
+    },
+  },
+  {
+    version: '0.841.0-beta',
+    date: '2026-12-30',
+    time: '04:06',
+    commit: '6547e7d',
+    highlights: {
+      en: [
+        "The monthly invoice import of the affiliate module now takes Excel files as well as CSV.",
+        "Amounts in an Excel file are imported exactly as Excel shows them, rounded to the same decimals.",
+      ],
+      tr: [
+        "Affiliate modülündeki aylık fatura içe aktarma artık CSV'nin yanında Excel dosyası da alıyor.",
+        "Excel dosyasındaki tutarlar, Excel'de göründüğü gibi, aynı ondalığa yuvarlanmış olarak içe aktarılır.",
+      ],
+      de: [
+        "Der monatliche Rechnungsimport im Affiliate-Modul nimmt jetzt neben CSV auch Excel-Dateien.",
+        "Beträge aus einer Excel-Datei werden genau so importiert, wie Excel sie anzeigt, auf dieselben Nachkommastellen gerundet.",
+      ],
+    },
+  },
+  {
+    version: '0.840.0-beta',
+    date: '2026-12-30',
+    time: '03:48',
+    commit: 'e9e99ff',
+    highlights: {
+      en: [
+        "Bulk invitations: you can now upload your list as an Excel or CSV file, or paste cells straight from a spreadsheet. The columns may be in any order.",
+      ],
+      tr: [
+        "Toplu davet: Listeni artık Excel veya CSV dosyası olarak yükleyebilir ya da hücreleri doğrudan tablodan yapıştırabilirsin. Sütunların sırası önemli değil.",
+      ],
+      de: [
+        "Sammeleinladungen: Du kannst deine Liste jetzt als Excel- oder CSV-Datei hochladen oder Zellen direkt aus einer Tabelle einfügen. Die Reihenfolge der Spalten ist egal.",
+      ],
+    },
+  },
+  {
+    version: '0.839.9-beta',
+    date: '2026-12-30',
+    time: '03:38',
+    commit: 'e2b8f9f',
+    highlights: {
+      en: [
+        "The CSV export of invitations now contains every matching invitation, not only the newest 2000.",
+      ],
+      tr: [
+        "Davetlerin CSV dosyasında artık yalnız en yeni 2000 değil, filtreye uyan bütün davetler var.",
+      ],
+      de: [
+        "Der CSV-Export der Einladungen enthält jetzt alle passenden Einladungen, nicht nur die neuesten 2000.",
+      ],
+    },
+  },
+  {
+    version: '0.839.8-beta',
+    date: '2026-12-30',
+    time: '03:38',
+    commit: 'e2b8f9f',
+    highlights: {
+      en: [
+        "Buttons that delete something now ask first and say what will be lost: for example a source, a CV, your own template text, a saved view or a calendar link.",
+      ],
+      tr: [
+        "Bir şeyi silen düğmeler artık önce soruyor ve neyin kaybolacağını söylüyor: örneğin kaynak, CV, kendi şablon metnin, kayıtlı görünüm ya da takvim bağlantısı.",
+      ],
+      de: [
+        "Schaltflächen, die etwas löschen, fragen jetzt vorher nach und sagen, was verloren geht: zum Beispiel eine Quelle, ein Lebenslauf, dein eigener Vorlagentext, eine gespeicherte Ansicht oder ein Kalenderlink.",
+      ],
+    },
+  },
+  {
+    version: '0.839.7-beta',
+    date: '2026-12-30',
+    time: '03:38',
+    commit: 'e2b8f9f',
+    highlights: {
+      en: [
+        "Long lists such as company inquiries, support tickets and mentorship requests now say when not everything is shown, and you can load more. The subscriber CSV export now contains all subscribers, not only the newest 1000.",
+      ],
+      tr: [
+        "Şirket talepleri, destek kayıtları ve mentorluk istekleri gibi uzun listeler artık hepsi gösterilmediğinde bunu söylüyor ve daha fazlasını yükleyebiliyorsun. Abone CSV dosyasında artık yalnız en yeni 1000 değil, bütün aboneler var.",
+      ],
+      de: [
+        "Lange Listen wie Firmenanfragen, Support-Tickets und Mentoring-Anfragen zeigen jetzt an, wenn nicht alles zu sehen ist, und du kannst mehr laden. Der CSV-Export der Abonnenten enthält jetzt alle, nicht nur die neuesten 1000.",
+      ],
+    },
+  },
+  {
+    version: '0.839.6-beta',
+    date: '2026-12-30',
+    time: '03:38',
+    commit: 'e2b8f9f',
+    highlights: {
+      en: [
+        "When you check an affiliate import, you now see per partner how much commission the file contains, paid and still owed. Compare it with your previous system before you import.",
+      ],
+      tr: [
+        "Affiliate içe aktarmasını kontrol ederken artık partner başına dosyadaki komisyonu görüyorsun: ödenmiş ve ödenecek. İçe aktarmadan önce önceki sisteminle karşılaştır.",
+      ],
+      de: [
+        "Beim Prüfen eines Affiliate-Imports siehst du jetzt je Partner, wie viel Provision die Datei enthält, bezahlt und noch offen. Vergleiche sie vor dem Import mit deinem bisherigen System.",
+      ],
+    },
+  },
+  {
+    version: '0.839.5-beta',
+    date: '2026-12-30',
+    time: '03:38',
+    commit: 'e2b8f9f',
+    highlights: {
+      en: [
+        "If a part of an admin page cannot be loaded, it now says so and offers a retry instead of disappearing. This includes the queue of waiting mentorship requests.",
+      ],
+      tr: [
+        "Bir yönetim sayfasının bir bölümü yüklenemezse artık kaybolmuyor; bunu söylüyor ve yeniden denemeyi sunuyor. Bekleyen mentorluk istekleri de buna dahil.",
+      ],
+      de: [
+        "Wenn ein Teil einer Verwaltungsseite nicht geladen werden kann, verschwindet er nicht mehr, sondern sagt es und bietet einen neuen Versuch an. Das gilt auch für wartende Mentoring-Anfragen.",
+      ],
+    },
+  },
+  {
+    version: '0.839.3-beta',
+    date: '2026-12-30',
+    time: '03:35',
+    commit: '152aad2',
+    highlights: {
+      en: [
+        "Turning off an optional consent now also deletes what was collected or generated under it: your recorded page visits, or the AI texts about you.",
+      ],
+      tr: [
+        "İsteğe bağlı bir onayı kapatmak artık o onayla toplanan veya üretilen veriyi de siliyor: kaydedilen sayfa ziyaretlerin ya da hakkında üretilen AI metinleri.",
+      ],
+      de: [
+        "Wenn du eine optionale Einwilligung ausschaltest, wird jetzt auch gelöscht, was damit erfasst oder erzeugt wurde: deine aufgezeichneten Seitenbesuche oder die KI-Texte über dich.",
+      ],
+    },
+  },
+  {
+    version: '0.839.2-beta',
+    date: '2026-12-30',
+    time: '03:25',
+    commit: '6b697ab',
+    highlights: {
+      en: [
+        "CSV downloads now open in proper columns in a German or Turkish Excel, and decimal numbers stay numbers. If you use the app in English, nothing changes.",
+      ],
+      tr: [
+        "CSV dosyaları Türkçe ve Almanca Excel'de artık tek sütunda değil, düzgün sütunlarla açılır; ondalıklı sayılar da tarihe dönüşmez.",
+      ],
+      de: [
+        "CSV-Dateien öffnen sich in einem deutschen oder türkischen Excel jetzt mit richtigen Spalten statt in einer einzigen, und Dezimalzahlen bleiben Zahlen.",
+      ],
+    },
+  },
+  {
+    version: '0.839.1-beta',
+    date: '2026-12-30',
+    time: '03:21',
+    commit: '643cbce',
+    highlights: {
+      en: [
+        "Deleting or anonymising a person now also removes their open invitations, survey and meeting guest entries, scheduled report deliveries, form answers, devices and calendar link.",
+        "A person anonymised in the app is no longer brought back by the next scheduled people import that uses a personnel number.",
+      ],
+      tr: [
+        "Bir kişi silindiğinde veya anonimleştirildiğinde açık davetleri, anket ve toplantı misafiri kayıtları, zamanlanmış rapor gönderimleri, form yanıtları, cihazları ve takvim bağlantısı da artık kaldırılıyor.",
+        "Uygulamada anonimleştirilen bir kişi, personel numarası kullanan bir sonraki zamanlanmış kişi aktarımıyla artık geri gelmiyor.",
+      ],
+      de: [
+        "Beim Löschen oder Anonymisieren einer Person werden jetzt auch offene Einladungen, Einträge als Umfrage- oder Meeting-Gast, geplante Berichte, Formularantworten, Geräte und der Kalenderlink entfernt.",
+        "Eine anonymisierte Person kommt durch den nächsten geplanten Personenimport mit Personalnummer nicht mehr zurück.",
+      ],
+    },
+  },
+  {
+    version: '0.839.0-beta',
+    date: '2026-12-30',
+    time: '03:05',
+    commit: '0fa290d',
+    highlights: {
+      en: [
+        "You can now merge two records that you know are the same even when the duplicates list did not find them: pick both yourself and compare them. A candidate's page and the company list lead there too.",
+      ],
+      tr: [
+        "Yinelenenler listesinin bulamadığı ama aynı olduğunu bildiğin iki kaydı artık birleştirebilirsin: ikisini kendin seçip karşılaştırırsın. Aday sayfasından ve şirket listesinden de oraya geçebilirsin.",
+      ],
+      de: [
+        "Zwei Einträge, von denen du weißt, dass sie gleich sind, kannst du jetzt auch zusammenführen, wenn die Duplikatliste sie nicht gefunden hat: Wähle beide selbst und vergleiche sie. Auch die Kandidatenseite und die Unternehmensliste führen dorthin.",
+      ],
+    },
+  },
+  {
+    version: '0.838.1-beta',
+    date: '2026-12-30',
+    time: '02:12',
+    commit: '1915135',
+    highlights: {
+      en: [
+        "The feature list and the developer page now start with an overview that takes you straight to a section, and the API table can be read on a phone.",
+      ],
+      tr: [
+        "Özellik listesi ve geliştirici sayfası artık doğrudan ilgili bölüme götüren bir özetle başlıyor; API tablosu telefonda da okunuyor.",
+      ],
+      de: [
+        "Die Funktionsübersicht und die Entwicklerseite beginnen jetzt mit einer Übersicht, die direkt zum Abschnitt führt, und die API-Tabelle ist auch auf dem Handy lesbar.",
+      ],
+    },
+  },
+  {
+    version: '0.838.0-beta',
+    date: '2026-12-30',
+    time: '02:12',
+    commit: '1915135',
+    highlights: {
+      en: [
+        "Companies can upload their logo as a file. It appears on their public page and on their open roles.",
+      ],
+      tr: [
+        "Şirketler logolarını dosya olarak yükleyebiliyor. Logo, herkese açık sayfalarında ve açık pozisyonlarında görünüyor.",
+      ],
+      de: [
+        "Unternehmen können ihr Logo als Datei hochladen. Es erscheint auf ihrer öffentlichen Seite und bei ihren offenen Stellen.",
+      ],
+    },
+  },
+  {
+    version: '0.837.4-beta',
+    date: '2026-12-30',
+    time: '02:09',
+    commit: '077e608',
+    highlights: {
+      en: [
+        "An enquiry from a company that is already on file no longer turns into a second one unnoticed: you see the existing entry first and decide.",
+      ],
+      tr: [
+        "Zaten kayıtlı bir şirketten gelen talep artık fark edilmeden ikinci bir şirkete dönüşmez: önce mevcut kaydı görürsün, kararı sen verirsin.",
+      ],
+      de: [
+        "Aus der Anfrage eines schon erfassten Unternehmens wird nicht mehr unbemerkt ein zweites: Du siehst zuerst den bestehenden Eintrag und entscheidest.",
+      ],
+    },
+  },
+  {
+    version: '0.837.3-beta',
+    date: '2026-12-30',
+    time: '01:42',
+    commit: 'fe5adf5',
+    highlights: {
+      en: [
+        "The marketing CRM no longer shows roster feeds, which import mentors and mentees. Nothing changes in the internship CRM.",
+      ],
+      tr: [
+        "Mentor ve mentee aktaran kişi listesi beslemeleri artık marketingCRM'de görünmüyor. InternCRM'de hiçbir şey değişmedi.",
+      ],
+      de: [
+        "Das Marketing-CRM zeigt keine Personen-Feeds mehr, die Mentoren und Mentees importieren. Im Praktikums-CRM ändert sich nichts.",
+      ],
+    },
+  },
+  {
+    version: '0.837.2-beta',
+    date: '2026-12-30',
+    time: '01:42',
+    commit: 'fe5adf5',
+    highlights: {
+      en: [
+        "Double-clicking no longer creates two API keys, webhooks, saved views or days away. The button shows that it is working until the first request is done.",
+      ],
+      tr: [
+        "Çift tıklamak artık iki API anahtarı, webhook, kayıtlı görünüm ya da izin günü oluşturmuyor. İlk istek bitene kadar düğme çalıştığını gösteriyor.",
+      ],
+      de: [
+        "Ein Doppelklick erstellt nicht mehr zwei API-Schlüssel, Webhooks, gespeicherte Ansichten oder Abwesenheiten. Die Schaltfläche zeigt, dass sie arbeitet, bis die erste Anfrage fertig ist.",
+      ],
+    },
+  },
+  {
+    version: '0.837.1-beta',
+    date: '2026-12-30',
+    time: '01:42',
+    commit: 'fe5adf5',
+    highlights: {
+      en: [
+        "The affiliate module has one import now: the workbook under Import, for a first takeover as well as later deliveries. The older screen with three CSV files is gone; everything it imported stays.",
+      ],
+      tr: [
+        "Affiliate modülünde artık tek bir içe aktarma var: hem ilk devir hem sonraki teslimatlar için İçe aktar ekranındaki çalışma kitabı. Üç CSV dosyalı eski ekran kaldırıldı; onunla aktarılan her şey duruyor.",
+      ],
+      de: [
+        "Das Affiliate-Modul hat jetzt einen einzigen Import: die Arbeitsmappe unter Import, für die erste Übernahme und jede spätere Lieferung. Die ältere Ansicht mit drei CSV-Dateien ist weg; alles, was damit importiert wurde, bleibt.",
+      ],
+    },
+  },
+  {
+    version: '0.837.0-beta',
+    date: '2026-12-30',
+    time: '01:36',
+    commit: '8ea5d1c',
+    highlights: {
+      en: [
+        "“Download my data” on the account page now gives you the messages you sent, goals, reports, applications, offers, notes and consents as well, with a list of your uploaded files.",
+      ],
+      tr: [
+        "Hesap sayfasındaki “Verilerimi indir” artık gönderdiğin mesajları, hedefleri, raporları, başvuruları, teklifleri, notları ve onayları da içeriyor; yüklediğin dosyalar liste hâlinde yer alıyor.",
+      ],
+      de: [
+        "„Meine Daten herunterladen“ auf der Kontoseite enthält jetzt auch deine gesendeten Nachrichten, Ziele, Berichte, Bewerbungen, Angebote, Notizen und Einwilligungen sowie eine Liste deiner hochgeladenen Dateien.",
+      ],
+    },
+  },
+  {
+    version: '0.836.1-beta',
+    date: '2026-12-30',
+    time: '01:28',
+    commit: 'cc69743',
+    highlights: {
+      en: [
+        "A very long name, city, meeting title or job position is now stopped in the form instead of ending in a server error.",
+        "E-mail replies with an unusually long message ID now reach the conversation.",
+      ],
+      tr: [
+        "Çok uzun bir ad, şehir, toplantı başlığı veya pozisyon artık sunucu hatasına yol açmak yerine formda sınırlanıyor.",
+        "Alışılmadık derecede uzun ileti kimliği olan e-posta yanıtları artık sohbete ulaşıyor.",
+      ],
+      de: [
+        "Sehr lange Namen, Orte, Besprechungstitel oder Positionen werden jetzt im Formular begrenzt, statt mit einem Serverfehler zu enden.",
+        "E-Mail-Antworten mit ungewöhnlich langer Nachrichten-ID kommen jetzt in der Unterhaltung an.",
+      ],
+    },
+  },
+  {
+    version: '0.836.0-beta',
+    date: '2026-12-30',
+    time: '01:24',
+    commit: 'ec47c4d',
+    highlights: {
+      en: [
+        "When you add a company that looks like one you already have, you now see the existing entry first and decide whether to add it anyway.",
+      ],
+      tr: [
+        "Zaten kayıtlı bir şirkete benzeyen bir şirket eklerken artık önce mevcut kaydı görürsün; yine de eklemek isteyip istemediğine sen karar verirsin.",
+      ],
+      de: [
+        "Wenn du ein Unternehmen anlegst, das einem vorhandenen ähnelt, siehst du jetzt zuerst den bestehenden Eintrag und entscheidest, ob du es trotzdem anlegst.",
+      ],
+    },
+  },
+  {
+    version: '0.835.0-beta',
+    date: '2026-12-30',
+    time: '01:21',
+    commit: '5fd243d',
+    highlights: {
+      en: [
+        "Marking a deal as lost now closes the record: it no longer counts as open or asks for a next step. It stays in the Lost column, where you can move it back or win the customer back.",
+      ],
+      tr: [
+        "Kaybedildi olarak işaretlenen kayıt artık kapanır: açık kayıtlarda sayılmaz, sonraki adım istemez. Kaybedildi sütununda kalır; oradan geri alabilir ya da müşteriyi geri kazanabilirsin.",
+      ],
+      de: [
+        "Ein als verloren markierter Deal schließt jetzt den Datensatz: Er zählt nicht mehr als offen und verlangt keinen nächsten Schritt. Er bleibt in der Spalte „Verloren“, von wo aus du ihn zurückholen oder den Kunden zurückgewinnen kannst.",
+      ],
+    },
+  },
+  {
+    version: '0.834.5-beta',
+    date: '2026-12-30',
+    time: '01:13',
+    commit: '8a864ce',
+    highlights: {
+      en: [
+        "Customer payments and partner payouts can now be exported as CSV from their own screens.",
+      ],
+      tr: [
+        "Müşteri ödemeleri ve partner ödemeleri artık kendi ekranlarından CSV olarak indirilebiliyor.",
+      ],
+      de: [
+        "Kundenzahlungen und Partnerauszahlungen lassen sich jetzt direkt auf ihren Seiten als CSV exportieren.",
+      ],
+    },
+  },
+  {
+    version: '0.834.4-beta',
+    date: '2026-12-30',
+    time: '01:10',
+    commit: '13a20ee',
+    highlights: {
+      en: [
+        "The trust page now lists every outside service that can receive data and describes hosting, backups and the separation of organizations as they are today.",
+      ],
+      tr: [
+        "Güven sayfası artık veri alabilecek bütün dış hizmetleri listeliyor; barındırma, yedekler ve kurumların birbirinden ayrılması bugünkü hâliyle anlatılıyor.",
+      ],
+      de: [
+        "Die Trust-Seite nennt jetzt jeden externen Dienst, der Daten erhalten kann, und beschreibt Hosting, Backups und die Trennung der Organisationen auf aktuellem Stand.",
+      ],
+    },
+  },
+  {
+    version: '0.834.3-beta',
+    date: '2026-12-30',
+    time: '00:51',
+    commit: '525fcfa',
+    highlights: {
+      en: [
+        "Lists: after you handle the last entry on the last page, you land on the page before it instead of an empty list.",
+      ],
+      tr: [
+        "Listeler: Son sayfadaki son kaydı işlediğinde artık boş liste yerine bir önceki sayfaya dönüyorsun.",
+      ],
+      de: [
+        "Listen: Wenn du den letzten Eintrag der letzten Seite erledigst, landest du auf der Seite davor statt in einer leeren Liste.",
+      ],
+    },
+  },
+  {
+    version: '0.834.2-beta',
+    date: '2026-12-30',
+    time: '00:51',
+    commit: '525fcfa',
+    highlights: {
+      en: [
+        "Activity, audit trail, relationship health, placements, company inquiries and mentor applications now remember your filters when you go back or reload.",
+      ],
+      tr: [
+        "Aktivite, denetim kaydı, ilişki sağlığı, yerleştirmeler, şirket talepleri ve mentor başvuruları, geri döndüğünde ya da sayfayı yenilediğinde filtrelerini hatırlıyor.",
+      ],
+      de: [
+        "Aktivität, Prüfprotokoll, Beziehungsstatus, Vermittlungen, Unternehmensanfragen und Mentorbewerbungen merken sich deine Filter, wenn du zurückgehst oder neu lädst.",
+      ],
+    },
+  },
+  {
+    version: '0.834.0-beta',
+    date: '2026-12-30',
+    time: '00:38',
+    commit: '0e36377',
+    highlights: {
+      en: [
+        "You can import an Excel file directly: the columns are recognized in English, German and Turkish, and you can correct the match before importing.",
+      ],
+      tr: [
+        "Excel dosyasını doğrudan içe aktarabilirsin: sütunlar Türkçe, Almanca ve İngilizce tanınır, eşlemeyi içe aktarmadan önce düzeltebilirsin.",
+      ],
+      de: [
+        "Du kannst eine Excel-Datei direkt importieren: Die Spalten werden auf Deutsch, Türkisch und Englisch erkannt, und du kannst die Zuordnung vor dem Import korrigieren.",
+      ],
+    },
+  },
+  {
+    version: '0.833.0-beta',
+    date: '2026-12-30',
+    time: '00:38',
+    commit: '0e36377',
+    highlights: {
+      en: [
+        "You can export the company list to Excel, with the filters you have set. In marketingCRM you can correct the file and import it again.",
+      ],
+      tr: [
+        "Şirket listesini, seçtiğin filtrelerle Excel'e aktarabilirsin. marketingCRM'de dosyayı düzeltip yeniden içe aktarabilirsin.",
+      ],
+      de: [
+        "Du kannst die Unternehmensliste mit deinen Filtern nach Excel exportieren. In marketingCRM kannst du die Datei korrigieren und wieder importieren.",
+      ],
+    },
+  },
+  {
+    version: '0.832.0-beta',
+    date: '2026-12-30',
+    time: '00:35',
+    commit: '73ec37d',
+    highlights: {
+      en: [
+        "Companies see new applications on their first screen, and each open role shows how many people have applied.",
+        "The cookie notice no longer covers the buttons of an open window.",
+      ],
+      tr: [
+        "Şirketler yeni başvuruları açılış ekranında görüyor; her iş talebinde kaç kişinin başvurduğu yazıyor.",
+        "Çerez bildirimi artık açık bir pencerenin düğmelerini kapatmıyor.",
+      ],
+      de: [
+        "Unternehmen sehen neue Bewerbungen auf ihrer Startseite, und jede Stelle zeigt, wie viele Personen sich beworben haben.",
+        "Der Cookie-Hinweis verdeckt nicht mehr die Schaltflächen eines geöffneten Fensters.",
+      ],
+    },
+  },
+  {
+    version: '0.831.6-beta',
+    date: '2026-12-30',
+    time: '00:10',
+    commit: '5c1ed2d',
+    highlights: {
+      en: [
+        "Reminder and alert e-mails now always show names and positions exactly as text, even when they contain special characters.",
+      ],
+      tr: [
+        "Hatırlatma ve uyarı e-postaları, özel karakter içerse bile adları ve pozisyonları artık her zaman düz metin olarak gösterir.",
+      ],
+      de: [
+        "Erinnerungs- und Hinweis-Mails zeigen Namen und Positionen jetzt immer als reinen Text, auch wenn sie Sonderzeichen enthalten.",
+      ],
+    },
+  },
+  {
+    version: '0.831.5-beta',
+    date: '2026-12-30',
+    time: '00:10',
+    commit: '5c1ed2d',
+    highlights: {
+      en: [
+        "Reminders, automation mails, match alerts and nudges now respect the \"E-mail\" box and the quiet hours in your notification settings.",
+      ],
+      tr: [
+        "Hatırlatmalar, otomasyon mailleri, aday uyarıları ve dürtmeler artık bildirim ayarlarındaki \"E-posta\" kutusuna ve sessiz saatlere uyuyor.",
+      ],
+      de: [
+        "Erinnerungen, Automatisierungs-Mails, Kandidaten-Hinweise und Anstöße beachten jetzt das Feld „E-Mail“ und die Ruhezeiten in deinen Benachrichtigungseinstellungen.",
+      ],
+    },
+  },
+  {
+    version: '0.831.4-beta',
+    date: '2026-12-30',
+    time: '00:03',
+    commit: 'bc845f8',
+    highlights: {
+      en: [
+        "Before you apply for a job, the form tells you if your CV or your skills are missing from your profile, and a broken link now leads you back to your dashboard.",
+      ],
+      tr: [
+        "Bir ilana başvurmadan önce form, profilinde CV’nin veya yetkinliklerinin eksik olduğunu söylüyor; bozuk bir link de seni artık kendi paneline geri götürüyor.",
+      ],
+      de: [
+        "Vor einer Bewerbung sagt dir das Formular, ob in deinem Profil der Lebenslauf oder die Kompetenzen fehlen, und ein kaputter Link führt dich jetzt zurück zu deinem Bereich.",
+      ],
+    },
+  },
+  {
+    version: '0.831.3-beta',
+    date: '2026-12-30',
+    time: '00:03',
+    commit: 'bc845f8',
+    highlights: {
+      en: [
+        "When you ask for a mentor from their profile, the portal opens at the request form and remembers your choice while you complete your profile.",
+      ],
+      tr: [
+        "Bir mentoru profilinden istediğinde portal doğrudan istek formunda açılıyor ve sen profilini tamamlarken seçimin hatırlanıyor.",
+      ],
+      de: [
+        "Wenn du einen Mentor über das Profil anfragst, öffnet sich das Portal direkt beim Formular und merkt sich deine Wahl, während du dein Profil vervollständigst.",
+      ],
+    },
+  },
+  {
+    version: '0.831.2-beta',
+    date: '2026-12-29',
+    time: '23:59',
+    commit: '37cbf13',
+    highlights: {
+      en: [
+        "Affiliate programme: when a page cannot load, you can try again right there, and saving the commission plan no longer clears contract text you are still writing.",
+      ],
+      tr: [
+        "Affiliate programı: Bir sayfa yüklenemezse artık orada tekrar deneyebilirsin; komisyon planını kaydetmek de yazmakta olduğun sözleşme metnini silmiyor.",
+      ],
+      de: [
+        "Affiliate-Programm: Lädt eine Seite nicht, kannst du es direkt dort erneut versuchen, und das Speichern des Provisionsplans löscht keinen Vertragstext mehr, den du gerade schreibst.",
+      ],
+    },
+  },
+  {
+    version: '0.831.1-beta',
+    date: '2026-12-29',
+    time: '23:59',
+    commit: '37cbf13',
+    highlights: {
+      en: [
+        "Admin lists: when a search or filter finds nothing, the page now says so and lets you clear all filters with one click.",
+      ],
+      tr: [
+        "Yönetim listeleri: Arama ya da filtre sonuç vermediğinde sayfa bunu açıkça söylüyor ve tek tıkla bütün filtreleri temizlemeni sağlıyor.",
+      ],
+      de: [
+        "Verwaltungslisten: Findet eine Suche oder ein Filter nichts, sagt die Seite das jetzt klar, und du kannst alle Filter mit einem Klick zurücksetzen.",
+      ],
+    },
+  },
+  {
+    version: '0.831.0-beta',
+    date: '2026-12-29',
+    time: '23:36',
+    commit: '6979aa6',
+    highlights: {
+      en: [
+        "Opening a mentor's public profile without an account now shows how to ask for that mentor, and creating an account brings you back to where you were.",
+      ],
+      tr: [
+        "Hesabı olmayan biri mentorun herkese açık profilinden artık o mentoru isteyebiliyor; hesap açtıktan sonra kaldığı yere dönüyor.",
+      ],
+      de: [
+        "Wer ohne Konto das öffentliche Profil eines Mentors öffnet, sieht jetzt, wie man anfragt, und kommt nach der Registrierung wieder dorthin zurück.",
+      ],
+    },
+  },
+  {
+    version: '0.830.3-beta',
+    date: '2026-12-29',
+    time: '23:32',
+    commit: '388858f',
+    highlights: {
+      en: [
+        "Phone notifications about support messages now respect your quiet hours and your \"Push\" setting.",
+      ],
+      tr: [
+        "Destek mesajlarının telefon bildirimleri artık sessiz saatlerine ve \"Push\" ayarına uyuyor.",
+      ],
+      de: [
+        "Push-Nachrichten zu Support-Anfragen beachten jetzt deine Ruhezeit und deine Push-Einstellung.",
+      ],
+    },
+  },
+  {
+    version: '0.830.2-beta',
+    date: '2026-12-29',
+    time: '23:20',
+    commit: 'a1d6cc5',
+    highlights: {
+      en: [
+        "Switching \"In-app\" or \"E-mail\" off for a category now works for every notification, and e-mails about new messages respect your quiet hours.",
+      ],
+      tr: [
+        "Bir kategori için \"Uygulama içi\" ya da \"E-posta\" kanalını kapatman artık tüm bildirimlerde geçerli; yeni mesaj e-postaları da sessiz saatlerine uyuyor.",
+      ],
+      de: [
+        "Wenn du \"In der App\" oder \"E-Mail\" für eine Kategorie abschaltest, gilt das jetzt für alle Benachrichtigungen, und E-Mails zu neuen Nachrichten beachten deine Ruhezeit.",
+      ],
+    },
+  },
+  {
+    version: '0.830.1-beta',
+    date: '2026-12-29',
+    time: '23:09',
+    commit: '918f97e',
+    highlights: {
+      en: [
+        "When you open an invitation and start typing your e-mail right away, the pre-filled address no longer gets mixed into it.",
+      ],
+      tr: [
+        "Daveti açıp e-postanı hemen yazmaya başladığında, önceden doldurulan adres artık yazdığına karışmıyor.",
+      ],
+      de: [
+        "Wenn du eine Einladung öffnest und sofort deine E-Mail-Adresse eintippst, vermischt sich die vorausgefüllte Adresse nicht mehr damit.",
+      ],
+    },
+  },
+  {
+    version: '0.830.0-beta',
+    date: '2026-12-29',
+    time: '23:05',
+    commit: 'e830544',
+    highlights: {
+      en: [
+        "Settings, form, pipeline, announcement and other admin editors now ask before you leave with unsaved changes.",
+        "A click beside a dialog no longer closes it after you have typed something in it.",
+      ],
+      tr: [
+        "Ayarlar, form, süreç, duyuru ve diğer yönetim düzenleyicileri, kaydedilmemiş değişiklikle sayfadan çıkarken artık soruyor.",
+        "Açık bir pencereye bir şey yazdıysan, yanına tıklamak artık pencereyi kapatmıyor.",
+      ],
+      de: [
+        "Einstellungen, Formulare, Pipeline, Ankündigungen und andere Editoren in der Verwaltung fragen jetzt nach, bevor du sie mit ungespeicherten Änderungen verlässt.",
+        "Ein Klick neben ein Dialogfenster schließt es nicht mehr, wenn du darin schon etwas eingegeben hast.",
+      ],
+    },
+  },
+  {
+    version: '0.829.0-beta',
+    date: '2026-12-29',
+    time: '22:59',
+    commit: 'bd875c4',
+    highlights: {
+      en: [
+        "A mentor's application link now lets applicants choose their language, answers in it by e-mail, and shows people who already have an account where to sign in.",
+      ],
+      tr: [
+        "Mentorun başvuru bağlantısında artık dil seçilebiliyor, e-posta başvuranın dilinde gidiyor ve zaten hesabı olanlar giriş sayfasına yönlendiriliyor.",
+      ],
+      de: [
+        "Über den Bewerbungslink eines Mentors lässt sich jetzt die Sprache wählen, die E-Mail kommt in dieser Sprache, und wer schon ein Konto hat, findet direkt zur Anmeldung.",
+      ],
+    },
+  },
+  {
+    version: '0.828.4-beta',
+    date: '2026-12-29',
+    time: '22:48',
+    commit: '5e07a92',
+    highlights: {
+      en: [
+        "After your quiet hours you get one push per conversation instead of one per message, and none for conversations you have already read.",
+      ],
+      tr: [
+        "Sessiz saatlerin bitince mesaj başına değil, sohbet başına tek bir telefon bildirimi gelir; okuduğun sohbet için hiç gelmez.",
+      ],
+      de: [
+        "Nach deiner Ruhezeit bekommst du eine Push-Nachricht pro Unterhaltung statt eine pro Nachricht, und keine für Unterhaltungen, die du schon gelesen hast.",
+      ],
+    },
+  },
+  {
+    version: '0.828.3-beta',
+    date: '2026-12-29',
+    time: '22:47',
+    commit: 'bbee6c8',
+    highlights: {
+      en: [
+        "Partner programme lists take less room: the filters fit in one row, and the payment and payout forms open from a button. The settings tabs now look like the other sub-tabs.",
+      ],
+      tr: [
+        "Partner programı listeleri daha az yer kaplıyor: filtreler tek satırda, ödeme ve partner ödemesi formları bir düğmeyle açılıyor. Ayarlar sekmeleri de diğer alt sekmeler gibi görünüyor.",
+      ],
+      de: [
+        "Die Listen im Partnerprogramm brauchen weniger Platz: Die Filter passen in eine Zeile, und die Formulare für Zahlungen und Auszahlungen öffnen sich über eine Schaltfläche. Die Reiter der Einstellungen sehen jetzt aus wie die übrigen Unterreiter.",
+      ],
+    },
+  },
+  {
+    version: '0.828.2-beta',
+    date: '2026-12-29',
+    time: '22:44',
+    commit: 'cafe9f0',
+    highlights: {
+      en: [
+        "Signing in with SSO, a social account or an e-mailed link now also takes you to the page you opened.",
+      ],
+      tr: [
+        "SSO, sosyal hesap veya e-postadaki giriş linkiyle girince de açmak istediğin sayfaya gidiyorsun.",
+      ],
+      de: [
+        "Auch nach der Anmeldung per SSO, Social-Konto oder E-Mail-Link landest du auf der Seite, die du öffnen wolltest.",
+      ],
+    },
+  },
+  {
+    version: '0.828.1-beta',
+    date: '2026-12-29',
+    time: '22:44',
+    commit: 'cafe9f0',
+    highlights: {
+      en: [
+        "No mentees yet? You can add the first one straight from your home page or the board.",
+      ],
+      tr: [
+        "Henüz mentee’n yoksa ilkini ana sayfandan veya panodan doğrudan ekleyebilirsin.",
+      ],
+      de: [
+        "Noch keine Mentees? Den ersten fügst du direkt auf der Startseite oder im Board hinzu.",
+      ],
+    },
+  },
+  {
+    version: '0.828.0-beta',
+    date: '2026-12-29',
+    time: '22:44',
+    commit: 'cafe9f0',
+    highlights: {
+      en: [
+        "New here? \"Get started\" now takes you all the way to asking for a mentor.",
+      ],
+      tr: [
+        "Yeni başlayanlar için \"Başlayalım\" listesi artık mentor talebine kadar götürüyor.",
+      ],
+      de: [
+        "Neu hier? Die Startliste führt dich jetzt bis zur Mentoring-Anfrage.",
+      ],
+    },
+  },
+  {
+    version: '0.827.0-beta',
+    date: '2026-12-29',
+    time: '22:44',
+    commit: 'cafe9f0',
+    highlights: {
+      en: [
+        "Published employer pages are now announced to search engines in English, Turkish and German.",
+      ],
+      tr: [
+        "Yayımlanan işveren sayfaları artık arama motorlarına üç dilde bildiriliyor.",
+      ],
+      de: [
+        "Veröffentlichte Arbeitgeberseiten werden Suchmaschinen jetzt in drei Sprachen gemeldet.",
+      ],
+    },
+  },
+  {
+    version: '0.826.7-beta',
+    date: '2026-12-29',
+    time: '22:34',
+    commit: '78dbe46',
+    highlights: {
+      en: [
+        "Meeting reminders held back by your quiet hours are no longer sent once the meeting has started, was cancelled or was moved.",
+      ],
+      tr: [
+        "Sessiz saatlerin nedeniyle bekletilen toplantı hatırlatması, toplantı başladıysa, iptal edildiyse ya da taşındıysa artık gönderilmiyor.",
+      ],
+      de: [
+        "Terminerinnerungen, die wegen deiner Ruhezeit warten, werden nicht mehr verschickt, wenn der Termin schon begonnen hat, abgesagt oder verschoben wurde.",
+      ],
+    },
+  },
+  {
+    version: '0.826.6-beta',
+    date: '2026-12-29',
+    time: '22:08',
+    commit: '757390f',
+    highlights: {
+      en: [
+        "A newsletter whose sending takes longer than a few minutes no longer reaches the same person twice or shows doubled figures.",
+      ],
+      tr: [
+        "Gönderimi birkaç dakikadan uzun süren bülten artık aynı kişiye iki kez gitmiyor ve sayıları ikiye katlanmıyor.",
+      ],
+      de: [
+        "Ein Newsletter, dessen Versand länger als ein paar Minuten dauert, erreicht niemanden mehr doppelt und zeigt keine verdoppelten Zahlen.",
+      ],
+    },
+  },
+  {
+    version: '0.826.5-beta',
+    date: '2026-12-29',
+    time: '22:05',
+    commit: 'ebe8d5a',
+    highlights: {
+      en: [
+        "The unsubscribe page, the e-mail composer and the outcomes report open much faster.",
+      ],
+      tr: [
+        "Abonelikten çıkma sayfası, e-posta yazma ekranı ve sonuç raporu çok daha hızlı açılıyor.",
+      ],
+      de: [
+        "Die Abmeldeseite, das Schreiben von E-Mails und der Ergebnisbericht öffnen deutlich schneller.",
+      ],
+    },
+  },
+  {
+    version: '0.826.3-beta',
+    date: '2026-12-29',
+    time: '21:56',
+    commit: '46eb00a',
+    highlights: {
+      en: [
+        "Admin record pages and the pipeline board now say when they could not be loaded and offer a retry; a save whose connection drops no longer leaves the button spinning.",
+      ],
+      tr: [
+        "Yönetimdeki kayıt sayfaları ve süreç panosu yüklenemediğinde bunu söylüyor ve tekrar denemeyi sunuyor; bağlantısı kopan bir kayıtta düğme artık dönüp kalmıyor.",
+      ],
+      de: [
+        "Detailseiten in der Verwaltung und das Pipeline-Board sagen jetzt, wenn sie nicht geladen werden konnten, und bieten einen neuen Versuch an; bricht beim Speichern die Verbindung ab, bleibt der Button nicht mehr hängen.",
+      ],
+    },
+  },
+  {
+    version: '0.826.2-beta',
+    date: '2026-12-29',
+    time: '21:56',
+    commit: '46eb00a',
+    highlights: {
+      en: [
+        "When an admin list cannot be loaded, it now says so and offers a retry instead of looking empty.",
+        "When a change in the admin area is refused, you see why, and what you typed stays.",
+        "Deleting a webhook or revoking an API key now asks for confirmation first.",
+      ],
+      tr: [
+        "Yönetimdeki bir liste yüklenemezse artık boş görünmüyor; bunu söylüyor ve tekrar denemeni sağlıyor.",
+        "Yönetimde bir değişiklik kabul edilmezse nedenini görüyorsun ve yazdıkların kaybolmuyor.",
+        "Bir webhook'u silmek ya da bir API anahtarını iptal etmek artık önce onay istiyor.",
+      ],
+      de: [
+        "Wenn eine Liste im Adminbereich nicht geladen werden kann, sagt sie das jetzt und bietet einen neuen Versuch an, statt leer auszusehen.",
+        "Wird eine Änderung im Adminbereich abgelehnt, siehst du den Grund, und deine Eingaben bleiben erhalten.",
+        "Das Löschen eines Webhooks und das Widerrufen eines API-Schlüssels fragen jetzt vorher nach.",
+      ],
+    },
+  },
+  {
+    version: '0.826.1-beta',
+    date: '2026-12-29',
+    time: '21:53',
+    commit: '9ee71ef',
+    highlights: {
+      en: [
+        "People whose account was deactivated no longer get reminder and digest e-mails, and a follow-up reminder now waits for the person who takes the record over.",
+      ],
+      tr: [
+        "Hesabı kapatılan kişilere artık hatırlatma ve özet e-postası gitmiyor; takip hatırlatması da kaydı devralan kişiyi bekliyor.",
+      ],
+      de: [
+        "Wer ein deaktiviertes Konto hat, bekommt keine Erinnerungs- und Übersichtsmails mehr. Eine Wiedervorlage wartet jetzt auf die Person, die den Datensatz übernimmt.",
+      ],
+    },
+  },
+  {
+    version: '0.826.0-beta',
+    date: '2026-12-29',
+    time: '21:26',
+    commit: '73d7c1a',
+    highlights: {
+      en: [
+        "Employer pages and public projects show visitors how to apply or join.",
+        "From the ROI calculator you can go straight to an enquiry for the matching plan.",
+      ],
+      tr: [
+        "İşveren sayfaları ve herkese açık projeler, ziyaretçiye nasıl başvuracağını veya katılacağını gösteriyor.",
+        "Yatırım getirisi hesaplayıcısından uygun paket için doğrudan talep gönderilebiliyor.",
+      ],
+      de: [
+        "Arbeitgeberseiten und öffentliche Projekte zeigen Besuchern, wie sie sich bewerben oder mitmachen.",
+        "Vom ROI-Rechner geht es direkt zur Anfrage für den passenden Plan.",
+      ],
+    },
+  },
+  {
+    version: '0.825.2-beta',
+    date: '2026-12-29',
+    time: '21:07',
+    commit: 'a586bc4',
+    highlights: {
+      en: [
+        "An e-mail address taken off the block list stays off after a single temporary delivery failure.",
+      ],
+      tr: [
+        "Engel listesinden çıkarılan bir e-posta adresi, tek bir geçici teslim hatasından sonra yeniden engellenmez.",
+      ],
+      de: [
+        "Eine von der Sperrliste genommene E-Mail-Adresse wird nach einem einzelnen vorübergehenden Zustellfehler nicht wieder gesperrt.",
+      ],
+    },
+  },
+  {
+    version: '0.825.0-beta',
+    date: '2026-12-29',
+    time: '20:59',
+    commit: '6955d5f',
+    highlights: {
+      en: [
+        "Open a link from an e-mail while signed out: after signing in you are on that page, not on the dashboard.",
+      ],
+      tr: [
+        "E-postadaki bir bağlantıyı oturum kapalıyken açarsan, giriş yaptıktan sonra panoya değil o sayfaya gidersin.",
+      ],
+      de: [
+        "Öffnest du einen Link aus einer E-Mail, ohne angemeldet zu sein, landest du nach der Anmeldung auf dieser Seite statt auf der Übersicht.",
+      ],
+    },
+  },
+  {
+    version: '0.824.4-beta',
+    date: '2026-12-29',
+    time: '20:57',
+    commit: 'b0ccd7b',
+    highlights: {
+      en: [
+        "After you sign out, the browser no longer shows notifications of your account. They return when you sign in there again.",
+        "Several notifications in a row now stay visible side by side instead of replacing each other.",
+      ],
+      tr: [
+        "Çıkış yaptıktan sonra tarayıcı artık hesabının bildirimlerini göstermez. Orada yeniden giriş yapınca geri gelir.",
+        "Art arda gelen bildirimler artık birbirinin yerine geçmez, ayrı ayrı görünür.",
+      ],
+      de: [
+        "Nach dem Abmelden zeigt der Browser keine Benachrichtigungen deines Kontos mehr. Meldest du dich dort wieder an, sind sie zurück.",
+        "Mehrere Benachrichtigungen hintereinander bleiben jetzt nebeneinander sichtbar, statt sich zu ersetzen.",
+      ],
+    },
+  },
+  {
+    version: '0.824.3-beta',
+    date: '2026-12-29',
+    time: '20:28',
+    commit: 'e9c79e0',
+    highlights: {
+      en: [
+        "Pages open faster for sales reps, partners, mentors and admins, because each page now loads only the texts it shows.",
+      ],
+      tr: [
+        "Satış temsilcileri, partnerler, mentorlar ve yöneticiler için sayfalar daha hızlı açılıyor, çünkü her sayfa artık yalnızca gösterdiği metinleri yüklüyor.",
+      ],
+      de: [
+        "Seiten öffnen sich für Vertrieb, Partner, Mentoren und Admins schneller, weil jede Seite jetzt nur die Texte lädt, die sie zeigt.",
+      ],
+    },
+  },
+  {
+    version: '0.824.2-beta',
+    date: '2026-12-29',
+    time: '20:22',
+    commit: '5d9c73e',
+    highlights: {
+      en: [
+        "Someone who answered and later went quiet again is asked once more whether they are still interested.",
+      ],
+      tr: [
+        "Yanıt verip sonra yeniden sessizleşen kişiye hâlâ ilgilenip ilgilenmediği yeniden sorulur.",
+      ],
+      de: [
+        "Wer geantwortet hat und später wieder still wird, wird erneut gefragt, ob noch Interesse besteht.",
+      ],
+    },
+  },
+  {
+    version: '0.824.1-beta',
+    date: '2026-12-29',
+    time: '20:09',
+    commit: '4c44160',
+    highlights: {
+      en: [
+        "Meeting and project e-mails respect your quiet hours and notification settings, and are sent again if a delivery fails.",
+        "If a meeting is moved back and then to the same time again, everyone is told again.",
+      ],
+      tr: [
+        "Toplantı ve proje e-postaları sessiz saatlerine ve bildirim ayarlarına uyar; gönderim başarısız olursa yeniden denenir.",
+        "Bir toplantı geri alınıp aynı saate yeniden taşınırsa herkese yeniden haber verilir.",
+      ],
+      de: [
+        "E-Mails zu Meetings und Projekten beachten deine Ruhezeiten und Benachrichtigungseinstellungen und werden nach einem Zustellfehler erneut gesendet.",
+        "Wird ein Meeting zurück und dann wieder auf dieselbe Uhrzeit verschoben, werden alle erneut informiert.",
+      ],
+    },
+  },
+  {
+    version: '0.824.0-beta',
+    date: '2026-12-29',
+    time: '19:48',
+    commit: 'ee2f262',
+    highlights: {
+      en: [
+        "The live demo opens with a choice of role and signs you in with one click.",
+        "From the demo, one click leads to starting with your own data.",
+      ],
+      tr: [
+        "Canlı demo rol seçimiyle açılıyor ve tek tıkla giriş yapılıyor.",
+        "Demodan tek tıkla kendi verinizle başlamaya geçilebiliyor.",
+      ],
+      de: [
+        "Die Live-Demo öffnet mit der Wahl der Rolle und meldet mit einem Klick an.",
+        "Aus der Demo führt ein Klick zum Start mit eigenen Daten.",
+      ],
+    },
+  },
+  {
+    version: '0.823.0-beta',
+    date: '2026-12-29',
+    time: '19:44',
+    commit: 'c9ed380',
+    highlights: {
+      en: [
+        "A person's record in the admin area now has links to its sections, so you no longer scroll through the whole page.",
+        "In the marketing product, a lead's record shows only fields that product uses.",
+        "On a phone, admin lists such as offers, placements, skills and relation health show every value without sideways scrolling.",
+      ],
+      tr: [
+        "Yönetim tarafında bir kişinin kaydında artık bölümlere giden bağlantılar var, bütün sayfayı kaydırman gerekmiyor.",
+        "Pazarlama ürününde müşteri adayı kaydı yalnızca o üründe kullanılan alanları gösteriyor.",
+        "Teklifler, yerleştirmeler, beceriler ve ilişki sağlığı gibi yönetim listeleri telefonda yana kaydırmadan bütün değerleri gösteriyor.",
+      ],
+      de: [
+        "Der Datensatz einer Person im Adminbereich hat jetzt Links zu seinen Abschnitten, du musst nicht mehr durch die ganze Seite scrollen.",
+        "Im Marketing-Produkt zeigt der Datensatz eines Leads nur noch Felder, die dieses Produkt nutzt.",
+        "Auf dem Smartphone zeigen Adminlisten wie Angebote, Vermittlungen, Fähigkeiten und Beziehungsgesundheit alle Werte ohne seitliches Scrollen.",
+      ],
+    },
+  },
+  {
+    version: '0.822.4-beta',
+    date: '2026-12-29',
+    time: '19:38',
+    commit: '53239c9',
+    highlights: {
+      en: [
+        "The mentee list, the candidate list and the affiliate pages load less data.",
+      ],
+      tr: [
+        "Mentee listesi, aday listesi ve affiliate sayfaları daha az veri yüklüyor.",
+      ],
+      de: [
+        "Die Mentee-Liste, die Kandidatenliste und die Affiliate-Seiten laden weniger Daten.",
+      ],
+    },
+  },
+  {
+    version: '0.822.3-beta',
+    date: '2026-12-29',
+    time: '19:37',
+    commit: '8b85417',
+    highlights: {
+      en: [
+        "The guides of the partner programme now cover the newest screens: overdue commissions, customer search, CSV downloads and payout notices.",
+      ],
+      tr: [
+        "Partner programının kılavuzları en yeni ekranları da anlatıyor: vadesi geçen komisyonlar, müşteri araması, CSV indirme ve ödeme bildirimleri.",
+      ],
+      de: [
+        "Die Leitfäden des Partnerprogramms beschreiben jetzt auch die neuesten Ansichten: überfällige Provisionen, Kundensuche, CSV-Dateien und Auszahlungshinweise.",
+      ],
+    },
+  },
+  {
+    version: '0.822.2-beta',
+    date: '2026-12-29',
+    time: '19:29',
+    commit: 'd0ecbb5',
+    highlights: {
+      en: [
+        "An expired password link now has a button to request a new one.",
+        "The enquiry form points at an e-mail address that is not complete.",
+        "The application page links the privacy notice and the home page.",
+      ],
+      tr: [
+        "Süresi dolmuş parola bağlantısında artık yenisini isteme düğmesi var.",
+        "Talep formu, eksik yazılmış e-posta adresini kendi alanında gösteriyor.",
+        "Başvuru sayfasında gizlilik metnine ve ana sayfaya bağlantı var.",
+      ],
+      de: [
+        "Bei einem abgelaufenen Passwort-Link gibt es jetzt eine Schaltfläche für einen neuen.",
+        "Das Anfrageformular weist direkt am Feld auf eine unvollständige E-Mail-Adresse hin.",
+        "Die Bewerbungsseite verlinkt die Datenschutzhinweise und die Startseite.",
+      ],
+    },
+  },
+  {
+    version: '0.822.0-beta',
+    date: '2026-12-29',
+    time: '19:17',
+    commit: '71f2ac8',
+    highlights: {
+      en: [
+        "When you rotate a webhook's signing secret, the old one keeps working for 24 hours in a second header, so your receiver can switch without losing events.",
+      ],
+      tr: [
+        "Bir webhook'un imza gizli anahtarını yenilediğinde eskisi ikinci bir başlıkta 24 saat daha geçerli kalır; alıcın olay kaybetmeden geçiş yapabilir.",
+      ],
+      de: [
+        "Wenn du das Signatur-Secret eines Webhooks erneuerst, gilt das alte in einem zweiten Header noch 24 Stunden weiter, sodass dein Empfänger ohne Verlust umstellen kann.",
+      ],
+    },
+  },
+  {
+    version: '0.821.20-beta',
+    date: '2026-12-29',
+    time: '19:12',
+    commit: '8a6d1c6',
+    highlights: {
+      en: [
+        "The mentor and sales guides now cover the newest features, such as inviting an outside guest to a planned meeting or correcting a logged interaction.",
+      ],
+      tr: [
+        "Mentor ve satış rehberleri artık en yeni özellikleri de anlatıyor: örneğin planlanmış toplantıya dışarıdan birini davet etmek ya da kayıtlı bir etkileşimi düzeltmek.",
+      ],
+      de: [
+        "Die Anleitungen für Mentoren und Vertrieb erklären jetzt auch die neuesten Funktionen, zum Beispiel externe Gäste zu einem geplanten Meeting einladen oder eine erfasste Interaktion korrigieren.",
+      ],
+    },
+  },
+  {
+    version: '0.821.17-beta',
+    date: '2026-12-29',
+    time: '18:52',
+    commit: '164ee56',
+    highlights: {
+      en: [
+        "Sample data for a new organization is now created in your language.",
+      ],
+      tr: [
+        "Yeni bir kurum için yüklenen örnek veriler artık senin dilinde oluşturuluyor.",
+      ],
+      de: [
+        "Beispieldaten für eine neue Organisation werden jetzt in deiner Sprache angelegt.",
+      ],
+    },
+  },
+  {
+    version: '0.821.16-beta',
+    date: '2026-12-29',
+    time: '18:52',
+    commit: '164ee56',
+    highlights: {
+      en: [
+        "Marketing CRM: automations, duplicates, analytics and settings now talk about leads and your team instead of candidates and programmes.",
+      ],
+      tr: [
+        "Pazarlama CRM: otomasyonlar, yinelenen kayıtlar, analiz ve ayarlar artık aday ve program yerine müşteri adayı ve ekipten söz ediyor.",
+      ],
+      de: [
+        "Marketing-CRM: Automationen, Duplikate, Analysen und Einstellungen sprechen jetzt von Leads und deinem Team statt von Kandidaten und Programmen.",
+      ],
+    },
+  },
+  {
+    version: '0.821.15-beta',
+    date: '2026-12-29',
+    time: '18:52',
+    commit: '164ee56',
+    highlights: {
+      en: [
+        "Emails about messages, meeting requests, applications and reminders now arrive in your language.",
+      ],
+      tr: [
+        "Mesaj, toplantı talebi, başvuru ve hatırlatma e-postaları artık senin dilinde geliyor.",
+      ],
+      de: [
+        "E-Mails zu Nachrichten, Terminanfragen, Bewerbungen und Erinnerungen kommen jetzt in deiner Sprache.",
+      ],
+    },
+  },
+  {
+    version: '0.821.14-beta',
+    date: '2026-12-29',
+    time: '18:52',
+    commit: '164ee56',
+    highlights: {
+      en: [
+        "Interview panels: the outcome card names stages and reasons in plain words.",
+      ],
+      tr: [
+        "Mülakat panelleri: sonuç kartı aşama ve nedenleri artık kod yerine sözcükle yazıyor.",
+      ],
+      de: [
+        "Interview-Panels: Die Ergebniskarte nennt Phasen und Gründe in Worten statt als Code.",
+      ],
+    },
+  },
+  {
+    version: '0.821.13-beta',
+    date: '2026-12-29',
+    time: '18:52',
+    commit: '164ee56',
+    highlights: {
+      en: [
+        "The Turkish and German screens now use one word for one thing: a stage, a plan, a cohort or an organisation has the same name on every page.",
+      ],
+      tr: [
+        "Türkçe ekranlarda artık her kavramın tek bir adı var: kurum, kohort, plan, parola ve mentor her sayfada aynı yazılıyor.",
+      ],
+      de: [
+        "In den deutschen Texten heißt jetzt überall dasselbe gleich: Phase, Plan und Wiedervorlage tragen auf jeder Seite denselben Namen.",
+      ],
+    },
+  },
+  {
+    version: '0.821.12-beta',
+    date: '2026-12-29',
+    time: '18:52',
+    commit: '164ee56',
+    highlights: {
+      en: [
+        "Turkish and German texts now address you the same way on every screen and in every e-mail.",
+      ],
+      tr: [
+        "Uygulamadaki Türkçe metinler artık her ekranda ve e-postada aynı şekilde hitap ediyor: \"sen\" ile \"siz\" karışmıyor.",
+      ],
+      de: [
+        "Die deutschen Texte sprechen dich jetzt auf jedem Bildschirm und in jeder E-Mail gleich an: kein Wechsel mehr zwischen \"du\" und \"Sie\".",
+      ],
+    },
+  },
+  {
+    version: '0.821.11-beta',
+    date: '2026-12-29',
+    time: '18:52',
+    commit: '164ee56',
+    highlights: {
+      en: [
+        "Percentages and ratings follow the notation of your language everywhere, charts included.",
+      ],
+      tr: [
+        "Yüzdeler ve puanlar artık her ekranda Türkçe yazımla görünüyor: %45 ve 3,5/5.",
+      ],
+      de: [
+        "Prozentwerte und Bewertungen stehen jetzt überall in deutscher Schreibweise: 45 % und 3,5/5.",
+      ],
+    },
+  },
+  {
+    version: '0.821.10-beta',
+    date: '2026-12-29',
+    time: '18:52',
+    commit: '164ee56',
+    highlights: {
+      en: [
+        "When you import accounts, the note on each row now says in your language what is wrong and how to fix it.",
+      ],
+      tr: [
+        "Hesapları içe aktarırken her satırın notu, neyin yanlış olduğunu ve nasıl düzeltileceğini artık senin dilinde söylüyor.",
+      ],
+      de: [
+        "Beim Import von Konten steht der Hinweis zu jeder Zeile jetzt in deiner Sprache: was nicht stimmt und wie du es behebst.",
+      ],
+    },
+  },
+  {
+    version: '0.821.9-beta',
+    date: '2026-12-29',
+    time: '18:52',
+    commit: '164ee56',
+    highlights: {
+      en: [
+        "A search without a hit no longer looks like an empty system, and empty lists tell you what to do next.",
+      ],
+      tr: [
+        "Sonuçsuz bir arama artık sistem boşmuş gibi görünmüyor; boş listeler de sıradaki adımı söylüyor.",
+      ],
+      de: [
+        "Eine Suche ohne Treffer sieht nicht mehr wie ein leeres System aus, und leere Listen nennen den nächsten Schritt.",
+      ],
+    },
+  },
+  {
+    version: '0.821.8-beta',
+    date: '2026-12-29',
+    time: '18:52',
+    commit: '164ee56',
+    highlights: {
+      en: [
+        "When an administration screen cannot do something, it now says why in your language.",
+      ],
+      tr: [
+        "Yönetim ekranlarında bir işlem yapılamadığında nedeni artık kendi dilinde yazıyor.",
+      ],
+      de: [
+        "Wenn auf einer Verwaltungsseite etwas nicht möglich ist, steht der Grund jetzt in deiner Sprache da.",
+      ],
+    },
+  },
+  {
+    version: '0.821.7-beta',
+    date: '2026-12-29',
+    time: '18:35',
+    commit: '1e64846',
+    highlights: {
+      en: [
+        "After saving something or following a link, the page no longer occasionally stays on the old content until you reload.",
+      ],
+      tr: [
+        "Bir şey kaydettikten ya da bir bağlantıya tıkladıktan sonra ekran artık bazen eski içerikte takılı kalmıyor; sayfayı yenilemen gerekmiyor.",
+      ],
+      de: [
+        "Nach dem Speichern oder einem Klick auf einen Link bleibt die Seite nicht mehr gelegentlich beim alten Inhalt stehen, bis du neu lädst.",
+      ],
+    },
+  },
+  {
+    version: '0.821.5-beta',
+    date: '2026-12-29',
+    time: '18:22',
+    commit: '5a4f706',
+    highlights: {
+      en: [
+        "Enquiries and applications sent from a device with a wrong clock now always arrive.",
+      ],
+      tr: [
+        "Saati yanlış bir cihazdan gönderilen talep ve başvurular artık her zaman ulaşıyor.",
+      ],
+      de: [
+        "Anfragen und Bewerbungen von einem Gerät mit falscher Uhrzeit kommen jetzt immer an.",
+      ],
+    },
+  },
+  {
+    version: '0.821.2-beta',
+    date: '2026-12-29',
+    time: '17:54',
+    commit: '650f68a',
+    highlights: {
+      en: [
+        "Clicking a field's label now always puts the cursor in that field, also where a page has two fields with the same name.",
+      ],
+      tr: [
+        "Bir alanın adına tıklayınca imleç artık her zaman o alana gidiyor; aynı adlı iki alanın olduğu sayfalarda da.",
+      ],
+      de: [
+        "Ein Klick auf die Beschriftung setzt den Cursor jetzt immer in das zugehörige Feld, auch wenn eine Seite zwei gleichnamige Felder hat.",
+      ],
+    },
+  },
+  {
+    version: '0.821.1-beta',
+    date: '2026-12-29',
+    time: '17:54',
+    commit: '650f68a',
+    highlights: {
+      en: [
+        "The \"Get started\" list on the dashboard shows only what is left to do; completed steps are one click away.",
+        "The source list now comes first on its page, and names line up in the user list.",
+      ],
+      tr: [
+        "Paneldeki “Başlayalım” listesi yalnızca kalan adımları gösteriyor; tamamlananlar tek tıkla açılıyor.",
+        "Kaynaklar sayfasında artık önce liste geliyor, kullanıcı listesinde isimler aynı hizada.",
+      ],
+      de: [
+        "Die Liste „Loslegen“ auf der Startseite zeigt nur noch offene Schritte; erledigte lassen sich mit einem Klick einblenden.",
+        "Auf der Seite der Quellen steht die Liste jetzt zuerst, und in der Benutzerliste sind die Namen bündig.",
+      ],
+    },
+  },
+  {
+    version: '0.821.0-beta',
+    date: '2026-12-29',
+    time: '17:48',
+    commit: '1383e67',
+    highlights: {
+      en: [
+        "Open a lead from the list and step to the next one, or return to the list with your filters in place.",
+      ],
+      tr: [
+        "Listeden açtığın lead'den bir sonrakine geçebilir, filtrelerin bozulmadan listeye dönebilirsin.",
+      ],
+      de: [
+        "Öffnest du einen Lead aus der Liste, kommst du direkt zum nächsten oder mit deinen Filtern zurück zur Liste.",
+      ],
+    },
+  },
+  {
+    version: '0.820.0-beta',
+    date: '2026-12-29',
+    time: '17:48',
+    commit: '1383e67',
+    highlights: {
+      en: [
+        "On a lead you can correct or delete an interaction you logged.",
+        "The sales dashboard points out open deals whose expected close date has passed.",
+      ],
+      tr: [
+        "Lead sayfasında kaydettiğin bir etkileşimi düzeltebilir veya silebilirsin.",
+        "Satış panosu, beklenen kapanış tarihi geçmiş ama hâlâ açık olan fırsatları gösteriyor.",
+      ],
+      de: [
+        "Auf der Lead-Seite kannst du eine erfasste Interaktion korrigieren oder löschen.",
+        "Das Vertriebs-Dashboard zeigt offene Deals, deren erwarteter Abschluss schon vorbei ist.",
+      ],
+    },
+  },
+  {
+    version: '0.819.0-beta',
+    date: '2026-12-29',
+    time: '17:48',
+    commit: '1383e67',
+    highlights: {
+      en: [
+        "Search your company list by company or e-mail address, and see the open value and the last contact for each.",
+      ],
+      tr: [
+        "Firma listende firma adı veya e-posta ile arama yapabilir, her firmada açık fırsat değerini ve son teması görebilirsin.",
+      ],
+      de: [
+        "Durchsuche deine Unternehmensliste nach Unternehmen oder E-Mail-Adresse und sieh je Eintrag den offenen Wert und den letzten Kontakt.",
+      ],
+    },
+  },
+  {
+    version: '0.818.0-beta',
+    date: '2026-12-29',
+    time: '17:15',
+    commit: '1f41ea8',
+    highlights: {
+      en: [
+        "Views you save on your own list now follow you to every device.",
+      ],
+      tr: [
+        "Kendi listenizde kaydettiğiniz görünümler artık bütün cihazlarınızda.",
+      ],
+      de: [
+        "Gespeicherte Ansichten Ihrer eigenen Liste stehen jetzt auf jedem Gerät bereit.",
+      ],
+    },
+  },
+  {
+    version: '0.817.0-beta',
+    date: '2026-12-29',
+    time: '17:15',
+    commit: '1f41ea8',
+    highlights: {
+      en: [
+        "Your list of mentees can be sorted: by name, by who has waited longest for contact, or by the next step that is due. Each card shows the last contact and the next step.",
+      ],
+      tr: [
+        "Kendi listenizi artık sıralayabilirsiniz: ada göre, en uzun süredir temas edilmeyene göre veya yaklaşan sıradaki adıma göre. Her kartta son temas ve sıradaki adım görünüyor.",
+      ],
+      de: [
+        "Ihre Liste lässt sich jetzt sortieren: nach Name, nach der längsten Zeit ohne Kontakt oder nach dem nächsten fälligen Schritt. Jede Karte zeigt den letzten Kontakt und den nächsten Schritt.",
+      ],
+    },
+  },
+  {
+    version: '0.816.0-beta',
+    date: '2026-12-29',
+    time: '17:15',
+    commit: '1f41ea8',
+    highlights: {
+      en: [
+        "Open a record from a list and go back: your filters, the page and the place you scrolled to are still there. A filtered list can also be shared as a link.",
+        "Saved views now remember every filter of the list, including source, programme and verification.",
+      ],
+      tr: [
+        "Listeden bir kaydı açıp geri döndüğünüzde filtreleriniz, sayfa ve kaldığınız yer korunuyor. Filtrelenmiş liste bağlantı olarak da paylaşılabilir.",
+        "Kayıtlı görünümler artık listenin bütün filtrelerini hatırlıyor; kaynak, program ve doğrulama da buna dahil.",
+      ],
+      de: [
+        "Öffnen Sie einen Datensatz aus einer Liste und gehen zurück: Filter, Seite und Scrollposition sind noch da. Eine gefilterte Liste lässt sich auch als Link teilen.",
+        "Gespeicherte Ansichten merken sich jetzt alle Filter der Liste, auch Quelle, Programm und Verifizierung.",
+      ],
+    },
+  },
+  {
+    version: '0.815.0-beta',
+    date: '2026-12-29',
+    time: '17:15',
+    commit: '1f41ea8',
+    highlights: {
+      en: [
+        "Candidates, users and mentorships can be sorted by newest, oldest or name.",
+      ],
+      tr: [
+        "Adaylar, kullanıcılar ve eşleştirmeler en yeni, en eski ya da ada göre sıralanabiliyor.",
+      ],
+      de: [
+        "Kandidaten, Benutzer und Mentorschaften lassen sich nach neuesten, ältesten oder Namen sortieren.",
+      ],
+    },
+  },
+  {
+    version: '0.814.0-beta',
+    date: '2026-12-29',
+    time: '17:15',
+    commit: '1f41ea8',
+    highlights: {
+      en: [
+        "The lead list has saved views, and its search finds a name however you type it.",
+      ],
+      tr: [
+        "Lead listesinde görünüm kaydedebilirsiniz; arama da ismi nasıl yazarsanız yazın buluyor.",
+      ],
+      de: [
+        "Die Lead-Liste hat gespeicherte Ansichten, und die Suche findet einen Namen in jeder Schreibweise.",
+      ],
+    },
+  },
+  {
+    version: '0.813.0-beta',
+    date: '2026-12-29',
+    time: '17:15',
+    commit: '1f41ea8',
+    highlights: {
+      en: [
+        "The company list shows who looks after each account, finds the ones nobody looks after, and lets you name one owner for several at once.",
+      ],
+      tr: [
+        "Şirket listesi her hesabın sahibini gösteriyor, sahipsiz hesapları buluyor ve birden çok hesaba tek seferde sahip atamanızı sağlıyor.",
+      ],
+      de: [
+        "Die Firmenliste zeigt, wer für einen Account zuständig ist, findet Accounts ohne Zuständige und weist mehreren Accounts auf einmal eine Person zu.",
+      ],
+    },
+  },
+  {
+    version: '0.812.0-beta',
+    date: '2026-12-29',
+    time: '17:01',
+    commit: 'a188a17',
+    highlights: {
+      en: [
+        "Partners now get an e-mail when you record a payout, with the amount, the transfer date and the reference.",
+      ],
+      tr: [
+        "Bir hak ediş ödemesi kaydettiğinizde partner artık tutarı, havale tarihini ve referansı içeren bir e-posta alıyor.",
+      ],
+      de: [
+        "Partner erhalten jetzt eine E-Mail, sobald Sie eine Auszahlung erfassen, mit Betrag, Überweisungsdatum und Verwendungszweck.",
+      ],
+    },
+  },
+  {
+    version: '0.811.7-beta',
+    date: '2026-12-29',
+    time: '17:01',
+    commit: 'a188a17',
+    highlights: {
+      en: [
+        "The partner programme's customer search finds names whatever the word order or spelling of ı and ß.",
+      ],
+      tr: [
+        "Partner programındaki müşteri araması, kelime sırası ya da ı ve ß yazımı farklı olsa da adı buluyor.",
+      ],
+      de: [
+        "Die Kundensuche im Partnerprogramm findet Namen unabhängig von Wortreihenfolge und Schreibweise von ı und ß.",
+      ],
+    },
+  },
+  {
+    version: '0.811.4-beta',
+    date: '2026-12-29',
+    time: '16:56',
+    commit: 'b7a9a99',
+    highlights: {
+      en: [
+        "The \"shall we talk again?\" e-mail now arrives in the language of your account.",
+      ],
+      tr: [
+        "\"Tekrar görüşelim mi?\" e-postası artık hesabının dilinde geliyor.",
+      ],
+      de: [
+        "Die E-Mail „Wollen wir wieder sprechen?“ kommt jetzt in der Sprache deines Kontos.",
+      ],
+    },
+  },
+  {
+    version: '0.811.2-beta',
+    date: '2026-12-29',
+    time: '16:56',
+    commit: 'b7a9a99',
+    highlights: {
+      en: [
+        "E-mails read better on phones and in Outlook, and their plain-text version now always contains the links.",
+      ],
+      tr: [
+        "E-postalar telefonda ve Outlook'ta daha düzgün görünüyor; düz metin sürümünde bağlantılar artık her zaman yer alıyor.",
+      ],
+      de: [
+        "E-Mails sind auf dem Smartphone und in Outlook besser lesbar, und die Nur-Text-Version enthält jetzt immer die Links.",
+      ],
+    },
+  },
+  {
+    version: '0.811.1-beta',
+    date: '2026-12-29',
+    time: '16:56',
+    commit: 'b7a9a99',
+    highlights: {
+      en: [
+        "The Yes and No buttons in meeting e-mails, and the buttons in summaries and surveys, now display properly in Outlook.",
+      ],
+      tr: [
+        "Toplantı e-postalarındaki Evet ve Hayır düğmeleri ile özet ve anketlerdeki düğmeler artık Outlook'ta düzgün görünüyor.",
+      ],
+      de: [
+        "Die Ja- und Nein-Schaltflächen in Termin-E-Mails sowie die Schaltflächen in Zusammenfassungen und Umfragen werden in Outlook jetzt richtig angezeigt.",
+      ],
+    },
+  },
+  {
+    version: '0.811.0-beta',
+    date: '2026-12-29',
+    time: '16:54',
+    commit: 'b724762',
+    highlights: {
+      en: [
+        "Companies and sources see why their webhook was paused and can resume it themselves.",
+      ],
+      tr: [
+        "Şirketler ve kaynaklar webhook'larının neden duraklatıldığını görüyor ve kendileri devam ettirebiliyor.",
+      ],
+      de: [
+        "Unternehmen und Quellen sehen, warum ihr Webhook pausiert wurde, und können ihn selbst fortsetzen.",
+      ],
+    },
+  },
+  {
+    version: '0.810.0-beta',
+    date: '2026-12-29',
+    time: '16:54',
+    commit: 'b724762',
+    highlights: {
+      en: [
+        "The developer page explains how webhook deliveries are retried and when a subscription is switched off, and the OpenAPI document now works better with client generators.",
+      ],
+      tr: [
+        "Geliştirici sayfası webhook teslimlerinin nasıl yeniden denendiğini ve aboneliğin ne zaman kapatıldığını anlatıyor; OpenAPI belgesi de istemci üreteçleriyle daha uyumlu.",
+      ],
+      de: [
+        "Die Entwicklerseite erklärt, wie Webhook-Zustellungen wiederholt werden und wann ein Abonnement abgeschaltet wird, und das OpenAPI-Dokument eignet sich besser für Client-Generatoren.",
+      ],
+    },
+  },
+  {
+    version: '0.809.1-beta',
+    date: '2026-12-29',
+    time: '16:54',
+    commit: 'b724762',
+    highlights: {
+      en: [
+        "The integrations page now shows when webhooks are failing or were switched off, with the last error.",
+      ],
+      tr: [
+        "Entegrasyonlar sayfası artık hata veren ya da kapatılan webhook’ları son hatasıyla birlikte gösteriyor.",
+      ],
+      de: [
+        "Die Integrationsseite zeigt jetzt, wenn Webhooks fehlschlagen oder abgeschaltet wurden, samt letztem Fehler.",
+      ],
+    },
+  },
+  {
+    version: '0.809.0-beta',
+    date: '2026-12-29',
+    time: '16:54',
+    commit: 'b724762',
+    highlights: {
+      en: [
+        "Webhook subscriptions made through the API now show whether they still receive events, why they were switched off, and their last delivery attempts.",
+      ],
+      tr: [
+        "API üzerinden açılan webhook abonelikleri artık olay almaya devam edip etmediğini, neden kapatıldığını ve son teslim denemelerini gösteriyor.",
+      ],
+      de: [
+        "Über die API angelegte Webhook-Abonnements zeigen jetzt, ob sie noch Ereignisse empfangen, warum sie abgeschaltet wurden und ihre letzten Zustellversuche.",
+      ],
+    },
+  },
+  {
+    version: '0.808.1-beta',
+    date: '2026-12-29',
+    time: '16:51',
+    commit: 'e19d309',
+    highlights: {
+      en: [
+        "Pages are smaller and load faster, which helps most on a phone connection.",
+      ],
+      tr: [
+        "Sayfalar küçüldü ve daha hızlı yükleniyor; fark en çok mobil bağlantıda hissedilir.",
+      ],
+      de: [
+        "Seiten sind kleiner und laden schneller, was vor allem unterwegs auffällt.",
+      ],
+    },
+  },
+  {
+    version: '0.808.0-beta',
+    date: '2026-12-29',
+    time: '16:49',
+    commit: '0f3d772',
+    highlights: {
+      en: [
+        "Bookings now also avoid the hours that are taken in a connected Outlook calendar.",
+        "With a connected calendar, a meeting can be moved by half an hour without being told that its own time is taken.",
+      ],
+      tr: [
+        "Randevular artık bağlı Outlook takvimindeki dolu saatleri de dikkate alıyor.",
+        "Takvimin bağlıyken bir toplantıyı yarım saat kaydırdığında artık kendi saati yüzünden \"dolu\" uyarısı çıkmıyor.",
+      ],
+      de: [
+        "Buchungen berücksichtigen jetzt auch belegte Zeiten in einem verbundenen Outlook-Kalender.",
+        "Mit verbundenem Kalender lässt sich ein Termin um eine halbe Stunde verschieben, ohne dass seine eigene Zeit als belegt gilt.",
+      ],
+    },
+  },
+  {
+    version: '0.807.0-beta',
+    date: '2026-12-29',
+    time: '16:47',
+    commit: '8d38257',
+    highlights: {
+      en: [
+        "The help page now has a step-by-step guide for every role: administrators, sales, mentors, mentees, companies and referral partners.",
+        "New sales reps get a short tour on their first sign-in. Tours now end by showing where the help is.",
+        "Help opens with the part about the page you are on.",
+      ],
+      tr: [
+        "Yardım sayfasında artık her rol için adım adım bir rehber var: yöneticiler, satış, mentorlar, mentee’ler, şirketler ve yönlendiren kurumlar.",
+        "Yeni satış temsilcileri ilk girişlerinde kısa bir tur görüyor. Turlar artık yardımın nerede olduğunu göstererek bitiyor.",
+        "Yardım, bulunduğun sayfayı anlatan bölümle açılıyor.",
+      ],
+      de: [
+        "Auf der Hilfeseite gibt es jetzt für jede Rolle eine Schritt-für-Schritt-Anleitung: Administration, Vertrieb, Mentoren, Mentees, Unternehmen und vermittelnde Stellen.",
+        "Neue Personen im Vertrieb sehen bei der ersten Anmeldung eine kurze Tour. Die Touren enden jetzt mit dem Hinweis, wo die Hilfe ist.",
+        "Die Hilfe öffnet sich mit dem Abschnitt zu der Seite, auf der du gerade bist.",
+      ],
+    },
+  },
+  {
+    version: '0.806.2-beta',
+    date: '2026-12-29',
+    time: '16:45',
+    commit: '60a018f',
+    highlights: {
+      en: [
+        "Small icons are easier to tap, grey text is easier to read in light and dark mode, and every field and heading is announced correctly by screen readers.",
+        "Your browser can now fill in your own name, e-mail and phone number in the application, contact and profile forms.",
+        "Every page now shows its own name in the browser tab, so several open tabs can be told apart.",
+      ],
+      tr: [
+        "Küçük simgelere dokunmak kolaylaştı, gri metinler açık ve koyu modda daha okunaklı oldu, ekran okuyucular bütün alanları ve başlıkları doğru okuyor.",
+        "Başvuru, iletişim ve profil formlarında tarayıcınız artık adınızı, e-postanızı ve telefonunuzu kendisi doldurabiliyor.",
+        "Her sayfa artık tarayıcı sekmesinde kendi adını gösteriyor; açık sekmeleri birbirinden ayırabilirsiniz.",
+      ],
+      de: [
+        "Kleine Symbole lassen sich leichter antippen, grauer Text ist in hellem und dunklem Modus besser lesbar, und Screenreader lesen alle Felder und Überschriften richtig vor.",
+        "In den Bewerbungs-, Kontakt- und Profilformularen kann der Browser jetzt Ihren Namen, Ihre E-Mail-Adresse und Ihre Telefonnummer ausfüllen.",
+        "Jede Seite zeigt jetzt ihren eigenen Namen im Browser-Tab, sodass sich mehrere offene Tabs unterscheiden lassen.",
+      ],
+    },
+  },
+  {
+    version: '0.806.1-beta',
+    date: '2026-12-29',
+    time: '16:39',
+    commit: 'bb95b5d',
+    highlights: {
+      en: [
+        "If your confirmation link has expired or the e-mail never arrived, you can ask for a new one right there.",
+      ],
+      tr: [
+        "Onay bağlantının süresi dolduysa ya da e-posta gelmediyse, yenisini hemen o sayfadan isteyebilirsin.",
+      ],
+      de: [
+        "Ist der Bestätigungslink abgelaufen oder kam die E-Mail nicht an, kannst du direkt dort einen neuen anfordern.",
+      ],
+    },
+  },
+  {
+    version: '0.806.0-beta',
+    date: '2026-12-29',
+    time: '16:39',
+    commit: 'bb95b5d',
+    highlights: {
+      en: [
+        "Accepting an invitation is quicker: the page says who invited you and as what, and you are signed in as soon as your account is created.",
+      ],
+      tr: [
+        "Davet kabul etmek kolaylaştı: sayfa seni kimin, hangi rolle davet ettiğini söylüyor ve hesabın oluşunca doğrudan giriş yapmış oluyorsun.",
+      ],
+      de: [
+        "Einladungen annehmen geht schneller: Die Seite zeigt, wer dich in welcher Rolle eingeladen hat, und nach dem Anlegen des Kontos bist du direkt angemeldet.",
+      ],
+    },
+  },
+  {
+    version: '0.805.0-beta',
+    date: '2026-12-29',
+    time: '16:01',
+    commit: '7942b57',
+    highlights: {
+      en: [
+        "Recurring meetings now also appear in a connected Outlook calendar.",
+      ],
+      tr: [
+        "Tekrarlayan toplantılar artık bağlı Outlook takviminde de görünüyor.",
+      ],
+      de: [
+        "Wiederkehrende Meetings erscheinen jetzt auch im verbundenen Outlook-Kalender.",
+      ],
+    },
+  },
+  {
+    version: '0.804.1-beta',
+    date: '2026-12-29',
+    time: '16:01',
+    commit: '7942b57',
+    highlights: {
+      en: [
+        "When both of you edit the session minutes at the same time, nobody's text is lost: you see the other version before you save.",
+      ],
+      tr: [
+        "Oturum tutanağını ikiniz aynı anda düzenlerseniz kimsenin yazdığı kaybolmuyor: kaydetmeden önce diğer sürümü görüyorsun.",
+      ],
+      de: [
+        "Bearbeitet ihr das Sitzungsprotokoll gleichzeitig, geht kein Text verloren: Vor dem Speichern siehst du die andere Version.",
+      ],
+    },
+  },
+  {
+    version: '0.804.0-beta',
+    date: '2026-12-29',
+    time: '16:01',
+    commit: '7942b57',
+    highlights: {
+      en: [
+        "Mentors see on their feedback page how helpful their meetings were rated, without single answers being recognisable.",
+      ],
+      tr: [
+        "Mentorlar değerlendirme sayfasında toplantılarının ne kadar faydalı bulunduğunu görür; tek tek yanıtlar anlaşılmaz.",
+      ],
+      de: [
+        "Mentoren sehen auf ihrer Feedback-Seite, wie hilfreich ihre Meetings bewertet wurden, ohne dass einzelne Antworten erkennbar sind.",
+      ],
+    },
+  },
+  {
+    version: '0.803.0-beta',
+    date: '2026-12-29',
+    time: '16:01',
+    commit: '7942b57',
+    highlights: {
+      en: [
+        "You can now invite an outside guest to a meeting that is already planned, and withdraw a wrong address.",
+      ],
+      tr: [
+        "Planlanmış bir toplantıya sonradan dışarıdan katılımcı davet edebilir, yanlış yazılan adresi geri çekebilirsin.",
+      ],
+      de: [
+        "Externe Gäste lassen sich jetzt auch zu einem schon geplanten Meeting einladen, und eine falsche Adresse lässt sich zurückziehen.",
+      ],
+    },
+  },
+  {
+    version: '0.802.0-beta',
+    date: '2026-12-29',
+    time: '16:01',
+    commit: '7942b57',
+    highlights: {
+      en: [
+        "When you connect your calendar, meetings that are already planned appear in it too. When you disconnect it, the upcoming ones are removed.",
+      ],
+      tr: [
+        "Takvimini bağladığında önceden planlanmış toplantılar da takvimine eklenir. Bağlantıyı kesince gelecek olanlar takvimden kaldırılır.",
+      ],
+      de: [
+        "Beim Verbinden deines Kalenders erscheinen auch bereits geplante Meetings darin. Beim Trennen werden die kommenden wieder entfernt.",
+      ],
+    },
+  },
+  {
+    version: '0.801.0-beta',
+    date: '2026-12-29',
+    time: '15:55',
+    commit: 'af83cdb',
+    highlights: {
+      en: [
+        "Integrations, documents and the newsletter are split into tabs, so you no longer scroll past everything to reach one setting.",
+        "Analytics is grouped under headings, with links at the top that jump to each group.",
+        "AI usage: all features in one table, with one button that saves every allowance you changed.",
+        "Mentorships: changing the mentor, pausing and ending are in the menu at the end of the row.",
+      ],
+      tr: [
+        "Entegrasyonlar, dokümanlar ve bülten sekmelere ayrıldı; bir ayara ulaşmak için bütün sayfayı kaydırmak gerekmiyor.",
+        "Analitik başlıklar altında gruplandı; üstteki bağlantılar ilgili gruba götürüyor.",
+        "AI kullanımı: bütün özellikler tek tabloda, değiştirdiğin kotaların hepsini tek düğme kaydediyor.",
+        "Mentorluklar: mentor değiştirme, duraklatma ve sonlandırma satırın sonundaki menüde.",
+      ],
+      de: [
+        "Integrationen, Dokumente und Newsletter sind in Tabs aufgeteilt; für eine einzelne Einstellung muss niemand mehr die ganze Seite durchscrollen.",
+        "Die Auswertung ist nach Überschriften gegliedert, und Links oben springen zum jeweiligen Abschnitt.",
+        "KI-Nutzung: alle Funktionen in einer Tabelle, und eine Schaltfläche speichert alle geänderten Kontingente.",
+        "Mentorings: Mentorwechsel, Pausieren und Beenden stehen im Menü am Ende der Zeile.",
+      ],
+    },
+  },
+  {
+    version: '0.800.0-beta',
+    date: '2026-12-29',
+    time: '15:55',
+    commit: 'af83cdb',
+    highlights: {
+      en: [
+        "Admins: importing people and accounts has its own page, Import, next to the programme migration and the roster feeds. Meetings and Calendar are now two tabs of one menu row.",
+      ],
+      tr: [
+        "Yöneticiler: kişi ve hesap içe aktarma artık kendi sayfasında; İçe aktarma satırında program taşıma ve kişi listesi beslemeleriyle yan yana. Toplantılar ve Takvim tek menü satırında iki sekme oldu.",
+      ],
+      de: [
+        "Admins: Der Import von Personen und Konten hat eine eigene Seite, direkt neben Programmübernahme und Personen-Feeds. Meetings und Kalender sind jetzt zwei Tabs einer Menüzeile.",
+      ],
+    },
+  },
+  {
+    version: '0.799.5-beta',
+    date: '2026-12-29',
+    time: '15:47',
+    commit: 'fbfc65b',
+    highlights: {
+      en: [
+        "The sales board no longer moves under your pointer while it loads, so a card you drag right away is the card you get.",
+      ],
+      tr: [
+        "Satış panosu açılırken artık imlecinizin altında kaymıyor; hemen sürüklediğiniz kart gerçekten tuttuğunuz kart oluyor.",
+      ],
+      de: [
+        "Das Vertriebsboard verschiebt sich beim Laden nicht mehr unter dem Mauszeiger: Die Karte, die Sie sofort ziehen, ist auch die, die Sie erwischen.",
+      ],
+    },
+  },
+  {
+    version: '0.799.4-beta',
+    date: '2026-12-29',
+    time: '15:39',
+    commit: '97b6742',
+    highlights: {
+      en: [
+        "Cohorts, benchmark and first-destination report: a mentee whose mentor changed is counted once.",
+      ],
+      tr: [
+        "Kohortlar, karşılaştırma ve varış yeri raporu: mentoru değişen mentee artık bir kez sayılıyor.",
+      ],
+      de: [
+        "Kohorten, Benchmark und Verbleibsbericht: Mentees mit gewechseltem Mentor werden nur einmal gezählt.",
+      ],
+    },
+  },
+  {
+    version: '0.799.3-beta',
+    date: '2026-12-29',
+    time: '15:39',
+    commit: '97b6742',
+    highlights: {
+      en: [
+        "Mentor analytics: “All time” now covers everything since your first record, not just the last six months.",
+      ],
+      tr: [
+        "Mentor analitiği: “Tüm zamanlar” artık son altı ayı değil, ilk kaydınızdan bu yana her şeyi kapsıyor.",
+      ],
+      de: [
+        "Mentor-Analyse: „Gesamter Zeitraum“ umfasst jetzt alles seit Ihrem ersten Eintrag, nicht nur die letzten sechs Monate.",
+      ],
+    },
+  },
+  {
+    version: '0.799.2-beta',
+    date: '2026-12-29',
+    time: '15:33',
+    commit: '9335e9d',
+    highlights: {
+      en: [
+        "Every page is answered faster, most of all when the site is busy.",
+      ],
+      tr: [
+        "Bütün sayfalar daha hızlı yanıt veriyor, en çok da site yoğunken.",
+      ],
+      de: [
+        "Alle Seiten antworten schneller, vor allem wenn viel los ist.",
+      ],
+    },
+  },
+  {
+    version: '0.799.0-beta',
+    date: '2026-12-29',
+    time: '15:33',
+    commit: '6edea3e',
+    highlights: {
+      en: [
+        "Duplicates: before merging you now see where the two records differ and pick the right value for each field. Pairs that are different people can be taken off the list.",
+      ],
+      tr: [
+        "Yinelenen kayıtlar: birleştirmeden önce iki kaydın nerede ayrıştığını görüyor, her alan için doğru değeri seçiyorsunuz. Farklı kişiler olan çiftleri listeden çıkarabiliyorsunuz.",
+      ],
+      de: [
+        "Duplikate: Vor dem Zusammenführen siehst du jetzt, worin sich zwei Datensätze unterscheiden, und wählst je Feld den richtigen Wert. Paare, die verschiedene Personen sind, lassen sich aussortieren.",
+      ],
+    },
+  },
+  {
+    version: '0.798.0-beta',
+    date: '2026-12-29',
+    time: '15:33',
+    commit: '6edea3e',
+    highlights: {
+      en: [
+        "Duplicates now covers companies too: see two entries of the same company side by side, pick the right values and merge them. Contacts, notes, deals and logins of both are kept.",
+      ],
+      tr: [
+        "Yinelenen kayıtlar artık şirketleri da buluyor: aynı şirketin iki kaydını yan yana görüp doğru değerleri seçerek birleştirebilirsiniz. İki kaydın kişileri, notları, fırsatları ve kullanıcı girişleri korunur.",
+      ],
+      de: [
+        "Duplikate erkennt jetzt auch Unternehmen: zwei Einträge desselben Unternehmens nebeneinander ansehen, die richtigen Werte wählen und zusammenführen. Kontakte, Notizen, Deals und Zugänge beider bleiben erhalten.",
+      ],
+    },
+  },
+  {
+    version: '0.795.1-beta',
+    date: '2026-12-29',
+    time: '15:01',
+    commit: '10a76f1',
+    highlights: {
+      en: [
+        "Links on the German and Turkish public pages now stay in that language.",
+      ],
+      tr: [
+        "Almanca ve Türkçe tanıtım sayfalarındaki bağlantılar artık aynı dilde kalıyor.",
+      ],
+      de: [
+        "Links auf den deutschen und türkischen öffentlichen Seiten bleiben jetzt in derselben Sprache.",
+      ],
+    },
+  },
+  {
+    version: '0.795.0-beta',
+    date: '2026-12-29',
+    time: '14:55',
+    commit: 'd5bd032',
+    highlights: {
+      en: [
+        "Survey sending can be paused, resumed and renamed on the surveys page.",
+        "The agreement page shows how many pairings are fully accepted and which are not.",
+        "The candidate page shows how a relationship's health developed over up to 180 days.",
+      ],
+      tr: [
+        "Anket gönderimleri anketler sayfasından duraklatılabiliyor, devam ettirilebiliyor ve yeniden adlandırılabiliyor.",
+        "Sözleşme sayfası kaç eşleşmenin tamamen onaylandığını ve hangilerinin eksik olduğunu gösteriyor.",
+        "Aday sayfası bir ilişkinin sağlığının 180 güne kadar nasıl değiştiğini gösteriyor.",
+      ],
+      de: [
+        "Der Umfrageversand lässt sich auf der Umfrageseite pausieren, fortsetzen und umbenennen.",
+        "Die Vereinbarungsseite zeigt, wie viele Zuordnungen vollständig akzeptiert sind und welche fehlen.",
+        "Die Kandidatenseite zeigt den Verlauf der Beziehungsgesundheit über bis zu 180 Tage.",
+      ],
+    },
+  },
+  {
+    version: '0.794.5-beta',
+    date: '2026-12-29',
+    time: '14:50',
+    commit: '580f822',
+    highlights: {
+      en: [
+        "If a testimonial's text is changed while you are deciding on it, your approval no longer counts for the new text. The page shows you the new version first.",
+      ],
+      tr: [
+        "Onaylamak üzere olduğun referans metni bu sırada değiştirilirse onayın artık yeni metin için geçerli sayılmıyor. Sayfa önce yeni halini gösteriyor.",
+      ],
+      de: [
+        "Wird der Text eines Testimonials geändert, während du darüber entscheidest, gilt deine Freigabe nicht mehr für den neuen Text. Die Seite zeigt dir zuerst die neue Fassung.",
+      ],
+    },
+  },
+  {
+    version: '0.794.4-beta',
+    date: '2026-12-29',
+    time: '14:50',
+    commit: '580f822',
+    highlights: {
+      en: [
+        "Changing your reaction on a message now replaces it. Before, picking another emoji removed the old one and set nothing.",
+      ],
+      tr: [
+        "Bir mesajdaki tepkini değiştirdiğinde artık yenisi eskisinin yerine geçiyor. Önceden başka bir emoji seçmek eskisini siliyor, yenisini koymuyordu.",
+      ],
+      de: [
+        "Eine geänderte Reaktion auf eine Nachricht ersetzt jetzt die alte. Bisher entfernte ein anderes Emoji die alte Reaktion, ohne die neue zu setzen.",
+      ],
+    },
+  },
+  {
+    version: '0.794.1-beta',
+    date: '2026-12-29',
+    time: '14:43',
+    commit: 'f36ae31',
+    highlights: {
+      en: [
+        "Team page: “Open” no longer includes won and lost records, and the stage, won and lost figures open the records behind them.",
+        "Analytics: a click on a pipeline bar opens the people in that stage.",
+      ],
+      tr: [
+        "Ekip sayfası: “Açık” sayısına kazanılan ve kaybedilen kayıtlar artık dahil değil; aşama, kazanılan ve kaybedilen sayıları arkasındaki kayıtları açıyor.",
+        "Analitik: pipeline çubuğuna tıklayınca o aşamadaki kişiler açılıyor.",
+      ],
+      de: [
+        "Teamseite: „Offen“ enthält keine gewonnenen und verlorenen Datensätze mehr, und die Zahlen zu Phasen, Gewinnen und Verlusten öffnen die Datensätze dahinter.",
+        "Analytics: Ein Klick auf einen Pipeline-Balken öffnet die Personen in dieser Phase.",
+      ],
+    },
+  },
+  {
+    version: '0.794.0-beta',
+    date: '2026-12-29',
+    time: '14:43',
+    commit: 'f36ae31',
+    highlights: {
+      en: [
+        "Sales report: see what was won and lost in a month, quarter or year, why deals were lost, how long winning takes and how far new leads get. Open the records behind a figure or download them as CSV.",
+      ],
+      tr: [
+        "Satış raporu: bir ay, çeyrek ya da yılda neler kazanıldı ve kaybedildi, satışlar neden kaybedildi, kazanmak ne kadar sürdü ve yeni lead’ler nereye kadar geldi. Sayının arkasındaki kayıtları açın ya da CSV olarak indirin.",
+      ],
+      de: [
+        "Vertriebsbericht: Was in einem Monat, Quartal oder Jahr gewonnen und verloren wurde, warum Abschlüsse verloren gingen, wie lange ein Gewinn dauert und wie weit neue Leads kommen. Öffnen Sie die Datensätze hinter einer Zahl oder laden Sie sie als CSV herunter.",
+      ],
+    },
+  },
+  {
+    version: '0.793.0-beta',
+    date: '2026-12-29',
+    time: '14:43',
+    commit: 'f36ae31',
+    highlights: {
+      en: [
+        "Programme ROI: add, edit and delete what the programme cost, right on the report.",
+      ],
+      tr: [
+        "Program yatırım getirisi: programın maliyetlerini doğrudan raporun içinde ekleyin, düzenleyin ve silin.",
+      ],
+      de: [
+        "Programm-ROI: Erfassen, bearbeiten und löschen Sie die Kosten des Programms direkt im Bericht.",
+      ],
+    },
+  },
+  {
+    version: '0.792.0-beta',
+    date: '2026-12-29',
+    time: '14:43',
+    commit: 'f36ae31',
+    highlights: {
+      en: [
+        "Reports: choose a start and end date and download exactly those days. The list shows only the reports your product has.",
+      ],
+      tr: [
+        "Raporlar: başlangıç ve bitiş tarihi seçip yalnızca o günleri indirebilirsiniz. Listede yalnızca ürününüzde olan raporlar var.",
+      ],
+      de: [
+        "Berichte: Wählen Sie Start- und Enddatum und laden Sie genau diese Tage herunter. Die Liste zeigt nur die Berichte, die Ihr Produkt hat.",
+      ],
+    },
+  },
+  {
+    version: '0.791.2-beta',
+    date: '2026-12-29',
+    time: '14:42',
+    commit: 'ae0bf0d',
+    highlights: {
+      en: [
+        "The contributor-terms report shows only the people of your own organisation.",
+      ],
+      tr: [
+        "Katkıcı sözleşmesi raporu yalnızca kendi kurumunuzun kişilerini gösterir.",
+      ],
+      de: [
+        "Der Bericht zu den Mitwirkungsbedingungen zeigt nur die Personen der eigenen Organisation.",
+      ],
+    },
+  },
+  {
+    version: '0.791.1-beta',
+    date: '2026-12-29',
+    time: '14:39',
+    commit: '18bfae1',
+    highlights: {
+      en: [
+        "Menus, tabs and forms now work fully from the keyboard, the field you are in is clearly marked, and screen readers read a field's error together with the field.",
+      ],
+      tr: [
+        "Menüler, sekmeler ve formlar artık tamamen klavyeyle kullanılabiliyor, içinde bulunduğunuz alan net görünüyor ve ekran okuyucular bir alanın hatasını alanla birlikte okuyor.",
+      ],
+      de: [
+        "Menüs, Reiter und Formulare lassen sich jetzt vollständig mit der Tastatur bedienen, das aktive Feld ist klar erkennbar, und Screenreader lesen den Fehler eines Feldes zusammen mit dem Feld vor.",
+      ],
+    },
+  },
+  {
+    version: '0.791.0-beta',
+    date: '2026-12-29',
+    time: '14:38',
+    commit: '12aeb28',
+    highlights: {
+      en: [
+        "There is now a help page, in the menu under your name. For sales it explains the whole way from a new lead to a won deal, with a search over common questions.",
+      ],
+      tr: [
+        "Artık bir yardım sayfası var; adının altındaki menüden açılır. Satış için yeni lead'den kazanılan anlaşmaya kadar bütün yolu anlatır, sık sorulan sorularda arama yapabilirsin.",
+      ],
+      de: [
+        "Es gibt jetzt eine Hilfeseite im Menü unter deinem Namen. Für den Vertrieb erklärt sie den ganzen Weg vom neuen Lead bis zum gewonnenen Deal, mit einer Suche in häufigen Fragen.",
+      ],
+    },
+  },
+  {
+    version: '0.790.0-beta',
+    date: '2026-12-29',
+    time: '14:34',
+    commit: '7f87c29',
+    highlights: {
+      en: [
+        "New pages explain what the product does for one job at a time, for example running internships, a mentoring programme or moving a lead list out of Excel, and also say what it does not do.",
+      ],
+      tr: [
+        "Yeni sayfalar ürünün tek bir iş için ne yaptığını anlatıyor: staj yönetimi, mentorluk programı ya da müşteri listesini Excel’den taşımak gibi. Ne yapmadığını da yazıyor.",
+      ],
+      de: [
+        "Neue Seiten erklären, was das Produkt für eine bestimmte Aufgabe leistet, etwa Praktika verwalten, ein Mentoring-Programm führen oder eine Leadliste aus Excel holen. Sie sagen auch, was es nicht kann.",
+      ],
+    },
+  },
+  {
+    version: '0.789.0-beta',
+    date: '2026-12-29',
+    time: '14:34',
+    commit: '7f87c29',
+    highlights: {
+      en: [
+        "A new organization can load a small sample programme from its dashboard and remove it with one click.",
+        "Empty pages now offer the right next step: add a lead or import a list in the sales product, invite from a list in the internship product.",
+      ],
+      tr: [
+        "Yeni bir kurum, panosundan küçük bir örnek program yükleyip tek tıkla kaldırabilir.",
+        "Boş sayfalar artık doğru sıradaki adımı sunuyor: satış ürününde aday ekleme ya da liste aktarma, staj ürününde listeden davet.",
+      ],
+      de: [
+        "Eine neue Organisation kann über das Dashboard ein kleines Beispielprogramm laden und mit einem Klick wieder entfernen.",
+        "Leere Seiten bieten jetzt den passenden nächsten Schritt: im Vertrieb einen Lead anlegen oder eine Liste importieren, im Praktikumsprodukt aus einer Liste einladen.",
+      ],
+    },
+  },
+  {
+    version: '0.788.0-beta',
+    date: '2026-12-29',
+    time: '14:34',
+    commit: '7f87c29',
+    highlights: {
+      en: [
+        "A new sales organization starts with three clear steps on its dashboard: import the list, add a lead, invite the team.",
+      ],
+      tr: [
+        "Yeni bir satış kurumu panosunda üç net adımla başlar: listeyi aktar, müşteri adayı ekle, ekibi davet et.",
+      ],
+      de: [
+        "Eine neue Vertriebsorganisation startet im Dashboard mit drei klaren Schritten: Liste importieren, Lead anlegen, Team einladen.",
+      ],
+    },
+  },
+  {
+    version: '0.787.0-beta',
+    date: '2026-12-29',
+    time: '14:34',
+    commit: '7f87c29',
+    highlights: {
+      en: [
+        "When you ask us for a demo you can now say that you would rather be called, and at what time of day. A German or Turkish link you share also shows its preview picture in that language.",
+      ],
+      tr: [
+        "Demo isterken artık aranmayı tercih ettiğinizi ve günün hangi saatinde uygun olduğunuzu belirtebilirsiniz. Paylaştığınız Türkçe ya da Almanca bağlantının önizleme görseli de o dilde görünür.",
+      ],
+      de: [
+        "Wer eine Demo anfragt, kann jetzt angeben, dass ein Anruf lieber ist und zu welcher Tageszeit. Geteilte deutsche oder türkische Links zeigen auch ihr Vorschaubild in dieser Sprache.",
+      ],
+    },
+  },
+  {
+    version: '0.786.0-beta',
+    date: '2026-12-29',
+    time: '14:34',
+    commit: '1cc3b88',
+    highlights: {
+      en: [
+        "The partner programme overview now shows which approved commissions are overdue and which partners still lack bank details.",
+        "Partners see when their next approved commission is due, and a reminder if their bank details are missing.",
+      ],
+      tr: [
+        "Partner programı genel bakışı, vadesi geçen onaylı komisyonları ve banka bilgisi eksik partnerleri gösteriyor.",
+        "Partnerler sıradaki onaylı komisyonun ödeme gününü ve banka bilgileri eksikse bir uyarı görüyor.",
+      ],
+      de: [
+        "Die Übersicht des Partnerprogramms zeigt jetzt, welche freigegebenen Provisionen überfällig sind und bei welchen Partnern die Bankverbindung fehlt.",
+        "Partner sehen, wann ihre nächste freigegebene Provision fällig ist, und einen Hinweis, wenn ihre Bankverbindung fehlt.",
+      ],
+    },
+  },
+  {
+    version: '0.785.0-beta',
+    date: '2026-12-29',
+    time: '14:34',
+    commit: '1cc3b88',
+    highlights: {
+      en: [
+        "Partners can download their commissions and payouts as a CSV file for their bookkeeping.",
+      ],
+      tr: [
+        "Partnerler komisyonlarını ve hak ediş ödemelerini muhasebeleri için CSV dosyası olarak indirebiliyor.",
+      ],
+      de: [
+        "Partner können ihre Provisionen und Auszahlungen für die Buchhaltung als CSV-Datei herunterladen.",
+      ],
+    },
+  },
+  {
+    version: '0.784.1-beta',
+    date: '2026-12-29',
+    time: '14:34',
+    commit: '1cc3b88',
+    highlights: {
+      en: [
+        "Partners see a recorded payout and an ending commission window as a notification in the portal.",
+      ],
+      tr: [
+        "Partnerler, yapılan ödemeyi ve yakında biten komisyon süresini portalda bildirim olarak görüyor.",
+      ],
+      de: [
+        "Partner sehen eine erfasste Auszahlung und eine bald endende Provisionslaufzeit als Benachrichtigung im Portal.",
+      ],
+    },
+  },
+  {
+    version: '0.784.0-beta',
+    date: '2026-12-29',
+    time: '14:34',
+    commit: '1cc3b88',
+    highlights: {
+      en: [
+        "The partner programme's customer list can be filtered by partner and searched by customer name or reference.",
+      ],
+      tr: [
+        "Partner programının müşteri listesi partnere göre süzülebiliyor, müşteri adı ya da referansıyla aranabiliyor.",
+      ],
+      de: [
+        "Die Kundenliste des Partnerprogramms lässt sich nach Partner filtern und nach Kundenname oder Referenz durchsuchen.",
+      ],
+    },
+  },
+  {
+    version: '0.783.0-beta',
+    date: '2026-12-29',
+    time: '14:34',
+    commit: '1cc3b88',
+    highlights: {
+      en: [
+        "The commission list of the partner programme can be exported as CSV, with the filters you have set.",
+      ],
+      tr: [
+        "Partner programının komisyon listesi, seçtiğiniz filtrelerle CSV olarak dışa aktarılabiliyor.",
+      ],
+      de: [
+        "Die Provisionsliste des Partnerprogramms lässt sich mit den gesetzten Filtern als CSV exportieren.",
+      ],
+    },
+  },
+  {
+    version: '0.779.15-beta',
+    date: '2026-12-29',
+    time: '14:28',
+    commit: 'b09e4a5',
+    highlights: {
+      en: [
+        "When a mentor's first days are fully booked, the next free hours are now offered instead of none.",
+      ],
+      tr: [
+        "Mentörün ilk günleri doluysa artık hiç saat çıkmaması yerine sıradaki boş saatler öneriliyor.",
+      ],
+      de: [
+        "Sind die ersten Tage eines Mentors ausgebucht, werden jetzt die nächsten freien Zeiten angeboten statt gar keine.",
+      ],
+    },
+  },
+  {
+    version: '0.779.14-beta',
+    date: '2026-12-29',
+    time: '14:27',
+    commit: '3cff383',
+    highlights: {
+      en: [
+        "When a meeting is moved or cancelled, the e-mail now updates the entry in your calendar app too.",
+        "Follow-up days appear as all-day entries in the calendar subscription instead of in the middle of the night.",
+      ],
+      tr: [
+        "Bir görüşme taşındığında veya iptal edildiğinde e-posta artık takvim uygulamandaki kaydı da güncelliyor.",
+        "Takip günleri takvim aboneliğinde gece yarısı yerine tüm gün kaydı olarak görünüyor.",
+      ],
+      de: [
+        "Wird ein Meeting verschoben oder abgesagt, aktualisiert die E-Mail jetzt auch den Eintrag in deiner Kalender-App.",
+        "Wiedervorlagen erscheinen im Kalender-Abo als ganztägige Einträge statt mitten in der Nacht.",
+      ],
+    },
+  },
+  {
+    version: '0.779.13-beta',
+    date: '2026-12-29',
+    time: '14:26',
+    commit: 'e325c50',
+    highlights: {
+      en: [
+        "A recurring meeting leaves your Google Calendar when the mentorship ends or you leave the project, and appears when you join one.",
+        "Removing the link of a recurring meeting now really removes it.",
+      ],
+      tr: [
+        "Tekrarlayan bir toplantı, mentorluk bittiğinde veya projeden ayrıldığında Google Takvim'den kalkıyor; projeye katıldığında ekleniyor.",
+        "Tekrarlayan toplantının bağlantısını silmek artık gerçekten siliyor.",
+      ],
+      de: [
+        "Ein wiederkehrendes Meeting verschwindet aus dem Google Kalender, wenn das Mentoring endet oder jemand das Projekt verlässt, und erscheint beim Beitritt.",
+        "Wird der Link eines wiederkehrenden Meetings gelöscht, bleibt er jetzt gelöscht.",
+      ],
+    },
+  },
+  {
+    version: '0.779.12-beta',
+    date: '2026-12-29',
+    time: '14:26',
+    commit: 'e325c50',
+    highlights: {
+      en: [
+        "The meeting list now shows upcoming meetings first and keeps past and cancelled ones apart, clearly marked.",
+        "Rescheduling starts from the current time, and a conflicting move no longer books a second meeting.",
+      ],
+      tr: [
+        "Toplantı listesi artık önce yaklaşanları gösteriyor; geçmiş ve iptal edilenler ayrı ve işaretli duruyor.",
+        "Yeniden planlama mevcut saatten başlıyor ve çakışan bir taşıma artık ikinci bir toplantı oluşturmuyor.",
+      ],
+      de: [
+        "Die Meetingliste zeigt jetzt zuerst die anstehenden Meetings; vergangene und abgesagte stehen getrennt und markiert darunter.",
+        "Beim Verschieben ist die bisherige Zeit vorausgefüllt, und eine Kollision legt kein zweites Meeting mehr an.",
+      ],
+    },
+  },
+  {
+    version: '0.779.11-beta',
+    date: '2026-12-29',
+    time: '14:26',
+    commit: 'e325c50',
+    highlights: {
+      en: [
+        "The meeting card on the mentee's home page keeps the join link until the meeting is really over, and lets you try again when loading fails.",
+      ],
+      tr: [
+        "Mentee ana sayfasındaki toplantı kartı, katılma bağlantısını toplantı gerçekten bitene kadar gösteriyor; yükleme başarısız olursa yeniden denenebiliyor.",
+      ],
+      de: [
+        "Die Meeting-Karte auf der Startseite der Mentees zeigt den Beitrittslink, bis das Meeting wirklich vorbei ist, und bietet nach einem Ladefehler einen neuen Versuch an.",
+      ],
+    },
+  },
+  {
+    version: '0.779.10-beta',
+    date: '2026-12-29',
+    time: '14:26',
+    commit: 'e325c50',
+    highlights: {
+      en: [
+        "An invitation link to a cancelled or finished meeting now says so instead of asking for an answer.",
+        "A meeting request whose time has passed can no longer be accepted by mistake.",
+      ],
+      tr: [
+        "İptal edilen veya biten bir görüşmenin davet bağlantısı artık yanıt istemek yerine durumu söylüyor.",
+        "Saati geçmiş bir görüşme talebi artık yanlışlıkla kabul edilemiyor.",
+      ],
+      de: [
+        "Ein Einladungslink zu einem abgesagten oder beendeten Meeting sagt das jetzt, statt nach einer Antwort zu fragen.",
+        "Eine Terminanfrage, deren Zeit vorbei ist, kann nicht mehr versehentlich angenommen werden.",
+      ],
+    },
+  },
+  {
+    version: '0.779.9-beta',
+    date: '2026-12-29',
+    time: '14:26',
+    commit: 'e325c50',
+    highlights: {
+      en: [
+        "A meeting longer than two hours is entered in the interaction log after it ends, not while it is still running.",
+      ],
+      tr: [
+        "İki saatten uzun bir toplantı, etkileşim kaydına artık sürerken değil bittikten sonra yazılıyor.",
+      ],
+      de: [
+        "Ein Meeting von mehr als zwei Stunden wird erst nach seinem Ende im Verlauf eingetragen, nicht während es noch läuft.",
+      ],
+    },
+  },
+  {
+    version: '0.779.8-beta',
+    date: '2026-12-29',
+    time: '14:22',
+    commit: '17114eb',
+    highlights: {
+      en: [
+        "The calendar shows stage names instead of internal codes, and mentees see their mentor's name on their meetings.",
+      ],
+      tr: [
+        "Takvimde iç kodlar yerine aşama adları görünüyor; mentee'ler görüşmelerinde kendi adları yerine mentörlerini görüyor.",
+      ],
+      de: [
+        "Der Kalender zeigt Phasennamen statt interner Codes, und Mentees sehen bei ihren Meetings den Namen ihres Mentors.",
+      ],
+    },
+  },
+  {
+    version: '0.779.7-beta',
+    date: '2026-12-29',
+    time: '14:20',
+    commit: '0e4b4c2',
+    highlights: {
+      en: [
+        "Pages open noticeably faster when many people are signed in at the same time.",
+      ],
+      tr: [
+        "Aynı anda çok kişi çalışırken sayfalar belirgin şekilde daha hızlı açılıyor.",
+      ],
+      de: [
+        "Seiten öffnen sich spürbar schneller, wenn viele gleichzeitig angemeldet sind.",
+      ],
+    },
+  },
+  {
+    version: '0.779.6-beta',
+    date: '2026-12-29',
+    time: '14:17',
+    commit: 'ee8322e',
+    highlights: {
+      en: [
+        "Merging duplicate candidates now keeps everything from both records: applications, placements, tags, custom fields, session notes and event seats. A running mentorship is never replaced by a finished one.",
+      ],
+      tr: [
+        "Yinelenen adayları birleştirmek artık iki kayıttaki her şeyi koruyor: başvurular, yerleştirmeler, etiketler, özel alanlar, görüşme notları ve etkinlik yerleri. Süren bir mentorluğun yerine bitmiş olanı geçmiyor.",
+      ],
+      de: [
+        "Beim Zusammenführen doppelter Kandidaten bleibt jetzt alles aus beiden Datensätzen erhalten: Bewerbungen, Vermittlungen, Tags, eigene Felder, Gesprächsnotizen und Veranstaltungsplätze. Eine laufende Mentorschaft wird nie durch eine abgeschlossene ersetzt.",
+      ],
+    },
+  },
+  {
+    version: '0.779.5-beta',
+    date: '2026-12-29',
+    time: '14:16',
+    commit: '74a0392',
+    highlights: {
+      en: [
+        "When someone else schedules a meeting for you, you now get a notification and the meeting appears in your connected calendar.",
+      ],
+      tr: [
+        "Senin adına başka biri görüşme planladığında artık bildirim alıyorsun ve görüşme bağlı takvimine de düşüyor.",
+      ],
+      de: [
+        "Plant jemand anderes ein Meeting für dich, bekommst du jetzt eine Benachrichtigung, und das Meeting erscheint in deinem verbundenen Kalender.",
+      ],
+    },
+  },
+  {
+    version: '0.779.3-beta',
+    date: '2026-12-29',
+    time: '14:11',
+    commit: '3de1c3b',
+    highlights: {
+      en: [
+        "Unsubscribing from an e-mail now always sticks, even when your account page is open in another tab.",
+      ],
+      tr: [
+        "E-postadaki bağlantıyla abonelikten çıktığınızda bu tercih artık her durumda korunuyor, hesap sayfanız başka bir sekmede açık olsa bile.",
+      ],
+      de: [
+        "Eine Abmeldung über den Link in einer E-Mail bleibt jetzt immer bestehen, auch wenn Ihre Kontoseite in einem anderen Tab geöffnet ist.",
+      ],
+    },
+  },
+  {
+    version: '0.779.1-beta',
+    date: '2026-12-29',
+    time: '14:11',
+    commit: '3de1c3b',
+    highlights: {
+      en: [
+        "The bell now keeps new notifications highlighted while it is open, and its count updates at once in every tab.",
+      ],
+      tr: [
+        "Zil açıkken yeni bildirimler artık vurgulu kalıyor ve sayaç tüm sekmelerde anında güncelleniyor.",
+      ],
+      de: [
+        "Die Glocke hebt neue Benachrichtigungen jetzt hervor, solange sie geöffnet ist, und der Zähler aktualisiert sich sofort in allen Tabs.",
+      ],
+    },
+  },
+  {
+    version: '0.779.0-beta',
+    date: '2026-12-29',
+    time: '14:11',
+    commit: '279f5e1',
+    highlights: {
+      en: [
+        "The operations console lists application errors: what failed, where, how often and since which version.",
+      ],
+      tr: [
+        "Operasyon konsolu uygulama hatalarını listeliyor: ne, nerede, ne sıklıkta ve hangi sürümden beri hata veriyor.",
+      ],
+      de: [
+        "Die Betriebskonsole listet Anwendungsfehler auf: was fehlschlägt, wo, wie oft und seit welcher Version.",
+      ],
+    },
+  },
+  {
+    version: '0.778.0-beta',
+    date: '2026-12-29',
+    time: '14:07',
+    commit: '60445d0',
+    highlights: {
+      en: [
+        "The lead list shows the last contact, can list the leads nobody has spoken to for 14 days, filters the team list by owner, and finds a lead by e-mail or phone.",
+      ],
+      tr: [
+        "Lead listesi son teması gösteriyor, 14 gündür kimsenin görüşmediği lead'leri listeliyor, ekip listesini sorumluya göre süzüyor ve lead'i e-posta ya da telefonla buluyor.",
+      ],
+      de: [
+        "Die Lead-Liste zeigt den letzten Kontakt, listet Leads ohne Kontakt seit 14 Tagen, filtert die Teamliste nach Zuständigen und findet einen Lead über E-Mail oder Telefon.",
+      ],
+    },
+  },
+  {
+    version: '0.777.0-beta',
+    date: '2026-12-29',
+    time: '14:07',
+    commit: '60445d0',
+    highlights: {
+      en: [
+        "In the lead list you can tick several leads and set their follow-up day or hand them to a colleague in one go.",
+      ],
+      tr: [
+        "Lead listesinde birden çok lead'i işaretleyip tek seferde takip tarihi verebilir ya da bir ekip arkadaşına devredebilirsin.",
+      ],
+      de: [
+        "In der Lead-Liste kannst du mehrere Leads markieren und ihnen in einem Schritt eine Wiedervorlage geben oder sie übergeben.",
+      ],
+    },
+  },
+  {
+    version: '0.776.0-beta',
+    date: '2026-12-29',
+    time: '14:02',
+    commit: 'eb0c6fd',
+    highlights: {
+      en: [
+        "Search finds a name however you type it: \"yilmaz\" finds Yılmaz, \"mueller\" finds Müller, \"gross\" finds Groß, and first and last name work in any order.",
+        "The search box at the top shows the best match first, and Enter opens it. Admins can also search by phone number or by the company a person belongs to.",
+      ],
+      tr: [
+        "Arama, adı nasıl yazarsanız yazın bulur: \"yilmaz\" Yılmaz'ı, \"mueller\" Müller'i, \"gross\" Groß'u getirir; ad ve soyadın sırası da önemli değil.",
+        "Üstteki arama kutusu en iyi eşleşmeyi en başta gösterir, Enter onu açar. Yöneticiler telefon numarasıyla veya kişinin bağlı olduğu firmayla da arayabilir.",
+      ],
+      de: [
+        "Die Suche findet einen Namen, egal wie Sie ihn schreiben: \"yilmaz\" findet Yılmaz, \"mueller\" findet Müller, \"gross\" findet Groß, und Vor- und Nachname gehen in jeder Reihenfolge.",
+        "Das Suchfeld oben zeigt den besten Treffer zuerst, Enter öffnet ihn. Admins können auch nach Telefonnummer oder nach der Firma einer Person suchen.",
+      ],
+    },
+  },
+  {
+    version: '0.775.6-beta',
+    date: '2026-12-29',
+    time: '13:54',
+    commit: 'ec075ac',
+    highlights: {
+      en: [
+        "Analytics: “All time” now really shows everything, loss reasons follow the selected period, and a record handed over to a colleague is counted once.",
+      ],
+      tr: [
+        "Analitik: “Tüm zamanlar” artık gerçekten her şeyi gösteriyor, kayıp nedenleri seçilen döneme uyuyor ve bir iş arkadaşına devredilen kayıt bir kez sayılıyor.",
+      ],
+      de: [
+        "Analytics: „Gesamter Zeitraum“ zeigt jetzt wirklich alles, Verlustgründe folgen dem gewählten Zeitraum, und ein an Kollegen übergebener Datensatz zählt nur einmal.",
+      ],
+    },
+  },
+  {
+    version: '0.775.5-beta',
+    date: '2026-12-29',
+    time: '13:53',
+    commit: '01d3e1f',
+    highlights: {
+      en: [
+        "The recurring one-to-one of a finished mentorship no longer stays on the calendar or keeps the mentor's hour booked.",
+      ],
+      tr: [
+        "Biten bir mentorluğun tekrarlı birebir görüşmesi artık takvimde kalmıyor ve mentörün saatini dolu göstermiyor.",
+      ],
+      de: [
+        "Das wiederkehrende Einzelgespräch eines beendeten Mentorings bleibt nicht mehr im Kalender und blockiert die Zeit des Mentors nicht länger.",
+      ],
+    },
+  },
+  {
+    version: '0.775.4-beta',
+    date: '2026-12-29',
+    time: '13:48',
+    commit: 'c36e4c7',
+    highlights: {
+      en: [
+        "When something fails or is saved, screen readers now say so on every screen.",
+      ],
+      tr: [
+        "Bir işlem başarısız olduğunda veya kaydedildiğinde ekran okuyucular artık bunu her ekranda söylüyor.",
+      ],
+      de: [
+        "Wenn etwas fehlschlägt oder gespeichert wird, sagen Screenreader das jetzt auf jedem Bildschirm an.",
+      ],
+    },
+  },
+  {
+    version: '0.775.0-beta',
+    date: '2026-12-28',
+    time: '20:02',
+    commit: '06f88f1',
+    highlights: {
+      en: [
+        "Reminders before a group session now also arrive by e-mail. You can turn them off under your notification settings.",
+      ],
+      tr: [
+        "Grup oturumu hatırlatmaları artık e-posta olarak da geliyor. Bildirim ayarlarından kapatabilirsin.",
+      ],
+      de: [
+        "Erinnerungen an Gruppentermine kommen jetzt auch per E-Mail. In den Benachrichtigungseinstellungen lassen sie sich abschalten.",
+      ],
+    },
+  },
+  {
+    version: '0.774.0-beta',
+    date: '2026-12-28',
+    time: '09:49',
+    commit: '7ae02bb',
+    highlights: {
+      en: [
+        "When you log a call you can note who called and how long it took. The team page adds up the calls and minutes of the week and the month.",
+      ],
+      tr: [
+        "Arama kaydederken kimin aradığını ve kaç dakika sürdüğünü yazabilirsin. Ekip sayfası haftanın ve ayın arama sayısını ve dakikasını toplar.",
+      ],
+      de: [
+        "Beim Erfassen eines Anrufs kannst du festhalten, wer angerufen hat und wie lange es gedauert hat. Die Teamseite summiert Anrufe und Minuten der Woche und des Monats.",
+      ],
+    },
+  },
+  {
+    version: '0.773.0-beta',
+    date: '2026-12-28',
+    time: '09:49',
+    commit: '7ae02bb',
+    highlights: {
+      en: [
+        "A call or a meeting with the company itself now has its place: the company page has its own notes, separate from the leads there.",
+      ],
+      tr: [
+        "Firmanın kendisiyle yapılan arama ve görüşmelerin artık yeri var: firma sayfasında, oradaki lead'lerden ayrı bir not bölümü bulunuyor.",
+      ],
+      de: [
+        "Anrufe und Termine mit der Firma selbst haben jetzt ihren Platz: Die Firmenseite hat eigene Notizen, getrennt von den Leads dort.",
+      ],
+    },
+  },
+  {
+    version: '0.772.0-beta',
+    date: '2026-12-28',
+    time: '09:12',
+    commit: 'c4836d6',
+    highlights: {
+      en: [
+        "Sales: add an expected close date and a chance to a deal. The team page now shows a forecast by month from them.",
+      ],
+      tr: [
+        "Satış: bir fırsata tahmini kapanış tarihi ve olasılık ekleyebilirsin. Ekip sayfası bunlardan aylık bir tahmin gösterir.",
+      ],
+      de: [
+        "Vertrieb: Ein Deal kann jetzt ein erwartetes Abschlussdatum und eine Wahrscheinlichkeit haben. Die Teamseite zeigt daraus eine Prognose pro Monat.",
+      ],
+    },
+  },
+  {
+    version: '0.771.0-beta',
+    date: '2026-12-28',
+    time: '09:12',
+    commit: 'c4836d6',
+    highlights: {
+      en: [
+        "Sales: an account can now have a named owner. Owners find their accounts under “My companies”, also when no lead is open there.",
+      ],
+      tr: [
+        "Satış: bir firmanın artık sorumlusu olabilir. Sorumlu kişi, orada açık bir kayıt olmasa da firmayı “Firmalarım” altında bulur.",
+      ],
+      de: [
+        "Vertrieb: Ein Account kann jetzt eine zuständige Person haben. Sie findet ihn unter „Meine Unternehmen“, auch wenn dort gerade kein Lead offen ist.",
+      ],
+    },
+  },
+  {
     version: '0.770.3-beta',
     date: '2026-12-25',
     time: '02:31',
